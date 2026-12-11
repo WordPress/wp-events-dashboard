@@ -1,34 +1,34 @@
 {
- "asOf": "2026-12-10",
+ "asOf": "2026-12-11",
  "dates": {
-  "meetups": "2026-12-10",
-  "events": "2026-12-10",
-  "pipelineCounts": "2026-12-10",
+  "meetups": "2026-12-11",
+  "events": "2026-12-11",
+  "pipelineCounts": "2026-12-11",
   "pipelineDetail": "2026-09-11",
-  "momentum": "2026-12-10"
+  "momentum": "2026-12-11"
  },
  "meetups": {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "groups": 721,
-  "members": 517622,
+  "members": 517769,
   "countries": 100,
   "active": 411,
   "dormant": 277,
   "never": 33,
-  "met90": 271,
+  "met90": 275,
   "organizers": 2415,
   "recency": [
    [
     "In the last 30 days",
-    176
+    178
    ],
    [
     "1 to 3 months",
-    95
+    97
    ],
    [
     "3 to 6 months",
-    71
+    67
    ],
    [
     "6 to 12 months",
@@ -124,7 +124,7 @@
     "group": "Evanston WordPress Community",
     "city": "Evanston",
     "country": "USA",
-    "members": 2126,
+    "members": 2125,
     "last": "2025-10-29",
     "url": "https://www.meetup.com/evanston-wordpress"
    },
@@ -228,7 +228,7 @@
     "group": "Varanasi WordPress Meetup",
     "city": "Varanasi",
     "country": "India",
-    "members": 1486,
+    "members": 1489,
     "last": "2025-06-15",
     "url": "https://www.meetup.com/wpvaranasi"
    },
@@ -252,7 +252,7 @@
     "group": "Comunidad WordPress Quito",
     "city": "Quito",
     "country": "Ecuador",
-    "members": 1407,
+    "members": 1410,
     "last": "2023-07-29",
     "url": "https://www.meetup.com/wordpress-quito"
    },
@@ -268,7 +268,7 @@
     "group": "Asaba WordPress Meetup Group",
     "city": "Asaba",
     "country": "Nigeria",
-    "members": 1398,
+    "members": 1403,
     "last": "2024-11-02",
     "url": "https://www.meetup.com/asaba-wordpress-meetup"
    },
@@ -289,7 +289,7 @@
     "url": "https://www.meetup.com/wpzaragoza"
    }
   ],
-  "toWatch": 140,
+  "toWatch": 136,
   "us": {
    "groups": 152,
    "met90": 57
@@ -4696,6 +4696,11 @@
      190
     ],
     [
+     547.3,
+     108.0,
+     197
+    ],
+    [
      159.9,
      145.1,
      212
@@ -4741,6 +4746,11 @@
      344
     ],
     [
+     535.1,
+     131.8,
+     356
+    ],
+    [
      160.9,
      147.2,
      369
@@ -4754,6 +4764,11 @@
      298.3,
      131.7,
      383
+    ],
+    [
+     503.4,
+     135.8,
+     461
     ],
     [
      519.7,
@@ -4774,6 +4789,16 @@
      518.9,
      107.7,
      520
+    ],
+    [
+     281.1,
+     128.0,
+     521
+    ],
+    [
+     167.5,
+     154.4,
+     528
     ],
     [
      493.1,
@@ -4801,6 +4826,11 @@
      600
     ],
     [
+     521.3,
+     124.9,
+     602
+    ],
+    [
      513.6,
      104.5,
      609
@@ -4821,6 +4851,21 @@
      629
     ],
     [
+     572.5,
+     126.6,
+     638
+    ],
+    [
+     566.0,
+     79.1,
+     639
+    ],
+    [
+     476.1,
+     135.7,
+     644
+    ],
+    [
      363.1,
      320.6,
      647
@@ -4829,6 +4874,11 @@
      702.3,
      197.3,
      661
+    ],
+    [
+     495.5,
+     97.3,
+     672
     ],
     [
      525.5,
@@ -4854,6 +4904,11 @@
      274.0,
      170.7,
      687
+    ],
+    [
+     269.4,
+     138.6,
+     694
     ],
     [
      267.0,
@@ -4886,16 +4941,16 @@
      706
     ]
    ],
-   "count": 50
+   "count": 61
   },
   "reactivation": {
    "from": "2026-07-20",
-   "to": "2026-12-10",
+   "to": "2026-12-11",
    "reactivated": [
     {
      "group": "WordPress NYC Meetup Group",
      "country": "USA",
-     "members": 8821,
+     "members": 8822,
      "gapDays": 138,
      "met": "2026-10-27",
      "url": "https://www.meetup.com/WordPressNYC"
@@ -4919,7 +4974,7 @@
     {
      "group": "WordPress Meetups Lahore",
      "country": "Pakistan",
-     "members": 5021,
+     "members": 5022,
      "gapDays": 105,
      "met": "2026-10-17",
      "url": "https://www.meetup.com/WordPress-Lahore"
@@ -4935,7 +4990,7 @@
     {
      "group": "WordPress Orlando",
      "country": "USA",
-     "members": 4447,
+     "members": 4446,
      "gapDays": 154,
      "met": "2026-12-09",
      "url": "https://www.meetup.com/wordpress-orlando"
@@ -4991,13 +5046,13 @@
     {
      "group": "WordPress Sydney",
      "country": "Australia",
-     "members": 3159,
+     "members": 3157,
      "gapDays": 161,
      "met": "2026-11-18",
      "url": "https://www.meetup.com/wordpress-sydney"
     },
     {
-     "group": "Jakarta WordPress Meetup",
+     "group": "WordPress Jakarta Indonesia",
      "country": "Indonesia",
      "members": 3140,
      "gapDays": 134,
@@ -5023,7 +5078,7 @@
     {
      "group": "Bengaluru WordPress",
      "country": "India",
-     "members": 2990,
+     "members": 2993,
      "gapDays": 126,
      "met": "2026-11-21",
      "url": "https://www.meetup.com/bengaluruwordpress"
@@ -5039,7 +5094,7 @@
     {
      "group": "Tokyo WordPress Meetup",
      "country": "Japan",
-     "members": 2825,
+     "members": 2826,
      "gapDays": 133,
      "met": "2026-11-21",
      "url": "https://www.meetup.com/tokyo-wordpress-meetup"
@@ -5079,7 +5134,7 @@
     {
      "group": "Kampala WordPress Meetup",
      "country": "Uganda",
-     "members": 2578,
+     "members": 2579,
      "gapDays": 125,
      "met": "2026-11-06",
      "url": "https://www.meetup.com/Kampala-WordPress-Meetup"
@@ -5111,15 +5166,15 @@
     {
      "group": "Porto WordPress Meetup",
      "country": "Portugal",
-     "members": 2336,
-     "gapDays": 154,
-     "met": "2026-11-26",
+     "members": 2339,
+     "gapDays": 168,
+     "met": "2026-12-10",
      "url": "https://www.meetup.com/wp-porto"
     },
     {
      "group": "WordPress Lisboa",
      "country": "Portugal",
-     "members": 2327,
+     "members": 2328,
      "gapDays": 126,
      "met": "2026-11-17",
      "url": "https://www.meetup.com/WordPress-Lisboa"
@@ -5215,7 +5270,7 @@
     {
      "group": "Lagos WordPress Community",
      "country": "Nigeria",
-     "members": 2074,
+     "members": 2075,
      "gapDays": 104,
      "met": "2026-07-31",
      "url": "https://www.meetup.com/lagos-wordpress-meetup-group"
@@ -5223,7 +5278,7 @@
     {
      "group": "Jinja WordPress Meetup",
      "country": "Uganda",
-     "members": 2062,
+     "members": 2063,
      "gapDays": 156,
      "met": "2026-10-11",
      "url": "https://www.meetup.com/Jinja-WordPress-Meetup"
@@ -5231,7 +5286,7 @@
     {
      "group": "Owerri WordPress Meetup",
      "country": "Nigeria",
-     "members": 2022,
+     "members": 2023,
      "gapDays": 147,
      "met": "2026-07-31",
      "url": "https://www.meetup.com/Owerri-WordPress-Meetup"
@@ -5239,7 +5294,7 @@
     {
      "group": "Bhubaneswar WordPress Meetup",
      "country": "India",
-     "members": 1951,
+     "members": 1962,
      "gapDays": 1203,
      "met": "2026-09-12",
      "url": "https://www.meetup.com/Bhubaneswar-WordPress-Meetup"
@@ -5255,7 +5310,7 @@
     {
      "group": "Agra WordPress Meetup",
      "country": "India",
-     "members": 1921,
+     "members": 1924,
      "gapDays": 657,
      "met": "2026-10-02",
      "url": "https://www.meetup.com/agra-wordpress-meetup"
@@ -5287,7 +5342,7 @@
     {
      "group": "Chattogram WordPress Meetup",
      "country": "Bangladesh",
-     "members": 1773,
+     "members": 1775,
      "gapDays": 279,
      "met": "2026-09-30",
      "url": "https://www.meetup.com/Chattogram-WordPress-Meetup"
@@ -5295,7 +5350,7 @@
     {
      "group": "WordPress Meetup Milano",
      "country": "Italy",
-     "members": 1761,
+     "members": 1762,
      "gapDays": 176,
      "met": "2026-12-09",
      "url": "https://www.meetup.com/wordpress-meetup-milano"
@@ -5367,7 +5422,7 @@
     {
      "group": "WordPress Paris",
      "country": "France",
-     "members": 1602,
+     "members": 1600,
      "gapDays": 119,
      "met": "2026-11-06",
      "url": "https://www.meetup.com/wordpress-ile-de-france"
@@ -5376,16 +5431,16 @@
      "group": "WordPress Nashville",
      "country": "USA",
      "members": 1591,
-     "gapDays": 280,
-     "met": "2026-12-08",
+     "gapDays": 282,
+     "met": "2026-12-10",
      "url": "https://www.meetup.com/wpnashville"
     },
     {
      "group": "Bucharest WordPress Meetup",
      "country": "Romania",
-     "members": 1574,
-     "gapDays": 147,
-     "met": "2026-11-19",
+     "members": 1575,
+     "gapDays": 168,
+     "met": "2026-12-10",
      "url": "https://www.meetup.com/bucharest-wordpress-meetup"
     },
     {
@@ -5432,8 +5487,8 @@
      "group": "WordPress North East",
      "country": "United Kingdom",
      "members": 1504,
-     "gapDays": 98,
-     "met": "2026-10-15",
+     "gapDays": 154,
+     "met": "2026-12-10",
      "url": "https://www.meetup.com/wp-north-east"
     },
     {
@@ -5479,7 +5534,7 @@
     {
      "group": "Rajshahi WordPress Meetup",
      "country": "Bangladesh",
-     "members": 1419,
+     "members": 1420,
      "gapDays": 190,
      "met": "2026-09-05",
      "url": "https://www.meetup.com/rajshahi-wordpress-meetup"
@@ -5487,9 +5542,9 @@
     {
      "group": "WordPress Meetup Torino",
      "country": "Italy",
-     "members": 1413,
-     "gapDays": 133,
-     "met": "2026-11-19",
+     "members": 1414,
+     "gapDays": 154,
+     "met": "2026-12-10",
      "url": "https://www.meetup.com/wordpress-meetup-torino"
     },
     {
@@ -5527,7 +5582,7 @@
     {
      "group": "Surabaya WordPress Meetup",
      "country": "Indonesia",
-     "members": 1311,
+     "members": 1313,
      "gapDays": 217,
      "met": "2026-11-13",
      "url": "https://www.meetup.com/surabaya-wordpress-meetup"
@@ -5575,7 +5630,7 @@
     {
      "group": "WordPress Meetup Utrecht",
      "country": "Netherlands",
-     "members": 1204,
+     "members": 1205,
      "gapDays": 231,
      "met": "2026-10-20",
      "url": "https://www.meetup.com/WordPress-Meetup-Utrecht"
@@ -5583,9 +5638,9 @@
     {
      "group": "Columbus WordPress Meetup",
      "country": "USA",
-     "members": 1200,
-     "gapDays": 126,
-     "met": "2026-11-12",
+     "members": 1201,
+     "gapDays": 154,
+     "met": "2026-12-10",
      "url": "https://www.meetup.com/wp-columbus"
     },
     {
@@ -5623,7 +5678,7 @@
     {
      "group": "The Albuquerque WordPress User Group",
      "country": "USA",
-     "members": 1139,
+     "members": 1137,
      "gapDays": 176,
      "met": "2026-12-09",
      "url": "https://www.meetup.com/albuquerque-wordpress"
@@ -5701,6 +5756,14 @@
      "url": "https://www.meetup.com/wordpress-in-nice"
     },
     {
+     "group": "WordPress Tarragona",
+     "country": "Spain",
+     "members": 1040,
+     "gapDays": 168,
+     "met": "2026-12-10",
+     "url": "https://www.meetup.com/wordpresstarragona"
+    },
+    {
      "group": "WordPress Gwinnett",
      "country": "USA",
      "members": 1030,
@@ -5711,7 +5774,7 @@
     {
      "group": "WordPress Meetup 010",
      "country": "Netherlands",
-     "members": 1030,
+     "members": 1029,
      "gapDays": 182,
      "met": "2026-11-24",
      "url": "https://www.meetup.com/Rotterdam-WordPress-Meetup"
@@ -5727,7 +5790,7 @@
     {
      "group": "WordPress Meetup Stuttgart",
      "country": "Germany",
-     "members": 1024,
+     "members": 1023,
      "gapDays": 126,
      "met": "2026-11-04",
      "url": "https://www.meetup.com/wpmeetup-stuttgart"
@@ -5775,7 +5838,7 @@
     {
      "group": "Pontevedra WordPress Meetup",
      "country": "Spain",
-     "members": 947,
+     "members": 948,
      "gapDays": 178,
      "met": "2026-11-21",
      "url": "https://www.meetup.com/pontevedra-wordpress-meetup"
@@ -5789,20 +5852,20 @@
      "url": "https://www.meetup.com/wordpress-mannheim"
     },
     {
+     "group": "WordPress Tangsel Indonesia",
+     "country": "Indonesia",
+     "members": 884,
+     "gapDays": 139,
+     "met": "2026-11-13",
+     "url": "https://www.meetup.com/tangsel-wordpress-meetup"
+    },
+    {
      "group": "WordPress Knoxville",
      "country": "USA",
      "members": 883,
      "gapDays": 182,
      "met": "2026-12-02",
      "url": "https://www.meetup.com/wordpressknoxville"
-    },
-    {
-     "group": "Tangsel WordPress Meetup",
-     "country": "Indonesia",
-     "members": 882,
-     "gapDays": 139,
-     "met": "2026-11-13",
-     "url": "https://www.meetup.com/tangsel-wordpress-meetup"
     },
     {
      "group": "Pokhara WordPress Meetup",
@@ -5815,7 +5878,7 @@
     {
      "group": "WordPress Meetup Shenzhen",
      "country": "China",
-     "members": 876,
+     "members": 875,
      "gapDays": 119,
      "met": "2026-11-15",
      "url": "https://www.meetup.com/wordpress-meetup-shenzhen"
@@ -5872,8 +5935,8 @@
      "group": "South Central Coast WordPress Adventure Group",
      "country": "USA",
      "members": 818,
-     "gapDays": 140,
-     "met": "2026-11-25",
+     "gapDays": 154,
+     "met": "2026-12-09",
      "url": "https://www.meetup.com/southcentralcoastwordpress"
     },
     {
@@ -5883,6 +5946,14 @@
      "gapDays": 119,
      "met": "2026-10-27",
      "url": "https://www.meetup.com/wordup"
+    },
+    {
+     "group": "Guwahati WordPress Meetup",
+     "country": "India",
+     "members": 803,
+     "gapDays": 441,
+     "met": "2026-09-20",
+     "url": "https://www.meetup.com/guwahati-wordpress-meetup"
     },
     {
      "group": "WordPress Meetup Genova",
@@ -5901,17 +5972,9 @@
      "url": "https://www.meetup.com/sanjosewp"
     },
     {
-     "group": "Guwahati WordPress Meetup",
-     "country": "India",
-     "members": 800,
-     "gapDays": 441,
-     "met": "2026-09-20",
-     "url": "https://www.meetup.com/guwahati-wordpress-meetup"
-    },
-    {
      "group": "WordPress Alwar",
      "country": "India",
-     "members": 794,
+     "members": 796,
      "gapDays": 293,
      "met": "2026-10-03",
      "url": "https://www.meetup.com/wpalwar"
@@ -5919,7 +5982,7 @@
     {
      "group": "Alcalá de Henares WordPress Meetup Group",
      "country": "Spain",
-     "members": 787,
+     "members": 788,
      "gapDays": 126,
      "met": "2026-10-21",
      "url": "https://www.meetup.com/alcala-de-henares-wordpress-meetup-group"
@@ -5927,7 +5990,7 @@
     {
      "group": "Kanagawa WordPress Meetup",
      "country": "Japan",
-     "members": 786,
+     "members": 787,
      "gapDays": 118,
      "met": "2026-11-07",
      "url": "https://www.meetup.com/kanagawa-wordpress-meetup"
@@ -5943,7 +6006,7 @@
     {
      "group": "Verona WordPress Meetup",
      "country": "Italy",
-     "members": 752,
+     "members": 753,
      "gapDays": 154,
      "met": "2026-11-17",
      "url": "https://www.meetup.com/Verona-WordPress-Meetup"
@@ -5983,10 +6046,18 @@
     {
      "group": "WordPress Lugo",
      "country": "Spain",
-     "members": 701,
+     "members": 702,
      "gapDays": 154,
      "met": "2026-11-26",
      "url": "https://www.meetup.com/wordpresslugo"
+    },
+    {
+     "group": "WordPress Meetup Koblenz",
+     "country": "Germany",
+     "members": 699,
+     "gapDays": 126,
+     "met": "2026-10-14",
+     "url": "https://www.meetup.com/wordpress-meetup-koblenz"
     },
     {
      "group": "Nantes WordPress Meetup",
@@ -5997,17 +6068,9 @@
      "url": "https://www.meetup.com/nantes-wordpress-meetup"
     },
     {
-     "group": "WordPress Meetup Koblenz",
-     "country": "Germany",
-     "members": 697,
-     "gapDays": 126,
-     "met": "2026-10-14",
-     "url": "https://www.meetup.com/wordpress-meetup-koblenz"
-    },
-    {
      "group": "WordPress Iloilo",
      "country": "Philippines",
-     "members": 690,
+     "members": 691,
      "gapDays": 231,
      "met": "2026-10-24",
      "url": "https://www.meetup.com/WordPress-Iloilo"
@@ -6063,9 +6126,9 @@
     {
      "group": "Tampere WordPress Meetup",
      "country": "Finland",
-     "members": 658,
-     "gapDays": 154,
-     "met": "2026-11-12",
+     "members": 659,
+     "gapDays": 182,
+     "met": "2026-12-10",
      "url": "https://www.meetup.com/tampere-wordpress-meetup"
     },
     {
@@ -6095,7 +6158,7 @@
     {
      "group": "JB WordPress Meetup | Johor Bahru",
      "country": "Malaysia",
-     "members": 633,
+     "members": 634,
      "gapDays": 133,
      "met": "2026-11-21",
      "url": "https://www.meetup.com/jb-wordpress-meetup"
@@ -6135,7 +6198,7 @@
     {
      "group": "Conyers WordPress Meetup",
      "country": "USA",
-     "members": 619,
+     "members": 620,
      "gapDays": 154,
      "met": "2026-11-26",
      "url": "https://www.meetup.com/Conyers-WordPress-Meetup"
@@ -6143,7 +6206,7 @@
     {
      "group": "WordPress Castelló",
      "country": "Spain",
-     "members": 617,
+     "members": 618,
      "gapDays": 225,
      "met": "2026-12-02",
      "url": "https://www.meetup.com/meetup-wordpress-castello"
@@ -6159,7 +6222,7 @@
     {
      "group": "Plovdiv WordPress Meetup",
      "country": "Bulgaria",
-     "members": 602,
+     "members": 603,
      "gapDays": 153,
      "met": "2026-11-17",
      "url": "https://www.meetup.com/plovdiv-wordpress-meetup"
@@ -6183,7 +6246,7 @@
     {
      "group": "Duhok WordPress Meetup",
      "country": "Iraq",
-     "members": 579,
+     "members": 580,
      "gapDays": 313,
      "met": "2026-08-27",
      "url": "https://www.meetup.com/Duhok-WordPress-Meetup"
@@ -6237,20 +6300,20 @@
      "url": "https://www.meetup.com/wordpresscebu"
     },
     {
+     "group": "WordPress Meetup Patna",
+     "country": "India",
+     "members": 566,
+     "gapDays": 638,
+     "met": "2026-11-22",
+     "url": "https://www.meetup.com/wordpress-meetup-patna"
+    },
+    {
      "group": "WordPress Collado Villalba",
      "country": "Spain",
      "members": 565,
      "gapDays": 149,
      "met": "2026-11-12",
      "url": "https://www.meetup.com/wordpress-collado-villalba"
-    },
-    {
-     "group": "WordPress Meetup Patna",
-     "country": "India",
-     "members": 564,
-     "gapDays": 638,
-     "met": "2026-11-22",
-     "url": "https://www.meetup.com/wordpress-meetup-patna"
     },
     {
      "group": "WordPress Meetup Frankfurt #wpFRA",
@@ -6287,7 +6350,7 @@
     {
      "group": "WordUp Kraków",
      "country": "Poland",
-     "members": 544,
+     "members": 545,
      "gapDays": 192,
      "met": "2026-11-19",
      "url": "https://www.meetup.com/wordup-krakow"
@@ -6391,7 +6454,7 @@
     {
      "group": "Benidorm WordPress Meetup",
      "country": "Spain",
-     "members": 463,
+     "members": 464,
      "gapDays": 128,
      "met": "2026-10-31",
      "url": "https://www.meetup.com/wordpress-benidorm"
@@ -6407,7 +6470,7 @@
     {
      "group": "Okayama WordPress Meetup",
      "country": "Japan",
-     "members": 438,
+     "members": 439,
      "gapDays": 223,
      "met": "2026-11-13",
      "url": "https://www.meetup.com/Okayama-WordPress-Meetup"
@@ -6419,6 +6482,14 @@
      "gapDays": 154,
      "met": "2026-12-09",
      "url": "https://www.meetup.com/wp-meetup-dresden"
+    },
+    {
+     "group": "Durham Region WordPress Meetup - WP Durham",
+     "country": "Canada",
+     "members": 430,
+     "gapDays": 210,
+     "met": "2026-12-10",
+     "url": "https://www.meetup.com/durham-wordpress-meetup"
     },
     {
      "group": "Bhavnagar WordPress Meetup",
@@ -6503,7 +6574,7 @@
     {
      "group": "Niigata WordPress Meetup",
      "country": "Japan",
-     "members": 378,
+     "members": 379,
      "gapDays": 395,
      "met": "2026-09-20",
      "url": "https://www.meetup.com/Niigata-WordPress-Meetup"
@@ -6519,7 +6590,7 @@
     {
      "group": "WordPress Meetup Ostrava",
      "country": "Czech Republic",
-     "members": 368,
+     "members": 369,
      "gapDays": 158,
      "met": "2026-12-07",
      "url": "https://www.meetup.com/wordpress-ostrava"
@@ -6527,7 +6598,7 @@
     {
      "group": "Malang WordPress Meetup",
      "country": "Indonesia",
-     "members": 365,
+     "members": 366,
      "gapDays": 173,
      "met": "2026-11-13",
      "url": "https://www.meetup.com/malang-wordpress-meetup"
@@ -6575,7 +6646,7 @@
     {
      "group": "WordPress Meetup Erfurt",
      "country": "Germany",
-     "members": 338,
+     "members": 339,
      "gapDays": 182,
      "met": "2026-12-08",
      "url": "https://www.meetup.com/erfurt-wordpress-meetup"
@@ -6647,7 +6718,7 @@
     {
      "group": "Shinshu WordPress Meetup",
      "country": "Japan",
-     "members": 299,
+     "members": 300,
      "gapDays": 119,
      "met": "2026-07-25",
      "url": "https://www.meetup.com/Shinshu-WordPress-Meetup"
@@ -6719,7 +6790,7 @@
     {
      "group": "Zamboanga WordPress Meetup",
      "country": "Philippines",
-     "members": 265,
+     "members": 266,
      "gapDays": 153,
      "met": "2026-11-27",
      "url": "https://www.meetup.com/zamboanga-wordpress-meetup"
@@ -6727,7 +6798,7 @@
     {
      "group": "Zamora WordPress Meetup Group",
      "country": "Spain",
-     "members": 258,
+     "members": 259,
      "gapDays": 98,
      "met": "2026-09-23",
      "url": "https://www.meetup.com/zamora-wordpress-meetup-group"
@@ -6739,6 +6810,14 @@
      "gapDays": 144,
      "met": "2026-10-31",
      "url": "https://www.meetup.com/mukono-wordpress-meetup"
+    },
+    {
+     "group": "Wrocław WordPress Meetup",
+     "country": "Poland",
+     "members": 253,
+     "gapDays": 182,
+     "met": "2026-12-10",
+     "url": "https://www.meetup.com/wordpress-wroclaw"
     },
     {
      "group": "Seoul WordPress Meetup",
@@ -6767,7 +6846,7 @@
     {
      "group": "Luweero WordPress Meetup Group",
      "country": "Uganda",
-     "members": 217,
+     "members": 218,
      "gapDays": 120,
      "met": "2026-10-03",
      "url": "https://www.meetup.com/luweero-wordpress-meetup-group"
@@ -6871,7 +6950,7 @@
     {
      "group": "Hutchinson WordPress Meetup",
      "country": "USA",
-     "members": 166,
+     "members": 167,
      "gapDays": 182,
      "met": "2026-11-10",
      "url": "https://www.meetup.com/hutchinson-wordpress-meetup"
@@ -6915,6 +6994,14 @@
      "gapDays": 154,
      "met": "2026-11-25",
      "url": "https://www.meetup.com/kuching-wordpress-meetup"
+    },
+    {
+     "group": "WordPress Meetup Terni",
+     "country": "Italy",
+     "members": 128,
+     "gapDays": 155,
+     "met": "2026-12-10",
+     "url": "https://www.meetup.com/WordPress-Meetup-Terni"
     },
     {
      "group": "WordPress Meetup Luzern (Lucerne)",
@@ -6983,7 +7070,7 @@
     {
      "group": "Kaliro WordPress Meetup",
      "country": "Uganda",
-     "members": 79,
+     "members": 80,
      "gapDays": 179,
      "met": "2026-12-05",
      "url": "https://www.meetup.com/kaliro-wordpress-meetup"
@@ -7015,7 +7102,7 @@
     {
      "group": "Glendive WordPress Meetup",
      "country": "USA",
-     "members": 38,
+     "members": 39,
      "gapDays": 154,
      "met": "2026-11-12",
      "url": "https://www.meetup.com/Glendive-WordPress-Meetup"
@@ -7073,7 +7160,7 @@
     {
      "group": "WordPress Melbourne User Group",
      "country": "Australia",
-     "members": 2575,
+     "members": 2576,
      "last": "2026-07-13",
      "url": "https://www.meetup.com/WordPress-Melbourne",
      "cat": "Fading"
@@ -7097,7 +7184,7 @@
     {
      "group": "Thessaloníki WordPress Meetup",
      "country": "Greece",
-     "members": 1635,
+     "members": 1636,
      "last": "2026-05-13",
      "url": "https://www.meetup.com/wordpress_skg",
      "cat": "Fading"
@@ -7129,7 +7216,7 @@
     {
      "group": "Entebbe WordPress Meetup",
      "country": "Uganda",
-     "members": 1420,
+     "members": 1422,
      "last": "2026-07-04",
      "url": "https://www.meetup.com/Entebbe-WordPress-Meetup",
      "cat": "Fading"
@@ -7153,7 +7240,7 @@
     {
      "group": "Meetup WordPress POA",
      "country": "Brazil",
-     "members": 1286,
+     "members": 1287,
      "last": "2026-04-22",
      "url": "https://www.meetup.com/wp-poa",
      "cat": "Fading"
@@ -7249,7 +7336,7 @@
     {
      "group": "Bhilwara WordPress Meetup",
      "country": "India",
-     "members": 506,
+     "members": 507,
      "last": "2026-05-25",
      "url": "https://www.meetup.com/Bhilwara-WordPress-Meetup",
      "cat": "Fading"
@@ -7276,14 +7363,6 @@
      "members": 448,
      "last": "2026-05-09",
      "url": "https://www.meetup.com/sylhet-wordpress-meetup",
-     "cat": "Fading"
-    },
-    {
-     "group": "Durham Region WordPress Meetup - WP Durham",
-     "country": "Canada",
-     "members": 424,
-     "last": "2026-05-14",
-     "url": "https://www.meetup.com/durham-wordpress-meetup",
      "cat": "Fading"
     },
     {
@@ -7329,7 +7408,7 @@
     {
      "group": "Antananarivo WordPress Meetup Group",
      "country": "Madagascar",
-     "members": 334,
+     "members": 335,
      "last": "2026-06-19",
      "url": "https://www.meetup.com/wordpressmg",
      "cat": "Fading"
@@ -7377,7 +7456,7 @@
     {
      "group": "WordPress Meetup Lecce",
      "country": "Italy",
-     "members": 279,
+     "members": 280,
      "last": "2026-07-17",
      "url": "https://www.meetup.com/wordpress-meetup-lecce",
      "cat": "Fading"
@@ -7388,14 +7467,6 @@
      "members": 258,
      "last": "2026-06-15",
      "url": "https://www.meetup.com/sudsauerland-wordpress-meetup-group",
-     "cat": "Fading"
-    },
-    {
-     "group": "Wrocław WordPress Meetup",
-     "country": "Poland",
-     "members": 253,
-     "last": "2026-06-11",
-     "url": "https://www.meetup.com/wordpress-wroclaw",
      "cat": "Fading"
     },
     {
@@ -7465,7 +7536,7 @@
     {
      "group": "WordPress Algemesí Meetup",
      "country": "Spain",
-     "members": 164,
+     "members": 165,
      "last": "2026-06-18",
      "url": "https://www.meetup.com/wordpress-algemesi-meetup",
      "cat": "Fading"
@@ -7476,14 +7547,6 @@
      "members": 136,
      "last": "2026-06-09",
      "url": "https://www.meetup.com/wordpress-oslo",
-     "cat": "Fading"
-    },
-    {
-     "group": "WordPress Meetup Terni",
-     "country": "Italy",
-     "members": 128,
-     "last": "2026-07-08",
-     "url": "https://www.meetup.com/WordPress-Meetup-Terni",
      "cat": "Fading"
     },
     {
@@ -7543,7 +7606,7 @@
      "cat": "Fading"
     }
    ],
-   "membersBack": 297093
+   "membersBack": 299009
   },
   "allGroups": [
    {
@@ -7604,7 +7667,7 @@
     "lastInPerson": "",
     "lastOnline": "2026-08-16",
     "inPerson365": 0,
-    "online365": 15
+    "online365": 13
    },
    {
     "id": 617,
@@ -7659,7 +7722,7 @@
     "group": "WordPress NYC Meetup Group",
     "city": "New York",
     "country": "USA",
-    "members": 8821,
+    "members": 8822,
     "last": "2026-10-27",
     "url": "https://www.meetup.com/WordPressNYC",
     "leaders": [
@@ -7871,7 +7934,7 @@
     "group": "WordPress Meetups Lahore",
     "city": "Lahore",
     "country": "Pakistan",
-    "members": 5021,
+    "members": 5022,
     "last": "2026-10-17",
     "url": "https://www.meetup.com/WordPress-Lahore",
     "leaders": [
@@ -7995,7 +8058,7 @@
     "group": "WordPress Orlando",
     "city": "Orlando",
     "country": "USA",
-    "members": 4447,
+    "members": 4446,
     "last": "2026-12-09",
     "url": "https://www.meetup.com/wordpress-orlando",
     "leaders": [
@@ -8047,7 +8110,7 @@
     "cat": "Active",
     "lastInPerson": "2026-12-09",
     "lastOnline": "",
-    "inPerson365": 13,
+    "inPerson365": 12,
     "online365": 0
    },
    {
@@ -8131,7 +8194,7 @@
     "cat": "Fading",
     "lastInPerson": "2026-06-24",
     "lastOnline": "",
-    "inPerson365": 9,
+    "inPerson365": 8,
     "online365": 0
    },
    {
@@ -8423,7 +8486,7 @@
     "group": "WordPress Sydney",
     "city": "Sydney",
     "country": "Australia",
-    "members": 3159,
+    "members": 3157,
     "last": "2026-11-18",
     "url": "https://www.meetup.com/wordpress-sydney",
     "leaders": [
@@ -8444,7 +8507,7 @@
    },
    {
     "id": 659,
-    "group": "Jakarta WordPress Meetup",
+    "group": "WordPress Jakarta Indonesia",
     "city": "Jakarta",
     "country": "Indonesia",
     "members": 3140,
@@ -8631,7 +8694,7 @@
     "group": "Bengaluru WordPress",
     "city": "Bangalore",
     "country": "India",
-    "members": 2990,
+    "members": 2993,
     "last": "2026-11-21",
     "url": "https://www.meetup.com/bengaluruwordpress",
     "leaders": [
@@ -8719,7 +8782,7 @@
     "group": "Tokyo WordPress Meetup",
     "city": "Tokyo",
     "country": "Japan",
-    "members": 2825,
+    "members": 2826,
     "last": "2026-11-21",
     "url": "https://www.meetup.com/tokyo-wordpress-meetup",
     "leaders": [
@@ -9011,7 +9074,7 @@
     "cat": "Active",
     "lastInPerson": "2026-11-12",
     "lastOnline": "",
-    "inPerson365": 3,
+    "inPerson365": 2,
     "online365": 0
    },
    {
@@ -9119,7 +9182,7 @@
     "group": "Kampala WordPress Meetup",
     "city": "Kampala",
     "country": "Uganda",
-    "members": 2578,
+    "members": 2579,
     "last": "2026-11-06",
     "url": "https://www.meetup.com/Kampala-WordPress-Meetup",
     "leaders": [
@@ -9147,7 +9210,7 @@
     "group": "WordPress Melbourne User Group",
     "city": "Melbourne",
     "country": "Australia",
-    "members": 2575,
+    "members": 2576,
     "last": "2026-07-13",
     "url": "https://www.meetup.com/WordPress-Melbourne",
     "leaders": [
@@ -9387,8 +9450,8 @@
     "group": "Porto WordPress Meetup",
     "city": "Porto",
     "country": "Portugal",
-    "members": 2336,
-    "last": "2026-11-26",
+    "members": 2339,
+    "last": "2026-12-10",
     "url": "https://www.meetup.com/wp-porto",
     "leaders": [
      {
@@ -9409,9 +9472,9 @@
      }
     ],
     "cat": "Active",
-    "lastInPerson": "2026-11-26",
+    "lastInPerson": "2026-12-10",
     "lastOnline": "",
-    "inPerson365": 12,
+    "inPerson365": 13,
     "online365": 0
    },
    {
@@ -9419,7 +9482,7 @@
     "group": "WordPress Lisboa",
     "city": "Lisbon",
     "country": "Portugal",
-    "members": 2327,
+    "members": 2328,
     "last": "2026-11-17",
     "url": "https://www.meetup.com/WordPress-Lisboa",
     "leaders": [
@@ -9767,7 +9830,7 @@
     "group": "Kanpur WordPress Meetup",
     "city": "Kanpur",
     "country": "India",
-    "members": 2181,
+    "members": 2182,
     "last": "2026-01-04",
     "url": "https://www.meetup.com/wordpress-kanpur",
     "leaders": [
@@ -9835,7 +9898,7 @@
     "group": "Evanston WordPress Community",
     "city": "Evanston",
     "country": "USA",
-    "members": 2126,
+    "members": 2125,
     "last": "2025-10-29",
     "url": "https://www.meetup.com/evanston-wordpress",
     "leaders": [
@@ -10127,7 +10190,7 @@
     "group": "Lagos WordPress Community",
     "city": "Lagos",
     "country": "Nigeria",
-    "members": 2074,
+    "members": 2075,
     "last": "2026-07-31",
     "url": "https://www.meetup.com/lagos-wordpress-meetup-group",
     "leaders": [
@@ -10175,7 +10238,7 @@
     "group": "Jinja WordPress Meetup",
     "city": "Jinja",
     "country": "Uganda",
-    "members": 2062,
+    "members": 2063,
     "last": "2026-10-11",
     "url": "https://www.meetup.com/Jinja-WordPress-Meetup",
     "leaders": [
@@ -10243,7 +10306,7 @@
     "group": "Owerri WordPress Meetup",
     "city": "Owerri",
     "country": "Nigeria",
-    "members": 2022,
+    "members": 2023,
     "last": "2026-07-31",
     "url": "https://www.meetup.com/Owerri-WordPress-Meetup",
     "leaders": [
@@ -10261,6 +10324,30 @@
     "lastOnline": "",
     "inPerson365": 3,
     "online365": 0
+   },
+   {
+    "id": 406,
+    "group": "Bhubaneswar WordPress Meetup",
+    "city": "Bhubaneswar",
+    "country": "India",
+    "members": 1962,
+    "last": "2026-09-12",
+    "url": "https://www.meetup.com/Bhubaneswar-WordPress-Meetup",
+    "leaders": [
+     {
+      "n": "Basanta Kumar Moharana",
+      "u": "https://www.meetup.com/members/31430672/"
+     },
+     {
+      "n": "Rabijit Khuntia",
+      "u": "https://www.meetup.com/members/228558890/"
+     }
+    ],
+    "cat": "Active",
+    "lastInPerson": "",
+    "lastOnline": "2026-09-12",
+    "inPerson365": 0,
+    "online365": 1
    },
    {
     "id": 355,
@@ -10289,30 +10376,6 @@
     "lastOnline": "",
     "inPerson365": 0,
     "online365": 0
-   },
-   {
-    "id": 406,
-    "group": "Bhubaneswar WordPress Meetup",
-    "city": "Bhubaneswar",
-    "country": "India",
-    "members": 1951,
-    "last": "2026-09-12",
-    "url": "https://www.meetup.com/Bhubaneswar-WordPress-Meetup",
-    "leaders": [
-     {
-      "n": "Basanta Kumar Moharana",
-      "u": "https://www.meetup.com/members/31430672/"
-     },
-     {
-      "n": "Rabijit Khuntia",
-      "u": "https://www.meetup.com/members/228558890/"
-     }
-    ],
-    "cat": "Active",
-    "lastInPerson": "",
-    "lastOnline": "2026-09-12",
-    "inPerson365": 0,
-    "online365": 1
    },
    {
     "id": 322,
@@ -10367,7 +10430,7 @@
     "group": "Agra WordPress Meetup",
     "city": "Agra",
     "country": "India",
-    "members": 1921,
+    "members": 1924,
     "last": "2026-10-02",
     "url": "https://www.meetup.com/agra-wordpress-meetup",
     "leaders": [
@@ -10647,7 +10710,7 @@
     "group": "Chattogram WordPress Meetup",
     "city": "Chattagam",
     "country": "Bangladesh",
-    "members": 1773,
+    "members": 1775,
     "last": "2026-09-30",
     "url": "https://www.meetup.com/Chattogram-WordPress-Meetup",
     "leaders": [
@@ -10735,7 +10798,7 @@
     "group": "WordPress Meetup Milano",
     "city": "Milano",
     "country": "Italy",
-    "members": 1761,
+    "members": 1762,
     "last": "2026-12-09",
     "url": "https://www.meetup.com/wordpress-meetup-milano",
     "leaders": [
@@ -10803,7 +10866,7 @@
     "cat": "Active",
     "lastInPerson": "2026-12-09",
     "lastOnline": "",
-    "inPerson365": 12,
+    "inPerson365": 11,
     "online365": 0
    },
    {
@@ -11047,7 +11110,7 @@
     "group": "Thessaloníki WordPress Meetup",
     "city": "Thessaloníki",
     "country": "Greece",
-    "members": 1635,
+    "members": 1636,
     "last": "2026-05-13",
     "url": "https://www.meetup.com/wordpress_skg",
     "leaders": [
@@ -11139,7 +11202,7 @@
     "group": "WordPress Paris",
     "city": "Paris",
     "country": "France",
-    "members": 1602,
+    "members": 1600,
     "last": "2026-11-06",
     "url": "https://www.meetup.com/wordpress-ile-de-france",
     "leaders": [
@@ -11176,7 +11239,7 @@
     "city": "Nashville",
     "country": "USA",
     "members": 1591,
-    "last": "2026-12-08",
+    "last": "2026-12-10",
     "url": "https://www.meetup.com/wpnashville",
     "leaders": [
      {
@@ -11198,17 +11261,17 @@
     ],
     "cat": "Active",
     "lastInPerson": "2026-03-03",
-    "lastOnline": "2026-12-08",
+    "lastOnline": "2026-12-10",
     "inPerson365": 2,
-    "online365": 3
+    "online365": 4
    },
    {
     "id": 638,
     "group": "Bucharest WordPress Meetup",
     "city": "Bucharest",
     "country": "Romania",
-    "members": 1574,
-    "last": "2026-11-19",
+    "members": 1575,
+    "last": "2026-12-10",
     "url": "https://www.meetup.com/bucharest-wordpress-meetup",
     "leaders": [
      {
@@ -11225,9 +11288,9 @@
      }
     ],
     "cat": "Active",
-    "lastInPerson": "2026-11-19",
+    "lastInPerson": "2026-12-10",
     "lastOnline": "",
-    "inPerson365": 12,
+    "inPerson365": 13,
     "online365": 0
    },
    {
@@ -11516,7 +11579,7 @@
     "city": "Newcastle Upon Tyne",
     "country": "United Kingdom",
     "members": 1504,
-    "last": "2026-10-15",
+    "last": "2026-12-10",
     "url": "https://www.meetup.com/wp-north-east",
     "leaders": [
      {
@@ -11525,9 +11588,9 @@
      }
     ],
     "cat": "Active",
-    "lastInPerson": "2026-10-15",
+    "lastInPerson": "2026-12-10",
     "lastOnline": "2026-04-30",
-    "inPerson365": 8,
+    "inPerson365": 9,
     "online365": 2
    },
    {
@@ -11599,7 +11662,7 @@
     "group": "Varanasi WordPress Meetup",
     "city": "Varanasi",
     "country": "India",
-    "members": 1486,
+    "members": 1489,
     "last": "2025-06-15",
     "url": "https://www.meetup.com/wpvaranasi",
     "leaders": [
@@ -11846,7 +11909,7 @@
     "group": "Entebbe WordPress Meetup",
     "city": "Entebbe",
     "country": "Uganda",
-    "members": 1420,
+    "members": 1422,
     "last": "2026-07-04",
     "url": "https://www.meetup.com/Entebbe-WordPress-Meetup",
     "leaders": [
@@ -11870,7 +11933,7 @@
     "group": "Rajshahi WordPress Meetup",
     "city": "Rajshahi",
     "country": "Bangladesh",
-    "members": 1419,
+    "members": 1420,
     "last": "2026-09-05",
     "url": "https://www.meetup.com/rajshahi-wordpress-meetup",
     "leaders": [
@@ -11902,8 +11965,8 @@
     "group": "WordPress Meetup Torino",
     "city": "Torino",
     "country": "Italy",
-    "members": 1413,
-    "last": "2026-11-19",
+    "members": 1414,
+    "last": "2026-12-10",
     "url": "https://www.meetup.com/wordpress-meetup-torino",
     "leaders": [
      {
@@ -11928,9 +11991,41 @@
      }
     ],
     "cat": "Active",
-    "lastInPerson": "2026-11-19",
+    "lastInPerson": "2026-12-10",
     "lastOnline": "",
-    "inPerson365": 8,
+    "inPerson365": 9,
+    "online365": 0
+   },
+   {
+    "id": 358,
+    "group": "Comunidad WordPress Quito",
+    "city": "Quito",
+    "country": "Ecuador",
+    "members": 1410,
+    "last": "2023-07-29",
+    "url": "https://www.meetup.com/wordpress-quito",
+    "leaders": [
+     {
+      "n": "Juan Calderon",
+      "u": "https://www.meetup.com/members/34211872/"
+     },
+     {
+      "n": "Pablo Hernández (OtakuPahp)",
+      "u": "https://www.meetup.com/members/192511987/"
+     },
+     {
+      "n": "Verónica Lopez",
+      "u": "https://www.meetup.com/members/261488194/"
+     },
+     {
+      "n": "Simón Zambrano",
+      "u": "https://www.meetup.com/members/362558389/"
+     }
+    ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
     "online365": 0
    },
    {
@@ -11978,38 +12073,6 @@
     "online365": 2
    },
    {
-    "id": 358,
-    "group": "Comunidad WordPress Quito",
-    "city": "Quito",
-    "country": "Ecuador",
-    "members": 1407,
-    "last": "2023-07-29",
-    "url": "https://www.meetup.com/wordpress-quito",
-    "leaders": [
-     {
-      "n": "Juan Calderon",
-      "u": "https://www.meetup.com/members/34211872/"
-     },
-     {
-      "n": "Pablo Hernández (OtakuPahp)",
-      "u": "https://www.meetup.com/members/192511987/"
-     },
-     {
-      "n": "Verónica Lopez",
-      "u": "https://www.meetup.com/members/261488194/"
-     },
-     {
-      "n": "Simón Zambrano",
-      "u": "https://www.meetup.com/members/362558389/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
-   },
-   {
     "id": 260,
     "group": "WordPress Istanbul",
     "city": "Istanbul",
@@ -12054,7 +12117,7 @@
     "group": "Asaba WordPress Meetup Group",
     "city": "Asaba",
     "country": "Nigeria",
-    "members": 1398,
+    "members": 1403,
     "last": "2024-11-02",
     "url": "https://www.meetup.com/asaba-wordpress-meetup",
     "leaders": [
@@ -12274,6 +12337,26 @@
     "online365": 0
    },
    {
+    "id": 164,
+    "group": "Multan WordPress Meetup",
+    "city": "Multan",
+    "country": "Pakistan",
+    "members": 1321,
+    "last": "2024-04-27",
+    "url": "https://www.meetup.com/multan-wordpress-meetup",
+    "leaders": [
+     {
+      "n": "Muhammad Fayyaz",
+      "u": "https://www.meetup.com/members/377397174/"
+     }
+    ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
     "id": 645,
     "group": "WordPress Pittsburgh",
     "city": "Pittsburgh",
@@ -12318,31 +12401,11 @@
     "online365": 1
    },
    {
-    "id": 164,
-    "group": "Multan WordPress Meetup",
-    "city": "Multan",
-    "country": "Pakistan",
-    "members": 1317,
-    "last": "2024-04-27",
-    "url": "https://www.meetup.com/multan-wordpress-meetup",
-    "leaders": [
-     {
-      "n": "Muhammad Fayyaz",
-      "u": "https://www.meetup.com/members/377397174/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
-   },
-   {
     "id": 472,
     "group": "Surabaya WordPress Meetup",
     "city": "Surabaya",
     "country": "Indonesia",
-    "members": 1311,
+    "members": 1313,
     "last": "2026-11-13",
     "url": "https://www.meetup.com/surabaya-wordpress-meetup",
     "leaders": [
@@ -12470,7 +12533,7 @@
     "group": "Meetup WordPress POA",
     "city": "Porto Alegre",
     "country": "Brazil",
-    "members": 1286,
+    "members": 1287,
     "last": "2026-04-22",
     "url": "https://www.meetup.com/wp-poa",
     "leaders": [
@@ -12846,7 +12909,7 @@
     "group": "WordPress Meetup Utrecht",
     "city": "Utrecht",
     "country": "Netherlands",
-    "members": 1204,
+    "members": 1205,
     "last": "2026-10-20",
     "url": "https://www.meetup.com/WordPress-Meetup-Utrecht",
     "leaders": [
@@ -12878,8 +12941,8 @@
     "group": "Columbus WordPress Meetup",
     "city": "Columbus",
     "country": "USA",
-    "members": 1200,
-    "last": "2026-11-12",
+    "members": 1201,
+    "last": "2026-12-10",
     "url": "https://www.meetup.com/wp-columbus",
     "leaders": [
      {
@@ -12901,9 +12964,9 @@
     ],
     "cat": "Active",
     "lastInPerson": "",
-    "lastOnline": "2026-11-12",
+    "lastOnline": "2026-12-10",
     "inPerson365": 0,
-    "online365": 12
+    "online365": 13
    },
    {
     "id": 509,
@@ -12942,7 +13005,7 @@
     "group": "WordPress Aba Community",
     "city": "Aba",
     "country": "Nigeria",
-    "members": 1196,
+    "members": 1198,
     "last": "2026-07-25",
     "url": "https://www.meetup.com/wp-abia",
     "leaders": [
@@ -13022,7 +13085,7 @@
     "group": "Boulder WP Meetup",
     "city": "Boulder",
     "country": "USA",
-    "members": 1163,
+    "members": 1162,
     "last": "2026-10-07",
     "url": "https://www.meetup.com/boulderwp",
     "leaders": [],
@@ -13037,7 +13100,7 @@
     "group": "Marseille WordPress Meetup",
     "city": "Marseille",
     "country": "France",
-    "members": 1158,
+    "members": 1157,
     "last": "2025-12-17",
     "url": "https://www.meetup.com/Marseille-WordPress-Meetup",
     "leaders": [
@@ -13185,6 +13248,46 @@
     "online365": 4
    },
    {
+    "id": 394,
+    "group": "Ajmer WordPress Community",
+    "city": "Ajmer",
+    "country": "India",
+    "members": 1146,
+    "last": "2026-07-26",
+    "url": "https://www.meetup.com/ajmer-wordpress-meetup",
+    "leaders": [
+     {
+      "n": "Pooja Derashri",
+      "u": "https://www.meetup.com/members/240352326/"
+     },
+     {
+      "n": "Anand Upadhyay",
+      "u": "https://www.meetup.com/members/238256952/"
+     },
+     {
+      "n": "Hardik Sharma",
+      "u": "https://www.meetup.com/members/241937470/"
+     },
+     {
+      "n": "BHUPENDRA SINGH SHEKHAWAT",
+      "u": "https://www.meetup.com/members/241937856/"
+     },
+     {
+      "n": "Gajendra Singh",
+      "u": "https://www.meetup.com/members/386736151/"
+     },
+     {
+      "n": "Priyanshii Vijayvargiya",
+      "u": "https://www.meetup.com/members/370690820/"
+     }
+    ],
+    "cat": "Fading",
+    "lastInPerson": "2026-07-26",
+    "lastOnline": "",
+    "inPerson365": 5,
+    "online365": 0
+   },
+   {
     "id": 676,
     "group": "WPJax / WordPress Jacksonville",
     "city": "Jacksonville",
@@ -13222,46 +13325,6 @@
     "lastInPerson": "",
     "lastOnline": "",
     "inPerson365": 0,
-    "online365": 0
-   },
-   {
-    "id": 394,
-    "group": "Ajmer WordPress Community",
-    "city": "Ajmer",
-    "country": "India",
-    "members": 1144,
-    "last": "2026-07-26",
-    "url": "https://www.meetup.com/ajmer-wordpress-meetup",
-    "leaders": [
-     {
-      "n": "Pooja Derashri",
-      "u": "https://www.meetup.com/members/240352326/"
-     },
-     {
-      "n": "Anand Upadhyay",
-      "u": "https://www.meetup.com/members/238256952/"
-     },
-     {
-      "n": "Hardik Sharma",
-      "u": "https://www.meetup.com/members/241937470/"
-     },
-     {
-      "n": "BHUPENDRA SINGH SHEKHAWAT",
-      "u": "https://www.meetup.com/members/241937856/"
-     },
-     {
-      "n": "Gajendra Singh",
-      "u": "https://www.meetup.com/members/386736151/"
-     },
-     {
-      "n": "Priyanshii Vijayvargiya",
-      "u": "https://www.meetup.com/members/370690820/"
-     }
-    ],
-    "cat": "Fading",
-    "lastInPerson": "2026-07-26",
-    "lastOnline": "",
-    "inPerson365": 5,
     "online365": 0
    },
    {
@@ -13309,7 +13372,7 @@
     "group": "The Albuquerque WordPress User Group",
     "city": "Albuquerque",
     "country": "USA",
-    "members": 1139,
+    "members": 1137,
     "last": "2026-12-09",
     "url": "https://www.meetup.com/albuquerque-wordpress",
     "leaders": [
@@ -13331,9 +13394,9 @@
      }
     ],
     "cat": "Active",
-    "lastInPerson": "2026-11-17",
+    "lastInPerson": "2026-12-09",
     "lastOnline": "",
-    "inPerson365": 16,
+    "inPerson365": 17,
     "online365": 0
    },
    {
@@ -13630,7 +13693,7 @@
     "lastInPerson": "2026-12-01",
     "lastOnline": "2026-12-08",
     "inPerson365": 6,
-    "online365": 25
+    "online365": 24
    },
    {
     "id": 620,
@@ -13777,8 +13840,8 @@
     "group": "WordPress Tarragona",
     "city": "Tarragona",
     "country": "Spain",
-    "members": 1038,
-    "last": "2026-07-30",
+    "members": 1040,
+    "last": "2026-12-10",
     "url": "https://www.meetup.com/wordpresstarragona",
     "leaders": [
      {
@@ -13798,10 +13861,10 @@
       "u": "https://www.meetup.com/members/183546426/"
      }
     ],
-    "cat": "Fading",
-    "lastInPerson": "2026-07-30",
+    "cat": "Active",
+    "lastInPerson": "2026-12-10",
     "lastOnline": "",
-    "inPerson365": 11,
+    "inPerson365": 12,
     "online365": 0
    },
    {
@@ -13865,11 +13928,31 @@
     "online365": 0
    },
    {
+    "id": 175,
+    "group": "Hisar (Haryana) WordPress Meetup Group",
+    "city": "Hisar",
+    "country": "India",
+    "members": 1029,
+    "last": "2025-12-02",
+    "url": "https://www.meetup.com/hisar-wordpress-meetup-group",
+    "leaders": [
+     {
+      "n": "Gautam Garg",
+      "u": "https://www.meetup.com/members/380522930/"
+     }
+    ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "2025-12-03",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
     "id": 668,
     "group": "WordPress Meetup 010",
     "city": "Rotterdam",
     "country": "Netherlands",
-    "members": 1030,
+    "members": 1029,
     "last": "2026-11-24",
     "url": "https://www.meetup.com/Rotterdam-WordPress-Meetup",
     "leaders": [
@@ -13894,26 +13977,6 @@
     "lastInPerson": "2026-11-24",
     "lastOnline": "",
     "inPerson365": 4,
-    "online365": 0
-   },
-   {
-    "id": 175,
-    "group": "Hisar (Haryana) WordPress Meetup Group",
-    "city": "Hisar",
-    "country": "India",
-    "members": 1026,
-    "last": "2025-12-02",
-    "url": "https://www.meetup.com/hisar-wordpress-meetup-group",
-    "leaders": [
-     {
-      "n": "Gautam Garg",
-      "u": "https://www.meetup.com/members/380522930/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "2025-12-03",
-    "inPerson365": 0,
     "online365": 0
    },
    {
@@ -13957,7 +14020,7 @@
     "group": "WordPress Meetup Stuttgart",
     "city": "Stuttgart",
     "country": "Germany",
-    "members": 1024,
+    "members": 1023,
     "last": "2026-11-04",
     "url": "https://www.meetup.com/wpmeetup-stuttgart",
     "leaders": [
@@ -14333,7 +14396,7 @@
     "group": "Pontevedra WordPress Meetup",
     "city": "Pontevedra",
     "country": "Spain",
-    "members": 947,
+    "members": 948,
     "last": "2026-11-21",
     "url": "https://www.meetup.com/pontevedra-wordpress-meetup",
     "leaders": [
@@ -14373,7 +14436,7 @@
     "group": "WordPress Rangpur Meetup",
     "city": "Rangpur",
     "country": "Bangladesh",
-    "members": 941,
+    "members": 942,
     "last": "2026-02-27",
     "url": "https://www.meetup.com/WordPress-Rangpur-Meetup",
     "leaders": [
@@ -14453,7 +14516,7 @@
     "group": "Bogura WordPress Meetup",
     "city": "Bogora",
     "country": "Bangladesh",
-    "members": 934,
+    "members": 935,
     "last": "2026-01-07",
     "url": "https://www.meetup.com/bogora-wordpress-meetup",
     "leaders": [
@@ -14669,35 +14732,11 @@
     "online365": 0
    },
    {
-    "id": 695,
-    "group": "WordPress Knoxville",
-    "city": "Knoxville",
-    "country": "USA",
-    "members": 883,
-    "last": "2026-12-02",
-    "url": "https://www.meetup.com/wordpressknoxville",
-    "leaders": [
-     {
-      "n": "Taylor Hastings",
-      "u": "https://www.meetup.com/members/40326332/"
-     },
-     {
-      "n": "Nikita",
-      "u": "https://www.meetup.com/members/140645642/"
-     }
-    ],
-    "cat": "Active",
-    "lastInPerson": "2026-12-02",
-    "lastOnline": "",
-    "inPerson365": 6,
-    "online365": 0
-   },
-   {
     "id": 188,
-    "group": "Tangsel WordPress Meetup",
+    "group": "WordPress Tangsel Indonesia",
     "city": "Tangerang",
     "country": "Indonesia",
-    "members": 882,
+    "members": 884,
     "last": "2026-11-13",
     "url": "https://www.meetup.com/tangsel-wordpress-meetup",
     "leaders": [
@@ -14723,6 +14762,30 @@
     "lastOnline": "2026-11-13",
     "inPerson365": 6,
     "online365": 1
+   },
+   {
+    "id": 695,
+    "group": "WordPress Knoxville",
+    "city": "Knoxville",
+    "country": "USA",
+    "members": 883,
+    "last": "2026-12-02",
+    "url": "https://www.meetup.com/wordpressknoxville",
+    "leaders": [
+     {
+      "n": "Taylor Hastings",
+      "u": "https://www.meetup.com/members/40326332/"
+     },
+     {
+      "n": "Nikita",
+      "u": "https://www.meetup.com/members/140645642/"
+     }
+    ],
+    "cat": "Active",
+    "lastInPerson": "2026-12-02",
+    "lastOnline": "",
+    "inPerson365": 6,
+    "online365": 0
    },
    {
     "id": 635,
@@ -14805,7 +14868,7 @@
     "group": "WordPress Meetup Shenzhen",
     "city": "Shenzhen",
     "country": "China",
-    "members": 876,
+    "members": 875,
     "last": "2026-11-15",
     "url": "https://www.meetup.com/wordpress-meetup-shenzhen",
     "leaders": [
@@ -15125,7 +15188,7 @@
     "group": "Biratnagar WordPress Meetup",
     "city": "Biratnagar",
     "country": "Nepal",
-    "members": 841,
+    "members": 843,
     "last": "2023-12-19",
     "url": "https://www.meetup.com/Biratnagar-WordPress-Meetup",
     "leaders": [
@@ -15177,7 +15240,7 @@
     "group": "Port-au-Prince WordPress Meetup Group",
     "city": "Port-au-Prince",
     "country": "Haiti",
-    "members": 834,
+    "members": 835,
     "last": "2025-10-18",
     "url": "https://www.meetup.com/Port-au-Prince-WordPress-Meetup",
     "leaders": [
@@ -15326,7 +15389,7 @@
     "city": "Santa Barbara",
     "country": "USA",
     "members": 818,
-    "last": "2026-11-25",
+    "last": "2026-12-09",
     "url": "https://www.meetup.com/southcentralcoastwordpress",
     "leaders": [
      {
@@ -15336,9 +15399,9 @@
     ],
     "cat": "Active",
     "lastInPerson": "",
-    "lastOnline": "2026-11-25",
+    "lastOnline": "2026-12-09",
     "inPerson365": 0,
-    "online365": 22
+    "online365": 23
    },
    {
     "id": 522,
@@ -15441,6 +15504,26 @@
     "online365": 0
    },
    {
+    "id": 99,
+    "group": "Guwahati WordPress Meetup",
+    "city": "Guwahati",
+    "country": "India",
+    "members": 803,
+    "last": "2026-09-20",
+    "url": "https://www.meetup.com/guwahati-wordpress-meetup",
+    "leaders": [
+     {
+      "n": "Imdad Hussain Mamud",
+      "u": "https://www.meetup.com/members/276666921/"
+     }
+    ],
+    "cat": "Active",
+    "lastInPerson": "",
+    "lastOnline": "2026-09-20",
+    "inPerson365": 0,
+    "online365": 1
+   },
+   {
     "id": 552,
     "group": "WordPress Meetup Genova",
     "city": "Genova",
@@ -15493,31 +15576,11 @@
     "online365": 26
    },
    {
-    "id": 99,
-    "group": "Guwahati WordPress Meetup",
-    "city": "Guwahati",
-    "country": "India",
-    "members": 800,
-    "last": "2026-09-20",
-    "url": "https://www.meetup.com/guwahati-wordpress-meetup",
-    "leaders": [
-     {
-      "n": "Imdad Hussain Mamud",
-      "u": "https://www.meetup.com/members/276666921/"
-     }
-    ],
-    "cat": "Active",
-    "lastInPerson": "",
-    "lastOnline": "2026-09-20",
-    "inPerson365": 0,
-    "online365": 1
-   },
-   {
     "id": 491,
     "group": "Skopje WordPress Meetup",
     "city": "Skopje",
     "country": "North Macedonia",
-    "members": 800,
+    "members": 801,
     "last": "2025-05-29",
     "url": "https://www.meetup.com/Skopje-WordPress-Meetup",
     "leaders": [
@@ -15557,7 +15620,7 @@
     "group": "WordPress Alwar",
     "city": "Alwar",
     "country": "India",
-    "members": 794,
+    "members": 796,
     "last": "2026-10-03",
     "url": "https://www.meetup.com/wpalwar",
     "leaders": [
@@ -15617,7 +15680,7 @@
     "group": "Alcalá de Henares WordPress Meetup Group",
     "city": "Alcalá de Henares",
     "country": "Spain",
-    "members": 787,
+    "members": 788,
     "last": "2026-10-21",
     "url": "https://www.meetup.com/alcala-de-henares-wordpress-meetup-group",
     "leaders": [
@@ -15637,7 +15700,7 @@
     "group": "Kanagawa WordPress Meetup",
     "city": "Yokohama",
     "country": "Japan",
-    "members": 786,
+    "members": 787,
     "last": "2026-11-07",
     "url": "https://www.meetup.com/kanagawa-wordpress-meetup",
     "leaders": [
@@ -15737,7 +15800,7 @@
     "group": "WordPress Meetup Napoli",
     "city": "Napoli",
     "country": "Italy",
-    "members": 774,
+    "members": 775,
     "last": "2024-09-18",
     "url": "https://www.meetup.com/WordPress-Napoli-Meetup",
     "leaders": [
@@ -15797,7 +15860,7 @@
     "group": "Huelva WordPress Meetup",
     "city": "Huelva",
     "country": "Spain",
-    "members": 772,
+    "members": 773,
     "last": "2025-12-16",
     "url": "https://www.meetup.com/Huelva-WordPress-Meetup",
     "leaders": [
@@ -15821,7 +15884,7 @@
     "cat": "Fading",
     "lastInPerson": "2025-12-16",
     "lastOnline": "",
-    "inPerson365": 2,
+    "inPerson365": 1,
     "online365": 0
    },
    {
@@ -15941,7 +16004,7 @@
     "group": "Luanda WordPress Meetup Group",
     "city": "Luanda",
     "country": "Angola",
-    "members": 757,
+    "members": 758,
     "last": "2024-05-18",
     "url": "https://www.meetup.com/Luanda-WordPress-Meetup-Group",
     "leaders": [
@@ -15961,7 +16024,7 @@
     "group": "Verona WordPress Meetup",
     "city": "Verona",
     "country": "Italy",
-    "members": 752,
+    "members": 753,
     "last": "2026-11-17",
     "url": "https://www.meetup.com/Verona-WordPress-Meetup",
     "leaders": [
@@ -16129,7 +16192,7 @@
     "group": "Kota WordPress Meetup Group",
     "city": "Kota",
     "country": "India",
-    "members": 734,
+    "members": 736,
     "last": "2024-05-27",
     "url": "https://www.meetup.com/kota-wordpress-meetup-group",
     "leaders": [
@@ -16157,7 +16220,7 @@
     "group": "Siliguri WordPress Group",
     "city": "Shiliguri",
     "country": "India",
-    "members": 732,
+    "members": 734,
     "last": "2026-10-08",
     "url": "https://www.meetup.com/siliguri-wordpress-group",
     "leaders": [
@@ -16385,7 +16448,7 @@
     "group": "Baguio WordPress Meetup",
     "city": "Baguio",
     "country": "Philippines",
-    "members": 710,
+    "members": 711,
     "last": "2025-05-03",
     "url": "https://www.meetup.com/Baguio-WordPress-Meetup",
     "leaders": [
@@ -16413,7 +16476,7 @@
     "group": "WordPress Lugo",
     "city": "Lugo",
     "country": "Spain",
-    "members": 701,
+    "members": 702,
     "last": "2026-11-26",
     "url": "https://www.meetup.com/wordpresslugo",
     "leaders": [
@@ -16469,6 +16532,30 @@
     "online365": 0
    },
    {
+    "id": 440,
+    "group": "WordPress Meetup Koblenz",
+    "city": "Koblenz",
+    "country": "Germany",
+    "members": 699,
+    "last": "2026-10-14",
+    "url": "https://www.meetup.com/wordpress-meetup-koblenz",
+    "leaders": [
+     {
+      "n": "Christian",
+      "u": "https://www.meetup.com/members/219908435/"
+     },
+     {
+      "n": "Anja Kretzer",
+      "u": "https://www.meetup.com/members/232637859/"
+     }
+    ],
+    "cat": "Active",
+    "lastInPerson": "2026-10-14",
+    "lastOnline": "",
+    "inPerson365": 8,
+    "online365": 0
+   },
+   {
     "id": 141,
     "group": "Nantes WordPress Meetup",
     "city": "Nantes",
@@ -16510,30 +16597,6 @@
     "lastInPerson": "",
     "lastOnline": "",
     "inPerson365": 0,
-    "online365": 0
-   },
-   {
-    "id": 440,
-    "group": "WordPress Meetup Koblenz",
-    "city": "Koblenz",
-    "country": "Germany",
-    "members": 697,
-    "last": "2026-10-14",
-    "url": "https://www.meetup.com/wordpress-meetup-koblenz",
-    "leaders": [
-     {
-      "n": "Christian",
-      "u": "https://www.meetup.com/members/219908435/"
-     },
-     {
-      "n": "Anja Kretzer",
-      "u": "https://www.meetup.com/members/232637859/"
-     }
-    ],
-    "cat": "Active",
-    "lastInPerson": "2026-10-14",
-    "lastOnline": "",
-    "inPerson365": 8,
     "online365": 0
    },
    {
@@ -16665,7 +16728,7 @@
     "group": "WordPress Iloilo",
     "city": "Iloilo",
     "country": "Philippines",
-    "members": 690,
+    "members": 691,
     "last": "2026-10-24",
     "url": "https://www.meetup.com/WordPress-Iloilo",
     "leaders": [
@@ -17097,8 +17160,8 @@
     "group": "Tampere WordPress Meetup",
     "city": "Tampere",
     "country": "Finland",
-    "members": 658,
-    "last": "2026-11-12",
+    "members": 659,
+    "last": "2026-12-10",
     "url": "https://www.meetup.com/tampere-wordpress-meetup",
     "leaders": [
      {
@@ -17111,9 +17174,9 @@
      }
     ],
     "cat": "Active",
-    "lastInPerson": "2026-11-12",
+    "lastInPerson": "2026-12-10",
     "lastOnline": "",
-    "inPerson365": 12,
+    "inPerson365": 13,
     "online365": 0
    },
    {
@@ -17349,7 +17412,7 @@
     "group": "JB WordPress Meetup | Johor Bahru",
     "city": "Johor Bahru",
     "country": "Malaysia",
-    "members": 633,
+    "members": 634,
     "last": "2026-11-21",
     "url": "https://www.meetup.com/jb-wordpress-meetup",
     "leaders": [
@@ -17605,7 +17668,7 @@
     "group": "Conyers WordPress Meetup",
     "city": "Conyers",
     "country": "USA",
-    "members": 619,
+    "members": 620,
     "last": "2026-11-26",
     "url": "https://www.meetup.com/Conyers-WordPress-Meetup",
     "leaders": [
@@ -17657,7 +17720,7 @@
     "group": "WordPress Castelló",
     "city": "Castelló",
     "country": "Spain",
-    "members": 617,
+    "members": 618,
     "last": "2026-12-02",
     "url": "https://www.meetup.com/meetup-wordpress-castello",
     "leaders": [
@@ -17681,35 +17744,11 @@
     "online365": 0
    },
    {
-    "id": 460,
-    "group": "Woodstock WordPress Meetup",
-    "city": "Woodstock",
-    "country": "USA",
-    "members": 612,
-    "last": "2026-03-05",
-    "url": "https://www.meetup.com/Woodstock-WordPress-Meetup",
-    "leaders": [
-     {
-      "n": "April Wier",
-      "u": "https://www.meetup.com/members/52305472/"
-     },
-     {
-      "n": "Tricia Clements",
-      "u": "https://www.meetup.com/members/37443792/"
-     }
-    ],
-    "cat": "Fading",
-    "lastInPerson": "",
-    "lastOnline": "2026-03-05",
-    "inPerson365": 0,
-    "online365": 1
-   },
-   {
     "id": 348,
     "group": "WordPress Bharatpur Meetup",
     "city": "Bharatpur",
     "country": "Nepal",
-    "members": 610,
+    "members": 612,
     "last": "2026-07-30",
     "url": "https://www.meetup.com/wpbharatpur",
     "leaders": [
@@ -17753,6 +17792,30 @@
     "online365": 0
    },
    {
+    "id": 460,
+    "group": "Woodstock WordPress Meetup",
+    "city": "Woodstock",
+    "country": "USA",
+    "members": 612,
+    "last": "2026-03-05",
+    "url": "https://www.meetup.com/Woodstock-WordPress-Meetup",
+    "leaders": [
+     {
+      "n": "April Wier",
+      "u": "https://www.meetup.com/members/52305472/"
+     },
+     {
+      "n": "Tricia Clements",
+      "u": "https://www.meetup.com/members/37443792/"
+     }
+    ],
+    "cat": "Fading",
+    "lastInPerson": "",
+    "lastOnline": "2026-03-05",
+    "inPerson365": 0,
+    "online365": 1
+   },
+   {
     "id": 477,
     "group": "WordPress Frederick",
     "city": "Frederick",
@@ -17770,6 +17833,42 @@
     "lastInPerson": "2026-11-14",
     "lastOnline": "",
     "inPerson365": 14,
+    "online365": 0
+   },
+   {
+    "id": 375,
+    "group": "Plovdiv WordPress Meetup",
+    "city": "Plovdiv",
+    "country": "Bulgaria",
+    "members": 603,
+    "last": "2026-11-17",
+    "url": "https://www.meetup.com/plovdiv-wordpress-meetup",
+    "leaders": [
+     {
+      "n": "Mila Kanazirska",
+      "u": "https://www.meetup.com/members/246597771/"
+     },
+     {
+      "n": "Kalina Petrova",
+      "u": "https://www.meetup.com/members/251488105/"
+     },
+     {
+      "n": "Ivan Filipov",
+      "u": "https://www.meetup.com/members/252491959/"
+     },
+     {
+      "n": "Oleg Petrov",
+      "u": "https://www.meetup.com/members/283580312/"
+     },
+     {
+      "n": "dorah.damyanova",
+      "u": "https://www.meetup.com/members/479731140/"
+     }
+    ],
+    "cat": "Active",
+    "lastInPerson": "2026-11-17",
+    "lastOnline": "",
+    "inPerson365": 8,
     "online365": 0
    },
    {
@@ -17818,42 +17917,6 @@
     "lastInPerson": "",
     "lastOnline": "",
     "inPerson365": 0,
-    "online365": 0
-   },
-   {
-    "id": 375,
-    "group": "Plovdiv WordPress Meetup",
-    "city": "Plovdiv",
-    "country": "Bulgaria",
-    "members": 602,
-    "last": "2026-11-17",
-    "url": "https://www.meetup.com/plovdiv-wordpress-meetup",
-    "leaders": [
-     {
-      "n": "Mila Kanazirska",
-      "u": "https://www.meetup.com/members/246597771/"
-     },
-     {
-      "n": "Kalina Petrova",
-      "u": "https://www.meetup.com/members/251488105/"
-     },
-     {
-      "n": "Ivan Filipov",
-      "u": "https://www.meetup.com/members/252491959/"
-     },
-     {
-      "n": "Oleg Petrov",
-      "u": "https://www.meetup.com/members/283580312/"
-     },
-     {
-      "n": "dorah.damyanova",
-      "u": "https://www.meetup.com/members/479731140/"
-     }
-    ],
-    "cat": "Active",
-    "lastInPerson": "2026-11-17",
-    "lastOnline": "",
-    "inPerson365": 8,
     "online365": 0
    },
    {
@@ -18177,7 +18240,7 @@
     "group": "Duhok WordPress Meetup",
     "city": "Dahuk",
     "country": "Iraq",
-    "members": 579,
+    "members": 580,
     "last": "2026-08-27",
     "url": "https://www.meetup.com/Duhok-WordPress-Meetup",
     "leaders": [
@@ -18218,6 +18281,30 @@
     "lastInPerson": "2026-10-24",
     "lastOnline": "",
     "inPerson365": 1,
+    "online365": 0
+   },
+   {
+    "id": 222,
+    "group": "Kaduna WordPress Meetup",
+    "city": "Kaduna",
+    "country": "Nigeria",
+    "members": 576,
+    "last": "2025-11-17",
+    "url": "https://www.meetup.com/kaduna-wordpress",
+    "leaders": [
+     {
+      "n": "Shamsudeen Musa",
+      "u": "https://www.meetup.com/members/305881375/"
+     },
+     {
+      "n": "Ahmed Dahiru",
+      "u": "https://www.meetup.com/members/232144693/"
+     }
+    ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
     "online365": 0
    },
    {
@@ -18393,30 +18480,6 @@
     "online365": 0
    },
    {
-    "id": 222,
-    "group": "Kaduna WordPress Meetup",
-    "city": "Kaduna",
-    "country": "Nigeria",
-    "members": 574,
-    "last": "2025-11-17",
-    "url": "https://www.meetup.com/kaduna-wordpress",
-    "leaders": [
-     {
-      "n": "Shamsudeen Musa",
-      "u": "https://www.meetup.com/members/305881375/"
-     },
-     {
-      "n": "Ahmed Dahiru",
-      "u": "https://www.meetup.com/members/232144693/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
-   },
-   {
     "id": 272,
     "group": "WordPress Griñón",
     "city": "Griñón",
@@ -18513,6 +18576,34 @@
     "online365": 0
    },
    {
+    "id": 73,
+    "group": "WordPress Meetup Patna",
+    "city": "Patna",
+    "country": "India",
+    "members": 566,
+    "last": "2026-11-22",
+    "url": "https://www.meetup.com/wordpress-meetup-patna",
+    "leaders": [
+     {
+      "n": "Pratik Sinha",
+      "u": "https://www.meetup.com/members/453883015/"
+     },
+     {
+      "n": "Shivam Kumar",
+      "u": "https://www.meetup.com/members/457615175/"
+     },
+     {
+      "n": "Sumit Singh",
+      "u": "https://www.meetup.com/members/306544140/"
+     }
+    ],
+    "cat": "Active",
+    "lastInPerson": "2026-11-22",
+    "lastOnline": "",
+    "inPerson365": 1,
+    "online365": 0
+   },
+   {
     "id": 302,
     "group": "Cartago WordPress Meetup",
     "city": "Cartago",
@@ -18582,34 +18673,6 @@
     "lastInPerson": "2026-11-12",
     "lastOnline": "",
     "inPerson365": 9,
-    "online365": 0
-   },
-   {
-    "id": 73,
-    "group": "WordPress Meetup Patna",
-    "city": "Patna",
-    "country": "India",
-    "members": 564,
-    "last": "2026-11-22",
-    "url": "https://www.meetup.com/wordpress-meetup-patna",
-    "leaders": [
-     {
-      "n": "Pratik Sinha",
-      "u": "https://www.meetup.com/members/453883015/"
-     },
-     {
-      "n": "Shivam Kumar",
-      "u": "https://www.meetup.com/members/457615175/"
-     },
-     {
-      "n": "Sumit Singh",
-      "u": "https://www.meetup.com/members/306544140/"
-     }
-    ],
-    "cat": "Active",
-    "lastInPerson": "2026-11-22",
-    "lastOnline": "",
-    "inPerson365": 1,
     "online365": 0
    },
    {
@@ -18937,7 +19000,7 @@
     "group": "Navsari WordPress Meetup Group",
     "city": "Navsari",
     "country": "India",
-    "members": 545,
+    "members": 546,
     "last": "2025-08-17",
     "url": "https://www.meetup.com/navsari-wordpress-meetup-group",
     "leaders": [
@@ -18989,7 +19052,7 @@
     "group": "WordUp Kraków",
     "city": "Kraków",
     "country": "Poland",
-    "members": 544,
+    "members": 545,
     "last": "2026-11-19",
     "url": "https://www.meetup.com/wordup-krakow",
     "leaders": [
@@ -19054,6 +19117,26 @@
     "lastInPerson": "2025-12-11",
     "lastOnline": "",
     "inPerson365": 1,
+    "online365": 0
+   },
+   {
+    "id": 362,
+    "group": "Bhandara WordPress Meetup",
+    "city": "Bhandara",
+    "country": "India",
+    "members": 540,
+    "last": "2025-04-01",
+    "url": "https://www.meetup.com/Bhandara-WordPress-Meetup",
+    "leaders": [
+     {
+      "n": "Amit M",
+      "u": "https://www.meetup.com/members/251231874/"
+     }
+    ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
     "online365": 0
    },
    {
@@ -19171,26 +19254,6 @@
     "lastOnline": "2026-05-08",
     "inPerson365": 1,
     "online365": 3
-   },
-   {
-    "id": 362,
-    "group": "Bhandara WordPress Meetup",
-    "city": "Bhandara",
-    "country": "India",
-    "members": 538,
-    "last": "2025-04-01",
-    "url": "https://www.meetup.com/Bhandara-WordPress-Meetup",
-    "leaders": [
-     {
-      "n": "Amit M",
-      "u": "https://www.meetup.com/members/251231874/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
    },
    {
     "id": 397,
@@ -19453,6 +19516,26 @@
     "online365": 9
    },
    {
+    "id": 104,
+    "group": "Shillong WordPress Meetup",
+    "city": "Shillong",
+    "country": "India",
+    "members": 513,
+    "last": "2024-09-28",
+    "url": "https://www.meetup.com/shillong-wordpress-meetup",
+    "leaders": [
+     {
+      "n": "Tremi Dkhar",
+      "u": "https://www.meetup.com/members/229008506/"
+     }
+    ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
     "id": 611,
     "group": "Cambodia WordPress Community",
     "city": "Phnom Penh",
@@ -19476,26 +19559,6 @@
      {
       "n": "Jeff",
       "u": "https://www.meetup.com/members/34671222/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
-   },
-   {
-    "id": 104,
-    "group": "Shillong WordPress Meetup",
-    "city": "Shillong",
-    "country": "India",
-    "members": 512,
-    "last": "2024-09-28",
-    "url": "https://www.meetup.com/shillong-wordpress-meetup",
-    "leaders": [
-     {
-      "n": "Tremi Dkhar",
-      "u": "https://www.meetup.com/members/229008506/"
      }
     ],
     "cat": "Inactive",
@@ -19645,6 +19708,30 @@
     "online365": 0
    },
    {
+    "id": 347,
+    "group": "Bhilwara WordPress Meetup",
+    "city": "Bhilwara",
+    "country": "India",
+    "members": 507,
+    "last": "2026-05-25",
+    "url": "https://www.meetup.com/Bhilwara-WordPress-Meetup",
+    "leaders": [
+     {
+      "n": "Pooja Derashri",
+      "u": "https://www.meetup.com/members/240352326/"
+     },
+     {
+      "n": "Sudhir Kumar Chechani",
+      "u": "https://www.meetup.com/members/259549189/"
+     }
+    ],
+    "cat": "Fading",
+    "lastInPerson": "2026-05-25",
+    "lastOnline": "",
+    "inPerson365": 2,
+    "online365": 0
+   },
+   {
     "id": 431,
     "group": "Abuja WordPress Meetup",
     "city": "Abuja",
@@ -19674,30 +19761,6 @@
     "lastInPerson": "",
     "lastOnline": "",
     "inPerson365": 0,
-    "online365": 0
-   },
-   {
-    "id": 347,
-    "group": "Bhilwara WordPress Meetup",
-    "city": "Bhilwara",
-    "country": "India",
-    "members": 506,
-    "last": "2026-05-25",
-    "url": "https://www.meetup.com/Bhilwara-WordPress-Meetup",
-    "leaders": [
-     {
-      "n": "Pooja Derashri",
-      "u": "https://www.meetup.com/members/240352326/"
-     },
-     {
-      "n": "Sudhir Kumar Chechani",
-      "u": "https://www.meetup.com/members/259549189/"
-     }
-    ],
-    "cat": "Fading",
-    "lastInPerson": "2026-05-25",
-    "lastOnline": "",
-    "inPerson365": 2,
     "online365": 0
    },
    {
@@ -19877,7 +19940,7 @@
     "group": "Gdynia WordPress Meetup",
     "city": "Gdynia",
     "country": "Poland",
-    "members": 486,
+    "members": 487,
     "last": "2026-09-19",
     "url": "https://www.meetup.com/gdynia-wordpress-meetup",
     "leaders": [
@@ -19893,26 +19956,11 @@
     "online365": 0
    },
    {
-    "id": 178,
-    "group": "Diani Beach WordPress Meetup",
-    "city": "Diani Beach",
-    "country": "Kenya",
-    "members": 482,
-    "last": "2024-09-26",
-    "url": "https://www.meetup.com/diani-beach-wordpress-meetup",
-    "leaders": [],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
-   },
-   {
     "id": 583,
     "group": "Yaoundé WordPress Meetup",
     "city": "Yaoundé",
     "country": "Cameroon",
-    "members": 482,
+    "members": 483,
     "last": "2026-03-14",
     "url": "https://www.meetup.com/Yaounde-WordPress-Meetup",
     "leaders": [
@@ -19933,6 +19981,21 @@
     "lastInPerson": "2026-03-14",
     "lastOnline": "",
     "inPerson365": 1,
+    "online365": 0
+   },
+   {
+    "id": 178,
+    "group": "Diani Beach WordPress Meetup",
+    "city": "Diani Beach",
+    "country": "Kenya",
+    "members": 482,
+    "last": "2024-09-26",
+    "url": "https://www.meetup.com/diani-beach-wordpress-meetup",
+    "leaders": [],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
     "online365": 0
    },
    {
@@ -19981,6 +20044,30 @@
     "lastInPerson": "",
     "lastOnline": "",
     "inPerson365": 0,
+    "online365": 0
+   },
+   {
+    "id": 185,
+    "group": "Igualada WordPress Meetup",
+    "city": "Igualada",
+    "country": "Spain",
+    "members": 479,
+    "last": "2026-03-14",
+    "url": "https://www.meetup.com/igualada-wordpress-meetup",
+    "leaders": [
+     {
+      "n": "Dani Rodríguez",
+      "u": "https://www.meetup.com/members/310194979/"
+     },
+     {
+      "n": "Raül Bocache",
+      "u": "https://www.meetup.com/members/290205128/"
+     }
+    ],
+    "cat": "Fading",
+    "lastInPerson": "2026-03-14",
+    "lastOnline": "",
+    "inPerson365": 1,
     "online365": 0
    },
    {
@@ -20060,30 +20147,6 @@
     "online365": 0
    },
    {
-    "id": 185,
-    "group": "Igualada WordPress Meetup",
-    "city": "Igualada",
-    "country": "Spain",
-    "members": 476,
-    "last": "2026-03-14",
-    "url": "https://www.meetup.com/igualada-wordpress-meetup",
-    "leaders": [
-     {
-      "n": "Dani Rodríguez",
-      "u": "https://www.meetup.com/members/310194979/"
-     },
-     {
-      "n": "Raül Bocache",
-      "u": "https://www.meetup.com/members/290205128/"
-     }
-    ],
-    "cat": "Fading",
-    "lastInPerson": "2026-03-14",
-    "lastOnline": "",
-    "inPerson365": 1,
-    "online365": 0
-   },
-   {
     "id": 493,
     "group": "WordPress Indianapolis Networking (WIN) Group",
     "city": "Indianapolis",
@@ -20104,7 +20167,7 @@
     "cat": "Inactive",
     "lastInPerson": "2025-12-09",
     "lastOnline": "",
-    "inPerson365": 1,
+    "inPerson365": 0,
     "online365": 0
    },
    {
@@ -20148,7 +20211,7 @@
     "group": "Benidorm WordPress Meetup",
     "city": "Benidorm",
     "country": "Spain",
-    "members": 463,
+    "members": 464,
     "last": "2026-10-31",
     "url": "https://www.meetup.com/wordpress-benidorm",
     "leaders": [
@@ -20344,7 +20407,7 @@
     "group": "Okayama WordPress Meetup",
     "city": "Okayama",
     "country": "Japan",
-    "members": 438,
+    "members": 439,
     "last": "2026-11-13",
     "url": "https://www.meetup.com/Okayama-WordPress-Meetup",
     "leaders": [
@@ -20480,8 +20543,8 @@
     "group": "Durham Region WordPress Meetup - WP Durham",
     "city": "Courtice",
     "country": "Canada",
-    "members": 424,
-    "last": "2026-05-14",
+    "members": 430,
+    "last": "2026-12-10",
     "url": "https://www.meetup.com/durham-wordpress-meetup",
     "leaders": [
      {
@@ -20493,11 +20556,11 @@
       "u": "https://www.meetup.com/members/374959092/"
      }
     ],
-    "cat": "Fading",
+    "cat": "Active",
     "lastInPerson": "",
-    "lastOnline": "2026-05-14",
+    "lastOnline": "2026-12-10",
     "inPerson365": 0,
-    "online365": 1
+    "online365": 2
    },
    {
     "id": 532,
@@ -21079,6 +21142,30 @@
     "online365": 1
    },
    {
+    "id": 162,
+    "group": "San Pablo WordPress Meetup Group",
+    "city": "San Pablo",
+    "country": "Philippines",
+    "members": 383,
+    "last": "2024-10-12",
+    "url": "https://www.meetup.com/san-pablo-wordpress-meetup-group",
+    "leaders": [
+     {
+      "n": "Darell Duma",
+      "u": "https://www.meetup.com/members/211691753/"
+     },
+     {
+      "n": "Angelle Marie Garcia",
+      "u": "https://www.meetup.com/members/390386361/"
+     }
+    ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
     "id": 418,
     "group": "Calabar WordPress Meetup",
     "city": "Calabar",
@@ -21094,30 +21181,6 @@
      {
       "n": "Emmanuel Ekanem",
       "u": "https://www.meetup.com/members/271843681/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
-   },
-   {
-    "id": 162,
-    "group": "San Pablo WordPress Meetup Group",
-    "city": "San Pablo",
-    "country": "Philippines",
-    "members": 382,
-    "last": "2024-10-12",
-    "url": "https://www.meetup.com/san-pablo-wordpress-meetup-group",
-    "leaders": [
-     {
-      "n": "Darell Duma",
-      "u": "https://www.meetup.com/members/211691753/"
-     },
-     {
-      "n": "Angelle Marie Garcia",
-      "u": "https://www.meetup.com/members/390386361/"
      }
     ],
     "cat": "Inactive",
@@ -21187,6 +21250,34 @@
     "online365": 0
    },
    {
+    "id": 341,
+    "group": "Niigata WordPress Meetup",
+    "city": "Niigata",
+    "country": "Japan",
+    "members": 379,
+    "last": "2026-09-20",
+    "url": "https://www.meetup.com/Niigata-WordPress-Meetup",
+    "leaders": [
+     {
+      "n": "コスギサヤカ",
+      "u": "https://www.meetup.com/members/257514851/"
+     },
+     {
+      "n": "Kenichiro  Sugiyama",
+      "u": "https://www.meetup.com/members/257748165/"
+     },
+     {
+      "n": "Kazu Goto",
+      "u": "https://www.meetup.com/members/241198130/"
+     }
+    ],
+    "cat": "Active",
+    "lastInPerson": "2026-09-20",
+    "lastOnline": "",
+    "inPerson365": 1,
+    "online365": 0
+   },
+   {
     "id": 591,
     "group": "WordPress Latvia",
     "city": "Riga",
@@ -21223,61 +21314,21 @@
     "online365": 1
    },
    {
-    "id": 341,
-    "group": "Niigata WordPress Meetup",
-    "city": "Niigata",
-    "country": "Japan",
-    "members": 378,
-    "last": "2026-09-20",
-    "url": "https://www.meetup.com/Niigata-WordPress-Meetup",
-    "leaders": [
-     {
-      "n": "コスギサヤカ",
-      "u": "https://www.meetup.com/members/257514851/"
-     },
-     {
-      "n": "Kenichiro  Sugiyama",
-      "u": "https://www.meetup.com/members/257748165/"
-     },
-     {
-      "n": "Kazu Goto",
-      "u": "https://www.meetup.com/members/241198130/"
-     }
-    ],
-    "cat": "Active",
-    "lastInPerson": "2026-09-20",
-    "lastOnline": "",
-    "inPerson365": 1,
-    "online365": 0
-   },
-   {
     "id": 536,
     "group": "Boise WordPress Meetups",
     "city": "Nampa",
     "country": "USA",
-    "members": 378,
+    "members": 377,
     "last": "2025-01-21",
     "url": "https://www.meetup.com/treasurevalleywp",
     "leaders": [
      {
-      "n": "Link Porterfield",
-      "u": "https://www.meetup.com/members/13409321/"
-     },
-     {
-      "n": "Lori Kelly",
-      "u": "https://www.meetup.com/members/212725498/"
-     },
-     {
-      "n": "Heather Jensen",
-      "u": "https://www.meetup.com/members/221232412/"
+      "n": "Christie Wright",
+      "u": "https://www.meetup.com/members/53338142/"
      },
      {
       "n": "Matt Selby",
       "u": "https://www.meetup.com/members/212455464/"
-     },
-     {
-      "n": "Erin",
-      "u": "https://www.meetup.com/members/369376993/"
      }
     ],
     "cat": "Inactive",
@@ -21519,35 +21570,11 @@
     "online365": 0
    },
    {
-    "id": 169,
-    "group": "Malappuram WordPress Meetup",
-    "city": "Malappuram",
-    "country": "India",
-    "members": 368,
-    "last": "2026-01-14",
-    "url": "https://www.meetup.com/malappuram-wordpress-meetup",
-    "leaders": [
-     {
-      "n": "mujuonly",
-      "u": "https://www.meetup.com/members/365019901/"
-     },
-     {
-      "n": "Azhar P",
-      "u": "https://www.meetup.com/members/392384132/"
-     }
-    ],
-    "cat": "Fading",
-    "lastInPerson": "",
-    "lastOnline": "2026-01-14",
-    "inPerson365": 0,
-    "online365": 1
-   },
-   {
     "id": 190,
     "group": "WordPress Meetup Ostrava",
     "city": "Ostrava",
     "country": "Czech Republic",
-    "members": 368,
+    "members": 369,
     "last": "2026-12-07",
     "url": "https://www.meetup.com/wordpress-ostrava",
     "leaders": [
@@ -21577,6 +21604,30 @@
     "lastOnline": "",
     "inPerson365": 10,
     "online365": 0
+   },
+   {
+    "id": 169,
+    "group": "Malappuram WordPress Meetup",
+    "city": "Malappuram",
+    "country": "India",
+    "members": 368,
+    "last": "2026-01-14",
+    "url": "https://www.meetup.com/malappuram-wordpress-meetup",
+    "leaders": [
+     {
+      "n": "mujuonly",
+      "u": "https://www.meetup.com/members/365019901/"
+     },
+     {
+      "n": "Azhar P",
+      "u": "https://www.meetup.com/members/392384132/"
+     }
+    ],
+    "cat": "Fading",
+    "lastInPerson": "",
+    "lastOnline": "2026-01-14",
+    "inPerson365": 0,
+    "online365": 1
    },
    {
     "id": 506,
@@ -21615,7 +21666,7 @@
     "group": "Malang WordPress Meetup",
     "city": "Malang",
     "country": "Indonesia",
-    "members": 365,
+    "members": 366,
     "last": "2026-11-13",
     "url": "https://www.meetup.com/malang-wordpress-meetup",
     "leaders": [
@@ -21787,7 +21838,7 @@
     "group": "WordPress Meetup Ghotki",
     "city": "Ghotki",
     "country": "Pakistan",
-    "members": 352,
+    "members": 353,
     "last": "2024-08-03",
     "url": "https://www.meetup.com/WordPress-Meetup-Ghotki",
     "leaders": [
@@ -21947,7 +21998,7 @@
     "cat": "Active",
     "lastInPerson": "2026-12-09",
     "lastOnline": "",
-    "inPerson365": 22,
+    "inPerson365": 21,
     "online365": 0
    },
    {
@@ -22215,7 +22266,7 @@
     "group": "WordPress Meetup Erfurt",
     "city": "Erfurt",
     "country": "Germany",
-    "members": 338,
+    "members": 339,
     "last": "2026-12-08",
     "url": "https://www.meetup.com/erfurt-wordpress-meetup",
     "leaders": [
@@ -22231,7 +22282,27 @@
     "cat": "Active",
     "lastInPerson": "2026-12-08",
     "lastOnline": "",
-    "inPerson365": 5,
+    "inPerson365": 4,
+    "online365": 0
+   },
+   {
+    "id": 165,
+    "group": "WordPress Lakhimpur Kheri Meetup",
+    "city": "Kheri",
+    "country": "India",
+    "members": 338,
+    "last": "2025-12-28",
+    "url": "https://www.meetup.com/wordpress-lakhimpur-kheri-meetup",
+    "leaders": [
+     {
+      "n": "Dheerendra Kumar",
+      "u": "https://www.meetup.com/members/449344768/"
+     }
+    ],
+    "cat": "Fading",
+    "lastInPerson": "2025-12-28",
+    "lastOnline": "",
+    "inPerson365": 1,
     "online365": 0
    },
    {
@@ -22327,23 +22398,23 @@
     "online365": 0
    },
    {
-    "id": 165,
-    "group": "WordPress Lakhimpur Kheri Meetup",
-    "city": "Kheri",
-    "country": "India",
+    "id": 63,
+    "group": "Antananarivo WordPress Meetup Group",
+    "city": "Antananarivo",
+    "country": "Madagascar",
     "members": 335,
-    "last": "2025-12-28",
-    "url": "https://www.meetup.com/wordpress-lakhimpur-kheri-meetup",
+    "last": "2026-06-19",
+    "url": "https://www.meetup.com/wordpressmg",
     "leaders": [
      {
-      "n": "Dheerendra Kumar",
-      "u": "https://www.meetup.com/members/449344768/"
+      "n": "Sitraka Andrinivo",
+      "u": "https://www.meetup.com/members/472000189/"
      }
     ],
     "cat": "Fading",
-    "lastInPerson": "2025-12-28",
+    "lastInPerson": "2026-06-19",
     "lastOnline": "",
-    "inPerson365": 1,
+    "inPerson365": 2,
     "online365": 0
    },
    {
@@ -22379,26 +22450,6 @@
     "online365": 0
    },
    {
-    "id": 63,
-    "group": "Antananarivo WordPress Meetup Group",
-    "city": "Antananarivo",
-    "country": "Madagascar",
-    "members": 334,
-    "last": "2026-06-19",
-    "url": "https://www.meetup.com/wordpressmg",
-    "leaders": [
-     {
-      "n": "Sitraka Andrinivo",
-      "u": "https://www.meetup.com/members/472000189/"
-     }
-    ],
-    "cat": "Fading",
-    "lastInPerson": "2026-06-19",
-    "lastOnline": "",
-    "inPerson365": 2,
-    "online365": 0
-   },
-   {
     "id": 585,
     "group": "WordPress London Canada",
     "city": "London",
@@ -22418,6 +22469,26 @@
      {
       "n": "Rodney Milburn",
       "u": "https://www.meetup.com/members/395593099/"
+     }
+    ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
+    "id": 118,
+    "group": "Ughelli WordPress Meetup Group",
+    "city": "Ughelli",
+    "country": "Nigeria",
+    "members": 333,
+    "last": "2024-04-28",
+    "url": "https://www.meetup.com/ughelli-wordpress-meetup-group",
+    "leaders": [
+     {
+      "n": "Ejiro Adeniyi",
+      "u": "https://www.meetup.com/members/280323040/"
      }
     ],
     "cat": "Inactive",
@@ -22508,26 +22579,6 @@
     "lastInPerson": "2026-09-18",
     "lastOnline": "",
     "inPerson365": 1,
-    "online365": 0
-   },
-   {
-    "id": 118,
-    "group": "Ughelli WordPress Meetup Group",
-    "city": "Ughelli",
-    "country": "Nigeria",
-    "members": 332,
-    "last": "2024-04-28",
-    "url": "https://www.meetup.com/ughelli-wordpress-meetup-group",
-    "leaders": [
-     {
-      "n": "Ejiro Adeniyi",
-      "u": "https://www.meetup.com/members/280323040/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
     "online365": 0
    },
    {
@@ -23238,7 +23289,7 @@
     "group": "Shinshu WordPress Meetup",
     "city": "Matsumoto",
     "country": "Japan",
-    "members": 299,
+    "members": 300,
     "last": "2026-07-25",
     "url": "https://www.meetup.com/Shinshu-WordPress-Meetup",
     "leaders": [
@@ -23385,7 +23436,7 @@
     "cat": "Active",
     "lastInPerson": "2026-09-16",
     "lastOnline": "",
-    "inPerson365": 7,
+    "inPerson365": 6,
     "online365": 0
    },
    {
@@ -23593,7 +23644,7 @@
     "group": "WordPress Meetup Lecce",
     "city": "Lecce",
     "country": "Italy",
-    "members": 279,
+    "members": 280,
     "last": "2026-07-17",
     "url": "https://www.meetup.com/wordpress-meetup-lecce",
     "leaders": [
@@ -23677,6 +23728,30 @@
     "online365": 0
    },
    {
+    "id": 380,
+    "group": "Aspen WordPress Meetup",
+    "city": "Aspen",
+    "country": "USA",
+    "members": 276,
+    "last": "2024-10-24",
+    "url": "https://www.meetup.com/Aspen-WordPress-Meetup",
+    "leaders": [
+     {
+      "n": "Erin Flynn",
+      "u": "https://www.meetup.com/members/229630186/"
+     },
+     {
+      "n": "Maleka Vrana",
+      "u": "https://www.meetup.com/members/237630667/"
+     }
+    ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
     "id": 240,
     "group": "Cagliari WordPress Meetup",
     "city": "Cagliari",
@@ -23688,30 +23763,6 @@
      {
       "n": "Matteo Enna",
       "u": "https://www.meetup.com/members/256745584/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
-   },
-   {
-    "id": 380,
-    "group": "Aspen WordPress Meetup",
-    "city": "Aspen",
-    "country": "USA",
-    "members": 275,
-    "last": "2024-10-24",
-    "url": "https://www.meetup.com/Aspen-WordPress-Meetup",
-    "leaders": [
-     {
-      "n": "Erin Flynn",
-      "u": "https://www.meetup.com/members/229630186/"
-     },
-     {
-      "n": "Maleka Vrana",
-      "u": "https://www.meetup.com/members/237630667/"
      }
     ],
     "cat": "Inactive",
@@ -23789,7 +23840,7 @@
     "group": "Zamboanga WordPress Meetup",
     "city": "Zamboanga",
     "country": "Philippines",
-    "members": 265,
+    "members": 266,
     "last": "2026-11-27",
     "url": "https://www.meetup.com/zamboanga-wordpress-meetup",
     "leaders": [
@@ -23809,7 +23860,7 @@
     "group": "Turku WordPress Meetup",
     "city": "Turku",
     "country": "Finland",
-    "members": 265,
+    "members": 266,
     "last": "2024-11-14",
     "url": "https://www.meetup.com/Turku-WordPress-Meetup",
     "leaders": [
@@ -23877,7 +23928,7 @@
     "group": "Demak WordPress Meetup",
     "city": "Demak",
     "country": "Indonesia",
-    "members": 259,
+    "members": 260,
     "last": "2026-08-05",
     "url": "https://www.meetup.com/demak-wordpress-meetup",
     "leaders": [
@@ -23894,6 +23945,46 @@
     "lastInPerson": "2026-08-05",
     "lastOnline": "",
     "inPerson365": 3,
+    "online365": 0
+   },
+   {
+    "id": 361,
+    "group": "Katsina WordPress Meetup",
+    "city": "Katsina",
+    "country": "Nigeria",
+    "members": 260,
+    "last": "2024-08-03",
+    "url": "https://www.meetup.com/Katsina-WordPress-Meetup",
+    "leaders": [
+     {
+      "n": "Huzaifa Yakub",
+      "u": "https://www.meetup.com/members/229958204/"
+     }
+    ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
+    "id": 47,
+    "group": "Zamora WordPress Meetup Group",
+    "city": "Zamora",
+    "country": "Spain",
+    "members": 259,
+    "last": "2026-09-23",
+    "url": "https://www.meetup.com/zamora-wordpress-meetup-group",
+    "leaders": [
+     {
+      "n": "Yohe Cáceres",
+      "u": "https://www.meetup.com/members/328352939/"
+     }
+    ],
+    "cat": "Active",
+    "lastInPerson": "2026-09-23",
+    "lastOnline": "2025-12-02",
+    "inPerson365": 6,
     "online365": 0
    },
    {
@@ -23925,26 +24016,6 @@
     "online365": 0
    },
    {
-    "id": 361,
-    "group": "Katsina WordPress Meetup",
-    "city": "Katsina",
-    "country": "Nigeria",
-    "members": 259,
-    "last": "2024-08-03",
-    "url": "https://www.meetup.com/Katsina-WordPress-Meetup",
-    "leaders": [
-     {
-      "n": "Huzaifa Yakub",
-      "u": "https://www.meetup.com/members/229958204/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
-   },
-   {
     "id": 421,
     "group": "WordPress St.Gallen",
     "city": "Sankt Gallen",
@@ -23962,26 +24033,6 @@
     "lastInPerson": "",
     "lastOnline": "",
     "inPerson365": 0,
-    "online365": 0
-   },
-   {
-    "id": 47,
-    "group": "Zamora WordPress Meetup Group",
-    "city": "Zamora",
-    "country": "Spain",
-    "members": 258,
-    "last": "2026-09-23",
-    "url": "https://www.meetup.com/zamora-wordpress-meetup-group",
-    "leaders": [
-     {
-      "n": "Yohe Cáceres",
-      "u": "https://www.meetup.com/members/328352939/"
-     }
-    ],
-    "cat": "Active",
-    "lastInPerson": "2026-09-23",
-    "lastOnline": "2025-12-02",
-    "inPerson365": 6,
     "online365": 0
    },
    {
@@ -24009,7 +24060,7 @@
     "group": "Aveiro WordPress Meetup Group",
     "city": "Aveiro",
     "country": "Portugal",
-    "members": 255,
+    "members": 256,
     "last": "2024-07-18",
     "url": "https://www.meetup.com/aveiro-wordpress-meetup-group",
     "leaders": [
@@ -24098,7 +24149,7 @@
     "city": "Wrocław",
     "country": "Poland",
     "members": 253,
-    "last": "2026-06-11",
+    "last": "2026-12-10",
     "url": "https://www.meetup.com/wordpress-wroclaw",
     "leaders": [
      {
@@ -24118,10 +24169,10 @@
       "u": "https://www.meetup.com/members/422968326/"
      }
     ],
-    "cat": "Fading",
-    "lastInPerson": "2026-06-11",
+    "cat": "Active",
+    "lastInPerson": "2026-12-10",
     "lastOnline": "",
-    "inPerson365": 3,
+    "inPerson365": 4,
     "online365": 0
    },
    {
@@ -24212,30 +24263,6 @@
     "online365": 0
    },
    {
-    "id": 228,
-    "group": "Goma WordPress Meetup",
-    "city": "Goma",
-    "country": "DR Congo",
-    "members": 245,
-    "last": "2024-07-06",
-    "url": "https://www.meetup.com/Goma-WordPress-Meetup",
-    "leaders": [
-     {
-      "n": "Ishimwe  Joseph Patient",
-      "u": "https://www.meetup.com/members/257697623/"
-     },
-     {
-      "n": "Yedidya Lunghe",
-      "u": "https://www.meetup.com/members/247794488/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
-   },
-   {
     "id": 643,
     "group": "WordPress DSM",
     "city": "Des Moines",
@@ -24255,6 +24282,30 @@
      {
       "n": "Khadija Aden",
       "u": "https://www.meetup.com/members/364596043/"
+     }
+    ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
+    "id": 228,
+    "group": "Goma WordPress Meetup",
+    "city": "Goma",
+    "country": "DR Congo",
+    "members": 244,
+    "last": "2024-07-06",
+    "url": "https://www.meetup.com/Goma-WordPress-Meetup",
+    "leaders": [
+     {
+      "n": "Ishimwe  Joseph Patient",
+      "u": "https://www.meetup.com/members/257697623/"
+     },
+     {
+      "n": "Yedidya Lunghe",
+      "u": "https://www.meetup.com/members/247794488/"
      }
     ],
     "cat": "Inactive",
@@ -24340,6 +24391,26 @@
     "online365": 0
    },
    {
+    "id": 33,
+    "group": "WordPress Muzaffarabad Meetup",
+    "city": "Muzaffarabad",
+    "country": "Pakistan",
+    "members": 241,
+    "last": "2026-02-16",
+    "url": "https://www.meetup.com/muzaffarabad-wordpress-meetup",
+    "leaders": [
+     {
+      "n": "Moheeb Arif",
+      "u": "https://www.meetup.com/members/477018734/"
+     }
+    ],
+    "cat": "Fading",
+    "lastInPerson": "2026-02-16",
+    "lastOnline": "",
+    "inPerson365": 1,
+    "online365": 0
+   },
+   {
     "id": 44,
     "group": "Layyah WordPress Meetup Group",
     "city": "Lieah",
@@ -24396,23 +24467,27 @@
     "online365": 4
    },
    {
-    "id": 33,
-    "group": "WordPress Muzaffarabad Meetup",
-    "city": "Muzaffarabad",
-    "country": "Pakistan",
-    "members": 240,
-    "last": "2026-02-16",
-    "url": "https://www.meetup.com/muzaffarabad-wordpress-meetup",
+    "id": 490,
+    "group": "WordPress Port Macquarie and Surrounds",
+    "city": "Port Macquarie",
+    "country": "Australia",
+    "members": 239,
+    "last": "2024-10-03",
+    "url": "https://www.meetup.com/wordpress-port-macquarie",
     "leaders": [
      {
-      "n": "Moheeb Arif",
-      "u": "https://www.meetup.com/members/477018734/"
+      "n": "Robey Lawrence",
+      "u": "https://www.meetup.com/members/80616852/"
+     },
+     {
+      "n": "Jake Jackson",
+      "u": "https://www.meetup.com/members/217187108/"
      }
     ],
-    "cat": "Fading",
-    "lastInPerson": "2026-02-16",
+    "cat": "Inactive",
+    "lastInPerson": "",
     "lastOnline": "",
-    "inPerson365": 1,
+    "inPerson365": 0,
     "online365": 0
    },
    {
@@ -24439,30 +24514,6 @@
      {
       "n": "Loïc",
       "u": "https://www.meetup.com/members/361295071/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
-   },
-   {
-    "id": 490,
-    "group": "WordPress Port Macquarie and Surrounds",
-    "city": "Port Macquarie",
-    "country": "Australia",
-    "members": 238,
-    "last": "2024-10-03",
-    "url": "https://www.meetup.com/wordpress-port-macquarie",
-    "leaders": [
-     {
-      "n": "Robey Lawrence",
-      "u": "https://www.meetup.com/members/80616852/"
-     },
-     {
-      "n": "Jake Jackson",
-      "u": "https://www.meetup.com/members/217187108/"
      }
     ],
     "cat": "Inactive",
@@ -24564,6 +24615,30 @@
     "online365": 0
    },
    {
+    "id": 30,
+    "group": "WordPress Meetup Shanghai",
+    "city": "Shanghai",
+    "country": "China",
+    "members": 230,
+    "last": "2026-08-08",
+    "url": "https://www.meetup.com/wordpress-meetup-shanghai",
+    "leaders": [
+     {
+      "n": "mia897lee",
+      "u": "https://www.meetup.com/members/480562472/"
+     },
+     {
+      "n": "Duncan Gu",
+      "u": "https://www.meetup.com/members/258411047/"
+     }
+    ],
+    "cat": "Fading",
+    "lastInPerson": "2026-07-25",
+    "lastOnline": "2026-08-08",
+    "inPerson365": 2,
+    "online365": 1
+   },
+   {
     "id": 254,
     "group": "Spokane WordPress Meetup",
     "city": "Spokane",
@@ -24606,30 +24681,6 @@
     "lastOnline": "",
     "inPerson365": 4,
     "online365": 0
-   },
-   {
-    "id": 30,
-    "group": "WordPress Meetup Shanghai",
-    "city": "Shanghai",
-    "country": "China",
-    "members": 228,
-    "last": "2026-08-08",
-    "url": "https://www.meetup.com/wordpress-meetup-shanghai",
-    "leaders": [
-     {
-      "n": "mia897lee",
-      "u": "https://www.meetup.com/members/480562472/"
-     },
-     {
-      "n": "Duncan Gu",
-      "u": "https://www.meetup.com/members/258411047/"
-     }
-    ],
-    "cat": "Fading",
-    "lastInPerson": "2026-07-25",
-    "lastOnline": "2026-08-08",
-    "inPerson365": 2,
-    "online365": 1
    },
    {
     "id": 125,
@@ -24803,6 +24854,30 @@
     "online365": 0
    },
    {
+    "id": 65,
+    "group": "Luweero WordPress Meetup Group",
+    "city": "Luwero",
+    "country": "Uganda",
+    "members": 218,
+    "last": "2026-10-03",
+    "url": "https://www.meetup.com/luweero-wordpress-meetup-group",
+    "leaders": [
+     {
+      "n": "claudianabakooza",
+      "u": "https://www.meetup.com/members/471663871/"
+     },
+     {
+      "n": "isaackiwanuka",
+      "u": "https://www.meetup.com/members/471665863/"
+     }
+    ],
+    "cat": "Active",
+    "lastInPerson": "2026-10-03",
+    "lastOnline": "",
+    "inPerson365": 4,
+    "online365": 0
+   },
+   {
     "id": 293,
     "group": "Evansville WordPress Meetup",
     "city": "Evansville",
@@ -24848,30 +24923,6 @@
     "lastInPerson": "2026-08-29",
     "lastOnline": "",
     "inPerson365": 3,
-    "online365": 0
-   },
-   {
-    "id": 65,
-    "group": "Luweero WordPress Meetup Group",
-    "city": "Luwero",
-    "country": "Uganda",
-    "members": 217,
-    "last": "2026-10-03",
-    "url": "https://www.meetup.com/luweero-wordpress-meetup-group",
-    "leaders": [
-     {
-      "n": "claudianabakooza",
-      "u": "https://www.meetup.com/members/471663871/"
-     },
-     {
-      "n": "isaackiwanuka",
-      "u": "https://www.meetup.com/members/471665863/"
-     }
-    ],
-    "cat": "Active",
-    "lastInPerson": "2026-10-03",
-    "lastOnline": "",
-    "inPerson365": 4,
     "online365": 0
    },
    {
@@ -24944,7 +24995,7 @@
     "lastInPerson": "",
     "lastOnline": "2026-12-09",
     "inPerson365": 0,
-    "online365": 13
+    "online365": 12
    },
    {
     "id": 14,
@@ -25554,6 +25605,26 @@
     "online365": 0
    },
    {
+    "id": 179,
+    "group": "Libreville WordPress Meetup Group",
+    "city": "Libreville",
+    "country": "Gabon",
+    "members": 190,
+    "last": "2023-07-10",
+    "url": "https://www.meetup.com/libreville-wordpress-meetup-group",
+    "leaders": [
+     {
+      "n": "Henry Lepa",
+      "u": "https://www.meetup.com/members/379108743/"
+     }
+    ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
     "id": 184,
     "group": "Lira WordPress Meetup",
     "city": "La Lira",
@@ -25580,26 +25651,6 @@
     "lastOnline": "2026-09-13",
     "inPerson365": 2,
     "online365": 2
-   },
-   {
-    "id": 179,
-    "group": "Libreville WordPress Meetup Group",
-    "city": "Libreville",
-    "country": "Gabon",
-    "members": 189,
-    "last": "2023-07-10",
-    "url": "https://www.meetup.com/libreville-wordpress-meetup-group",
-    "leaders": [
-     {
-      "n": "Henry Lepa",
-      "u": "https://www.meetup.com/members/379108743/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
    },
    {
     "id": 0,
@@ -25722,7 +25773,7 @@
     "group": "Hsinchu WordPress Meetup",
     "city": "Hsinchu",
     "country": "Taiwan",
-    "members": 177,
+    "members": 178,
     "last": "2026-09-12",
     "url": "https://www.meetup.com/hsinchu-wordpress-meetup",
     "leaders": [
@@ -25790,7 +25841,7 @@
     "group": "Saitama WordPress Meetup",
     "city": "Saitama",
     "country": "Japan",
-    "members": 176,
+    "members": 177,
     "last": "2024-09-29",
     "url": "https://www.meetup.com/Saitama-WordPress-Meetup",
     "leaders": [
@@ -25816,6 +25867,26 @@
      }
     ],
     "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
+    "id": 170,
+    "group": "Frosinone WordPress Meetup",
+    "city": "Frosinone",
+    "country": "Italy",
+    "members": 176,
+    "last": "",
+    "url": "https://www.meetup.com/frosinone-wordpress-meetup",
+    "leaders": [
+     {
+      "n": "Luca Petrocchi",
+      "u": "https://www.meetup.com/members/301952597/"
+     }
+    ],
+    "cat": "Never",
     "lastInPerson": "",
     "lastOnline": "",
     "inPerson365": 0,
@@ -25870,20 +25941,24 @@
     "online365": 0
    },
    {
-    "id": 170,
-    "group": "Frosinone WordPress Meetup",
-    "city": "Frosinone",
-    "country": "Italy",
+    "id": 159,
+    "group": "Tortosa WordPress Meetup",
+    "city": "Tortosa",
+    "country": "Spain",
     "members": 175,
-    "last": "",
-    "url": "https://www.meetup.com/frosinone-wordpress-meetup",
+    "last": "2024-05-30",
+    "url": "https://www.meetup.com/tortosa-wordpress-meetup",
     "leaders": [
      {
-      "n": "Luca Petrocchi",
-      "u": "https://www.meetup.com/members/301952597/"
+      "n": "Raul Illana",
+      "u": "https://www.meetup.com/members/94418212/"
+     },
+     {
+      "n": "Júlia Alegre",
+      "u": "https://www.meetup.com/members/396298576/"
      }
     ],
-    "cat": "Never",
+    "cat": "Inactive",
     "lastInPerson": "",
     "lastOnline": "",
     "inPerson365": 0,
@@ -25986,6 +26061,26 @@
     "online365": 0
    },
    {
+    "id": 191,
+    "group": "Prishtina WordPress Meetup",
+    "city": "Prishtinë",
+    "country": "Kosovo",
+    "members": 174,
+    "last": "2023-08-24",
+    "url": "https://www.meetup.com/prishtina-wordpress-meetup-group",
+    "leaders": [
+     {
+      "n": "Blerjan Gashi",
+      "u": "https://www.meetup.com/members/368603304/"
+     }
+    ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
     "id": 270,
     "group": "Yola WordPress Meetup Group",
     "city": "Yola",
@@ -26042,41 +26137,17 @@
     "online365": 0
    },
    {
-    "id": 159,
-    "group": "Tortosa WordPress Meetup",
-    "city": "Tortosa",
-    "country": "Spain",
+    "id": 198,
+    "group": "Pardubice WordPress Meetup",
+    "city": "Pardubice",
+    "country": "Czech Republic",
     "members": 173,
-    "last": "2024-05-30",
-    "url": "https://www.meetup.com/tortosa-wordpress-meetup",
+    "last": "2024-10-10",
+    "url": "https://www.meetup.com/pardubice-wordpress-meetup",
     "leaders": [
      {
-      "n": "Raul Illana",
-      "u": "https://www.meetup.com/members/94418212/"
-     },
-     {
-      "n": "Júlia Alegre",
-      "u": "https://www.meetup.com/members/396298576/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
-   },
-   {
-    "id": 191,
-    "group": "Prishtina WordPress Meetup",
-    "city": "Prishtinë",
-    "country": "Kosovo",
-    "members": 173,
-    "last": "2023-08-24",
-    "url": "https://www.meetup.com/prishtina-wordpress-meetup-group",
-    "leaders": [
-     {
-      "n": "Blerjan Gashi",
-      "u": "https://www.meetup.com/members/368603304/"
+      "n": "Petr Toman",
+      "u": "https://www.meetup.com/members/324791466/"
      }
     ],
     "cat": "Inactive",
@@ -26105,26 +26176,6 @@
      {
       "n": "Jill",
       "u": "https://www.meetup.com/members/295097761/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
-   },
-   {
-    "id": 198,
-    "group": "Pardubice WordPress Meetup",
-    "city": "Pardubice",
-    "country": "Czech Republic",
-    "members": 172,
-    "last": "2024-10-10",
-    "url": "https://www.meetup.com/pardubice-wordpress-meetup",
-    "leaders": [
-     {
-      "n": "Petr Toman",
-      "u": "https://www.meetup.com/members/324791466/"
      }
     ],
     "cat": "Inactive",
@@ -26278,6 +26329,26 @@
     "online365": 12
    },
    {
+    "id": 127,
+    "group": "Hutchinson WordPress Meetup",
+    "city": "Hutchinson",
+    "country": "USA",
+    "members": 167,
+    "last": "2026-11-10",
+    "url": "https://www.meetup.com/hutchinson-wordpress-meetup",
+    "leaders": [
+     {
+      "n": "Kurt von Ahnen",
+      "u": "https://www.meetup.com/members/370653892/"
+     }
+    ],
+    "cat": "Active",
+    "lastInPerson": "2026-11-10",
+    "lastOnline": "",
+    "inPerson365": 8,
+    "online365": 0
+   },
+   {
     "id": 140,
     "group": "Miri WordPress Meetup",
     "city": "Miri",
@@ -26296,26 +26367,6 @@
     "lastOnline": "2026-06-18",
     "inPerson365": 0,
     "online365": 2
-   },
-   {
-    "id": 127,
-    "group": "Hutchinson WordPress Meetup",
-    "city": "Hutchinson",
-    "country": "USA",
-    "members": 166,
-    "last": "2026-11-10",
-    "url": "https://www.meetup.com/hutchinson-wordpress-meetup",
-    "leaders": [
-     {
-      "n": "Kurt von Ahnen",
-      "u": "https://www.meetup.com/members/370653892/"
-     }
-    ],
-    "cat": "Active",
-    "lastInPerson": "2026-11-10",
-    "lastOnline": "",
-    "inPerson365": 9,
-    "online365": 0
    },
    {
     "id": 556,
@@ -26346,7 +26397,7 @@
     "group": "WordPress Algemesí Meetup",
     "city": "Algemesí",
     "country": "Spain",
-    "members": 164,
+    "members": 165,
     "last": "2026-06-18",
     "url": "https://www.meetup.com/wordpress-algemesi-meetup",
     "leaders": [
@@ -26458,6 +26509,26 @@
     "online365": 0
    },
    {
+    "id": 183,
+    "group": "Olbia WordPress Meetup",
+    "city": "Olbia",
+    "country": "Italy",
+    "members": 157,
+    "last": "2023-07-19",
+    "url": "https://www.meetup.com/olbia-wordpress-meetup",
+    "leaders": [
+     {
+      "n": "Piermario Orecchioni",
+      "u": "https://www.meetup.com/members/267717466/"
+     }
+    ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
     "id": 236,
     "group": "Satkhira WordPress Meetup",
     "city": "Satkhira",
@@ -26499,26 +26570,6 @@
     "lastInPerson": "2026-09-26",
     "lastOnline": "",
     "inPerson365": 1,
-    "online365": 0
-   },
-   {
-    "id": 183,
-    "group": "Olbia WordPress Meetup",
-    "city": "Olbia",
-    "country": "Italy",
-    "members": 156,
-    "last": "2023-07-19",
-    "url": "https://www.meetup.com/olbia-wordpress-meetup",
-    "leaders": [
-     {
-      "n": "Piermario Orecchioni",
-      "u": "https://www.meetup.com/members/267717466/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
     "online365": 0
    },
    {
@@ -26967,7 +27018,7 @@
     "city": "Terni",
     "country": "Italy",
     "members": 128,
-    "last": "2026-07-08",
+    "last": "2026-12-10",
     "url": "https://www.meetup.com/WordPress-Meetup-Terni",
     "leaders": [
      {
@@ -26979,10 +27030,10 @@
       "u": "https://www.meetup.com/members/281659452/"
      }
     ],
-    "cat": "Fading",
-    "lastInPerson": "2026-07-08",
+    "cat": "Active",
+    "lastInPerson": "2026-12-10",
     "lastOnline": "",
-    "inPerson365": 6,
+    "inPerson365": 7,
     "online365": 0
    },
    {
@@ -27133,21 +27184,6 @@
     "online365": 0
    },
    {
-    "id": 128,
-    "group": "Comunidade WordPress Barueri e arredores",
-    "city": "Barueri",
-    "country": "Brazil",
-    "members": 119,
-    "last": "2024-07-30",
-    "url": "https://www.meetup.com/barueri-wordpress-meetup",
-    "leaders": [],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
-   },
-   {
     "id": 205,
     "group": "Miyazaki WordPress Meetup Group",
     "city": "Miyazaki",
@@ -27165,6 +27201,57 @@
     "lastInPerson": "2026-04-19",
     "lastOnline": "",
     "inPerson365": 1,
+    "online365": 0
+   },
+   {
+    "id": 128,
+    "group": "Comunidade WordPress Barueri e arredores",
+    "city": "Barueri",
+    "country": "Brazil",
+    "members": 118,
+    "last": "2024-07-30",
+    "url": "https://www.meetup.com/barueri-wordpress-meetup",
+    "leaders": [],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
+    "id": 11,
+    "group": "Windhoek WordPress Meetup Group",
+    "city": "Windhoek",
+    "country": "NA",
+    "members": 116,
+    "last": "2026-11-12",
+    "url": "https://www.meetup.com/windhoek-wordpress-meetup-group",
+    "leaders": [
+     {
+      "n": "Kudah Mushambi",
+      "u": "https://www.meetup.com/members/327648029/"
+     },
+     {
+      "n": "Luthando Nondabula",
+      "u": "https://www.meetup.com/members/476522840/"
+     },
+     {
+      "n": "Dan Kibwika",
+      "u": "https://www.meetup.com/members/475940763/"
+     },
+     {
+      "n": "reinholdshiwagala",
+      "u": "https://www.meetup.com/members/483835591/"
+     },
+     {
+      "n": "Skylar Kariazu",
+      "u": "https://www.meetup.com/members/485516256/"
+     }
+    ],
+    "cat": "Active",
+    "lastInPerson": "2026-11-12",
+    "lastOnline": "",
+    "inPerson365": 2,
     "online365": 0
    },
    {
@@ -27211,42 +27298,6 @@
     ],
     "cat": "Fading",
     "lastInPerson": "2026-06-27",
-    "lastOnline": "",
-    "inPerson365": 2,
-    "online365": 0
-   },
-   {
-    "id": 11,
-    "group": "Windhoek WordPress Meetup Group",
-    "city": "Windhoek",
-    "country": "NA",
-    "members": 115,
-    "last": "2026-11-12",
-    "url": "https://www.meetup.com/windhoek-wordpress-meetup-group",
-    "leaders": [
-     {
-      "n": "Kudah Mushambi",
-      "u": "https://www.meetup.com/members/327648029/"
-     },
-     {
-      "n": "Luthando Nondabula",
-      "u": "https://www.meetup.com/members/476522840/"
-     },
-     {
-      "n": "Dan Kibwika",
-      "u": "https://www.meetup.com/members/475940763/"
-     },
-     {
-      "n": "reinholdshiwagala",
-      "u": "https://www.meetup.com/members/483835591/"
-     },
-     {
-      "n": "Skylar Kariazu",
-      "u": "https://www.meetup.com/members/485516256/"
-     }
-    ],
-    "cat": "Active",
-    "lastInPerson": "2026-11-12",
     "lastOnline": "",
     "inPerson365": 2,
     "online365": 0
@@ -27340,6 +27391,21 @@
     "online365": 2
    },
    {
+    "id": 243,
+    "group": "WordPress Schaffhausen",
+    "city": "Schaffhausen",
+    "country": "Switzerland",
+    "members": 103,
+    "last": "2024-08-07",
+    "url": "https://www.meetup.com/wordpress-schaffhausen",
+    "leaders": [],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
     "id": 26,
     "group": "Antequera WordPress Meetup",
     "city": "Antequera",
@@ -27354,21 +27420,6 @@
      }
     ],
     "cat": "Never",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
-   },
-   {
-    "id": 243,
-    "group": "WordPress Schaffhausen",
-    "city": "Schaffhausen",
-    "country": "Switzerland",
-    "members": 102,
-    "last": "2024-08-07",
-    "url": "https://www.meetup.com/wordpress-schaffhausen",
-    "leaders": [],
-    "cat": "Inactive",
     "lastInPerson": "",
     "lastOnline": "",
     "inPerson365": 0,
@@ -27443,43 +27494,11 @@
     "online365": 0
    },
    {
-    "id": 543,
-    "group": "WordPress Meetup Eifel",
-    "city": "Gerolstein",
-    "country": "Germany",
-    "members": 99,
-    "last": "2024-06-26",
-    "url": "https://www.meetup.com/eifel-wordpress-meetup",
-    "leaders": [
-     {
-      "n": "Birgit Olzem",
-      "u": "https://www.meetup.com/members/145503992/"
-     },
-     {
-      "n": "Alain Schlesser",
-      "u": "https://www.meetup.com/members/11180086/"
-     },
-     {
-      "n": "Carole Olinger",
-      "u": "https://www.meetup.com/members/215112990/"
-     },
-     {
-      "n": "Udo M.",
-      "u": "https://www.meetup.com/members/192760911/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
-   },
-   {
     "id": 20,
     "group": "Puntarenas WordPress Meetup",
     "city": "Puntarenas",
     "country": "Costa Rica",
-    "members": 98,
+    "members": 99,
     "last": "2026-11-14",
     "url": "https://www.meetup.com/wppuntarenas",
     "leaders": [
@@ -27519,6 +27538,38 @@
     "online365": 2
    },
    {
+    "id": 543,
+    "group": "WordPress Meetup Eifel",
+    "city": "Gerolstein",
+    "country": "Germany",
+    "members": 99,
+    "last": "2024-06-26",
+    "url": "https://www.meetup.com/eifel-wordpress-meetup",
+    "leaders": [
+     {
+      "n": "Birgit Olzem",
+      "u": "https://www.meetup.com/members/145503992/"
+     },
+     {
+      "n": "Alain Schlesser",
+      "u": "https://www.meetup.com/members/11180086/"
+     },
+     {
+      "n": "Carole Olinger",
+      "u": "https://www.meetup.com/members/215112990/"
+     },
+     {
+      "n": "Udo M.",
+      "u": "https://www.meetup.com/members/192760911/"
+     }
+    ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
     "id": 232,
     "group": "Bergen County WordPress Meetup",
     "city": "Paramus",
@@ -27538,6 +27589,30 @@
      {
       "n": "Mike Auteri",
       "u": "https://www.meetup.com/members/6747640/"
+     }
+    ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
+    "id": 83,
+    "group": "WordPress Estelí",
+    "city": "Estelí",
+    "country": "Nicaragua",
+    "members": 96,
+    "last": "2025-07-02",
+    "url": "https://www.meetup.com/wordpress-esteli",
+    "leaders": [
+     {
+      "n": "Herald Flores",
+      "u": "https://www.meetup.com/members/369774384/"
+     },
+     {
+      "n": "jersonduviedh",
+      "u": "https://www.meetup.com/members/449808563/"
      }
     ],
     "cat": "Inactive",
@@ -27592,30 +27667,6 @@
     "lastInPerson": "2026-11-14",
     "lastOnline": "",
     "inPerson365": 3,
-    "online365": 0
-   },
-   {
-    "id": 83,
-    "group": "WordPress Estelí",
-    "city": "Estelí",
-    "country": "Nicaragua",
-    "members": 95,
-    "last": "2025-07-02",
-    "url": "https://www.meetup.com/wordpress-esteli",
-    "leaders": [
-     {
-      "n": "Herald Flores",
-      "u": "https://www.meetup.com/members/369774384/"
-     },
-     {
-      "n": "jersonduviedh",
-      "u": "https://www.meetup.com/members/449808563/"
-     }
-    ],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
     "online365": 0
    },
    {
@@ -27902,7 +27953,7 @@
     "group": "Kaliro WordPress Meetup",
     "city": "Iganga",
     "country": "Uganda",
-    "members": 79,
+    "members": 80,
     "last": "2026-12-05",
     "url": "https://www.meetup.com/kaliro-wordpress-meetup",
     "leaders": [
@@ -28058,7 +28109,7 @@
     "group": "Northland WordPress Meetup",
     "city": "Kerikeri",
     "country": "New Zealand",
-    "members": 63,
+    "members": 64,
     "last": "2021-02-18",
     "url": "https://www.meetup.com/Northland-WordPress-Meetup",
     "leaders": [
@@ -28441,6 +28492,30 @@
     "online365": 0
    },
    {
+    "id": 480,
+    "group": "Glendive WordPress Meetup",
+    "city": "Glendive",
+    "country": "USA",
+    "members": 39,
+    "last": "2026-11-12",
+    "url": "https://www.meetup.com/Glendive-WordPress-Meetup",
+    "leaders": [
+     {
+      "n": "Kristin Aus",
+      "u": "https://www.meetup.com/members/49333562/"
+     },
+     {
+      "n": "Shane Bishop",
+      "u": "https://www.meetup.com/members/219732812/"
+     }
+    ],
+    "cat": "Active",
+    "lastInPerson": "",
+    "lastOnline": "2026-11-12",
+    "inPerson365": 0,
+    "online365": 8
+   },
+   {
     "id": 8,
     "group": "Butuan WordPress Meetup",
     "city": "Butuan",
@@ -28507,30 +28582,6 @@
     "lastOnline": "",
     "inPerson365": 0,
     "online365": 0
-   },
-   {
-    "id": 480,
-    "group": "Glendive WordPress Meetup",
-    "city": "Glendive",
-    "country": "USA",
-    "members": 38,
-    "last": "2026-11-12",
-    "url": "https://www.meetup.com/Glendive-WordPress-Meetup",
-    "leaders": [
-     {
-      "n": "Kristin Aus",
-      "u": "https://www.meetup.com/members/49333562/"
-     },
-     {
-      "n": "Shane Bishop",
-      "u": "https://www.meetup.com/members/219732812/"
-     }
-    ],
-    "cat": "Active",
-    "lastInPerson": "",
-    "lastOnline": "2026-11-12",
-    "inPerson365": 0,
-    "online365": 8
    },
    {
     "id": 45,
@@ -28898,8 +28949,8 @@
  },
  "events": {
   "closedByMonth": {
+   "2026-12": 3,
    "2026-11": 14,
-   "2026-12": 2,
    "2026-10": 22,
    "2026-09": 19,
    "2026-08": 16,
@@ -28911,9 +28962,9 @@
    "2026-02": 9,
    "2026-01": 10
   },
-  "asOf": "2026-12-10",
-  "ytd": 151,
-  "ytdPrev": 96,
+  "asOf": "2026-12-11",
+  "ytd": 152,
+  "ytdPrev": 97,
   "calendar": 157,
   "byYear": {
    "2018": [
@@ -32631,11 +32682,11 @@
     "closed": 14
    },
    "2026-12": {
-    "newApps": 7,
+    "newApps": 8,
     "confirmed": 2,
     "cancelled": 0,
     "declined": 1,
-    "closed": 2
+    "closed": 3
    }
   },
   "detailAsOf": "2026-09-11",
@@ -32644,7 +32695,7 @@
    "Needs Orientation/Interview": 18,
    "On Hold (more info)": 31,
    "Interview Scheduled": 4,
-   "Approved for Pre-Planning": 28,
+   "Approved for Pre-Planning": 29,
    "In Pre-Planning": 20,
    "Needs Budget Review": 0,
    "Budget Review Scheduled": 0,
@@ -32652,10 +32703,10 @@
    "Needs Listing": 1,
    "Needs Schedule": 0
   },
-  "activeFunnelTotal": 109,
-  "scheduledCount": 22,
+  "activeFunnelTotal": 110,
+  "scheduledCount": 21,
   "cancelledCount": 55,
   "declinedCount": 586,
-  "countsAsOf": "2026-12-10"
+  "countsAsOf": "2026-12-11"
  }
 }
