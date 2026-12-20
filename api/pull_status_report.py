@@ -170,6 +170,13 @@ def main():
     full = "--check" in sys.argv
     years = range(FIRST_YEAR, today.year + 1) if full else [today.year]
     camps = pull(years)
+    if not camps:
+        # Seen from GitHub runners since 2026-12-15 while the same URL works elsewhere.
+        # Show what came back, and fail rather than write empty momentum.
+        page = fetch(today.year)
+        print("No camps parsed. Start of the report-results block received:")
+        print(re.sub(r"\s+", " ", page[:1500]))
+        sys.exit(1)
     result = {
         "asOf": today.isoformat(),
         "source": "central.wordcamp.org WordCamp Status report (public)",
