@@ -4,7 +4,7 @@
   "meetups": "2026-12-20",
   "events": "2026-12-20",
   "pipelineCounts": "2026-12-20",
-  "pipelineDetail": "2026-12-15",
+  "pipelineDetail": "2026-12-20",
   "momentum": "2026-12-14"
  },
  "meetups": {
@@ -31558,6 +31558,51 @@
   "testCount": 2,
   "records": [
    {
+    "id": 17214055,
+    "slug": "wcpt-needs-vetting",
+    "stage": "Needs Vetting",
+    "title": "WordCamp Athens, Attica, Greece",
+    "start": null,
+    "location": "Athens, Attica, Greece",
+    "anticipated": "500",
+    "link": "https://central.wordcamp.org/?post_type=wordcamp&p=17214055",
+    "format": "WordCamp",
+    "country": "Greece",
+    "us": false,
+    "modified": "2026-12-20",
+    "test": false
+   },
+   {
+    "id": 17208818,
+    "slug": "wcpt-needs-vetting",
+    "stage": "Needs Vetting",
+    "title": "WordPress Campus Connect SMK NU 1 Slawi",
+    "start": "2027-01-30",
+    "location": "Kota Tegal, Indonesia",
+    "anticipated": "30",
+    "link": "https://central.wordcamp.org/?post_type=wordcamp&p=17208818",
+    "format": "Campus Connect",
+    "country": "Indonesia",
+    "us": false,
+    "modified": "2026-12-19",
+    "test": false
+   },
+   {
+    "id": 17179732,
+    "slug": "wcpt-needs-vetting",
+    "stage": "Needs Vetting",
+    "title": "WordPress Campus Connect TMU (Toronto Metropolitan University)",
+    "start": "2027-03-17",
+    "location": "Toronto, Canada",
+    "anticipated": "100",
+    "link": "https://central.wordcamp.org/?post_type=wordcamp&p=17179732",
+    "format": "Campus Connect",
+    "country": "Canada",
+    "us": false,
+    "modified": "2026-12-17",
+    "test": false
+   },
+   {
     "id": 17147501,
     "slug": "wcpt-needs-vetting",
     "stage": "Needs Vetting",
@@ -31584,7 +31629,7 @@
     "format": "Campus Connect",
     "country": "Bangladesh",
     "us": false,
-    "modified": "2026-12-15",
+    "modified": "2026-12-17",
     "test": false
    },
    {
@@ -31603,21 +31648,6 @@
     "test": false
    },
    {
-    "id": 17079719,
-    "slug": "wcpt-needs-orientati",
-    "stage": "Needs Orientation/Interview",
-    "title": "Women Day San José, Costa Rica",
-    "start": null,
-    "location": "San jose, Costa Rica",
-    "anticipated": "",
-    "link": "https://central.wordcamp.org/?post_type=wordcamp&p=17079719",
-    "format": "Other",
-    "country": "Costa Rica",
-    "us": false,
-    "modified": "2026-12-15",
-    "test": false
-   },
-   {
     "id": 17075429,
     "slug": "wcpt-needs-orientati",
     "stage": "Needs Orientation/Interview",
@@ -31629,7 +31659,7 @@
     "format": "WordCamp",
     "country": "Belgrade/Serbia",
     "us": false,
-    "modified": "2026-12-14",
+    "modified": "2026-12-17",
     "test": false
    },
    {
@@ -31644,7 +31674,7 @@
     "format": "WordCamp",
     "country": "Spain",
     "us": false,
-    "modified": "2026-12-07",
+    "modified": "2026-12-17",
     "test": false
    },
    {
@@ -32293,6 +32323,21 @@
     "test": false
    },
    {
+    "id": 17079719,
+    "slug": "wcpt-interview-sched",
+    "stage": "Interview Scheduled",
+    "title": "Women Day San José, Costa Rica",
+    "start": null,
+    "location": "San jose, Costa Rica",
+    "anticipated": "",
+    "link": "https://central.wordcamp.org/?post_type=wordcamp&p=17079719",
+    "format": "Other",
+    "country": "Costa Rica",
+    "us": false,
+    "modified": "2026-12-16",
+    "test": false
+   },
+   {
     "id": 16697144,
     "slug": "wcpt-interview-sched",
     "stage": "Interview Scheduled",
@@ -32383,21 +32428,6 @@
     "test": false
    },
    {
-    "id": 17155134,
-    "slug": "wcpt-approved-pre-pl",
-    "stage": "Approved for Pre-Planning",
-    "title": "WordPress Campus Connect Universitas Indonesia",
-    "start": "2026-12-28",
-    "location": "Depok, Indonesia",
-    "anticipated": "30",
-    "link": "https://central.wordcamp.org/?post_type=wordcamp&p=17155134",
-    "format": "Campus Connect",
-    "country": "Indonesia",
-    "us": false,
-    "modified": "2026-12-15",
-    "test": false
-   },
-   {
     "id": 17091720,
     "slug": "wcpt-approved-pre-pl",
     "stage": "Approved for Pre-Planning",
@@ -32447,14 +32477,14 @@
     "slug": "wcpt-approved-pre-pl",
     "stage": "Approved for Pre-Planning",
     "title": "WordPress Campus Connect University of Peshawar",
-    "start": "2027-01-14",
+    "start": "2026-12-28",
     "location": "Peshawar, Pakistan",
     "anticipated": "120",
     "link": "https://central.wordcamp.org/?post_type=wordcamp&p=16941424",
     "format": "Campus Connect",
     "country": "Pakistan",
     "us": false,
-    "modified": "2026-12-14",
+    "modified": "2026-12-19",
     "test": false
    },
    {
@@ -32499,7 +32529,7 @@
     "format": "Campus Connect",
     "country": "Pakistan",
     "us": false,
-    "modified": "2026-12-07",
+    "modified": "2026-12-17",
     "test": false
    },
    {
@@ -32560,21 +32590,6 @@
     "country": "Uganda",
     "us": false,
     "modified": "2026-10-12",
-    "test": false
-   },
-   {
-    "id": 16371141,
-    "slug": "wcpt-approved-pre-pl",
-    "stage": "Approved for Pre-Planning",
-    "title": "WordPress Woman&#8217;s Day Nicaragua",
-    "start": null,
-    "location": "Managua, Nicaragua",
-    "anticipated": "",
-    "link": "https://central.wordcamp.org/?post_type=wordcamp&p=16371141",
-    "format": "Other",
-    "country": "Nicaragua",
-    "us": false,
-    "modified": "2026-12-15",
     "test": false
    },
    {
@@ -33148,21 +33163,6 @@
     "test": false
    },
    {
-    "id": 16226328,
-    "slug": "wcpt-needs-contract",
-    "stage": "Needs Contract",
-    "title": "WordCamp Bhopal 2027",
-    "start": null,
-    "location": "Bhopal, Madhya Pradesh, India",
-    "anticipated": "350",
-    "link": "https://central.wordcamp.org/wordcamps/wordcamp-bhopal-2027/",
-    "format": "WordCamp",
-    "country": "India",
-    "us": false,
-    "modified": "2026-12-07",
-    "test": false
-   },
-   {
     "id": 14803975,
     "slug": "wcpt-needs-contract",
     "stage": "Needs Contract",
@@ -33175,6 +33175,21 @@
     "country": "Poland",
     "us": false,
     "modified": "2026-11-30",
+    "test": false
+   },
+   {
+    "id": 16226328,
+    "slug": "wcpt-needs-fill-list",
+    "stage": "Needs Listing",
+    "title": "WordCamp Bhopal 2027",
+    "start": "2027-02-26",
+    "location": "Bhopal, India",
+    "anticipated": "280",
+    "link": "https://central.wordcamp.org/wordcamps/wordcamp-bhopal-2027/",
+    "format": "WordCamp",
+    "country": "India",
+    "us": false,
+    "modified": "2026-12-20",
     "test": false
    },
    {
@@ -33258,7 +33273,7 @@
     "declined": 4
    },
    "2026-10": {
-    "newApps": 29,
+    "newApps": 28,
     "confirmed": 36,
     "closed": 22,
     "cancelled": 3,
@@ -33266,20 +33281,20 @@
    },
    "2026-11": {
     "newApps": 12,
-    "confirmed": 28,
+    "confirmed": 27,
     "closed": 14,
     "cancelled": 2,
     "declined": 2
    },
    "2026-12": {
-    "newApps": 14,
-    "confirmed": 18,
-    "closed": 8,
+    "newApps": 17,
+    "confirmed": 20,
+    "closed": 9,
     "cancelled": 4,
     "declined": 4
    }
   },
-  "detailAsOf": "2026-12-15",
+  "detailAsOf": "2026-12-20",
   "funnelCounts": {
    "Needs Vetting": 4,
    "Needs Orientation/Interview": 19,
