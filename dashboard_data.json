@@ -5,7 +5,7 @@
   "events": "2026-12-20",
   "pipelineCounts": "2026-12-20",
   "pipelineDetail": "2026-12-20",
-  "momentum": "2026-12-14"
+  "momentum": "2026-12-20"
  },
  "meetups": {
   "asOf": "2026-12-20",
@@ -21473,26 +21473,11 @@
     "online365": 0
    },
    {
-    "id": 331,
-    "group": "Huntsville WordPress Meetup",
-    "city": "Huntsville",
-    "country": "USA",
-    "members": 387,
-    "last": "2020-03-13",
-    "url": "https://www.meetup.com/Huntsville-WordPress-Meetup",
-    "leaders": [],
-    "cat": "Inactive",
-    "lastInPerson": "",
-    "lastOnline": "",
-    "inPerson365": 0,
-    "online365": 0
-   },
-   {
     "id": 162,
     "group": "San Pablo WordPress Meetup Group",
     "city": "San Pablo",
     "country": "Philippines",
-    "members": 386,
+    "members": 387,
     "last": "2024-10-12",
     "url": "https://www.meetup.com/san-pablo-wordpress-meetup-group",
     "leaders": [
@@ -21505,6 +21490,21 @@
       "u": "https://www.meetup.com/members/390386361/"
      }
     ],
+    "cat": "Inactive",
+    "lastInPerson": "",
+    "lastOnline": "",
+    "inPerson365": 0,
+    "online365": 0
+   },
+   {
+    "id": 331,
+    "group": "Huntsville WordPress Meetup",
+    "city": "Huntsville",
+    "country": "USA",
+    "members": 387,
+    "last": "2020-03-13",
+    "url": "https://www.meetup.com/Huntsville-WordPress-Meetup",
+    "leaders": [],
     "cat": "Inactive",
     "lastInPerson": "",
     "lastOnline": "",
@@ -33232,88 +33232,88 @@
   ],
   "momentum": {
    "2026-01": {
-    "newApps": 24,
-    "confirmed": 15,
-    "closed": 10,
+    "newApps": 22,
+    "confirmed": 9,
     "cancelled": 3,
-    "declined": 6
+    "declined": 3,
+    "closed": 10
    },
    "2026-02": {
-    "newApps": 32,
-    "confirmed": 11,
-    "closed": 9,
-    "cancelled": 6,
-    "declined": 6
+    "newApps": 28,
+    "confirmed": 16,
+    "cancelled": 4,
+    "declined": 3,
+    "closed": 9
    },
    "2026-03": {
     "newApps": 24,
-    "confirmed": 20,
-    "closed": 15,
-    "cancelled": 8,
-    "declined": 4
+    "confirmed": 19,
+    "cancelled": 7,
+    "declined": 6,
+    "closed": 15
    },
    "2026-04": {
     "newApps": 26,
-    "confirmed": 8,
-    "closed": 12,
+    "confirmed": 15,
     "cancelled": 6,
-    "declined": 3
+    "declined": 4,
+    "closed": 12
    },
    "2026-05": {
-    "newApps": 26,
-    "confirmed": 11,
-    "closed": 13,
-    "cancelled": 3,
-    "declined": 2
+    "newApps": 25,
+    "confirmed": 10,
+    "cancelled": 1,
+    "declined": 2,
+    "closed": 13
    },
    "2026-06": {
-    "newApps": 23,
-    "confirmed": 27,
-    "closed": 5,
-    "cancelled": 5,
-    "declined": 1
+    "newApps": 21,
+    "confirmed": 14,
+    "cancelled": 4,
+    "declined": 1,
+    "closed": 5
    },
    "2026-07": {
     "newApps": 21,
-    "confirmed": 11,
-    "closed": 9,
-    "cancelled": 2,
-    "declined": 3
+    "confirmed": 21,
+    "cancelled": 1,
+    "declined": 2,
+    "closed": 9
    },
    "2026-08": {
-    "newApps": 25,
-    "confirmed": 6,
-    "closed": 16,
-    "cancelled": 14,
-    "declined": 4
+    "newApps": 24,
+    "confirmed": 9,
+    "cancelled": 12,
+    "declined": 4,
+    "closed": 16
    },
    "2026-09": {
-    "newApps": 25,
-    "confirmed": 13,
-    "closed": 19,
-    "cancelled": 3,
-    "declined": 4
+    "newApps": 22,
+    "confirmed": 18,
+    "cancelled": 4,
+    "declined": 2,
+    "closed": 19
    },
    "2026-10": {
-    "newApps": 28,
-    "confirmed": 36,
-    "closed": 22,
-    "cancelled": 3,
-    "declined": 2
+    "newApps": 31,
+    "confirmed": 12,
+    "cancelled": 1,
+    "declined": 2,
+    "closed": 22
    },
    "2026-11": {
-    "newApps": 12,
-    "confirmed": 27,
-    "closed": 14,
-    "cancelled": 2,
-    "declined": 2
+    "newApps": 11,
+    "confirmed": 13,
+    "cancelled": 0,
+    "declined": 2,
+    "closed": 14
    },
    "2026-12": {
-    "newApps": 17,
-    "confirmed": 20,
-    "closed": 9,
-    "cancelled": 4,
-    "declined": 4
+    "newApps": 16,
+    "confirmed": 4,
+    "cancelled": 0,
+    "declined": 1,
+    "closed": 9
    }
   },
   "detailAsOf": "2026-12-20",
