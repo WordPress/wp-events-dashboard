@@ -5139,5 +5139,41 @@
    "declined": 586,
    "cancelled": 55
   }
+ },
+ {
+  "date": "2026-12-24",
+  "groups": 721,
+  "active": 412,
+  "dormant": 276,
+  "neverHosted": 33,
+  "met90d": 269,
+  "membershipsSum": 584981,
+  "officialMembers": 519466,
+  "officialCountries": 100,
+  "officialEvents": 55528,
+  "events90d": 626,
+  "lowRsvp90": 117,
+  "organizers": 2404,
+  "activeMembers90d": 22323,
+  "activeMembers365d": 79117,
+  "pipeline": {
+   "funnel": {
+    "wcpt-needs-vetting": 0,
+    "wcpt-needs-orientati": 20,
+    "wcpt-more-info-reque": 30,
+    "wcpt-interview-sched": 8,
+    "wcpt-approved-pre-pl": 31,
+    "wcpt-pre-planning": 21,
+    "wcpt-needs-budget-re": 0,
+    "wcpt-budget-rev-sche": 0,
+    "wcpt-needs-contract": 1,
+    "wcpt-needs-fill-list": 1,
+    "wcpt-needs-schedule": 0
+   },
+   "activeFunnelTotal": 112,
+   "scheduled": 17,
+   "declined": 586,
+   "cancelled": 55
+  }
  }
 ]
