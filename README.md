@@ -1,8 +1,8 @@
 # WordPress Community Events Dashboard
 
-A management view of the WordPress community events program: meetups, WordCamps, and the WordCamp application pipeline. Built for DotOrg / Comet + Orion.
+Explore Meetup activity, GatherPress groups, WordCamps, and application totals. Choose a metric to see its trend or open a group activity band to see the groups behind it.
 
-**This is deliberately *not* a copy of [events.wordpress.org](https://events.wordpress.org).** That site is the public directory of what's on. This dashboard shows the three things a public listing structurally cannot: the **application pipeline** (what's in flight and where it's stuck), the **decay** (dormant groups, the US-at-zero), and the **trend/synthesis** (2018→2026 trajectory, bench renewal).
+The overview uses Meetup records for group and membership trends. The Groups directory includes GatherPress alongside Meetup. Groups migrating between platforms may appear twice. The organizer report excludes groups without public organizer data. The quiet report requires a known last event more than 183 days ago and excludes incomplete recurring histories.
 
 > 🌐 **Published publicly** via GitHub Pages at **https://wordpress.github.io/wp-events-dashboard/**. The dashboard data in this repo has been cleared for public release. Note that live API credentials (`api/meetup_secrets.json`, `api/wccentral_secrets.json`) remain git-ignored and must never be committed.
 
@@ -20,11 +20,12 @@ A GitHub Action (`.github/workflows/refresh.yml`) runs **every night at 03:13 UT
 2. Pulls the WordCamp application **counts** per stage from Central (`api/pull_pipeline.py --funnel`).
 3. Reads Central's public **WordCamp Status report** for this year's monthly flow (`api/pull_status_report.py`). No credential needed.
 4. Merges everything into `dashboard_data.json` (`assemble.py`), including a live read of Central's public events feed.
-5. Rebuilds the page (`build_dashboard.py`), copies it to `index.html`, and commits if anything changed. GitHub Pages redeploys on that commit.
+5. Pulls public GatherPress groups, including past events. A failed or partial pull keeps the last complete GatherPress snapshot and date.
+6. Generates `dashboard-report.json` with `node _dashboard/report.mjs` and updates the standalone legacy files. The main page reads that report and `history.json` at load and rechecks every 30 minutes while visible. It does not download individual application records.
 
 Credentials live only in the repo's **Settings → Secrets and variables → Actions**. Each pull step is skipped if its secret is missing, and the dashboard keeps the last data.
 
-**What still needs a person:** the Pipeline tab's event-by-event list. The nightly job's Application Password can count applications in each stage but can't read them, so that list comes from a manual pull in a logged-in Central session (step 5 below). The monthly momentum chart used to come from the same pull; it now updates nightly from the public status report. Until someone runs it, `assemble.py` carries the last pull forward. The page footer shows the date of each source, and marks the pipeline detail "(manual)" when it's older than the counts.
+**What still needs a person:** the previous dashboard’s event-by-event pipeline list. The nightly job's Application Password can count applications in each stage but can't read them, so that list comes from a manual pull in a logged-in Central session (step 5 below). The monthly momentum chart used to come from the same pull; it now updates nightly from the public status report. Until someone runs it, `assemble.py` carries the last pull forward. The page footer shows the date of each source, and marks the pipeline detail "(manual)" when it's older than the counts.
 
 The bench-renewal numbers on the Events & WordCamps tab come from Central's Counts report, which no script reads yet, so they stay at their last manual value.
 
@@ -34,7 +35,7 @@ The bench-renewal numbers on the Events & WordCamps tab come from Central's Coun
 
 ### 0. Just want to look at it?
 
-No setup needed. The dashboard is one self-contained file:
+Open [the current dashboard](https://wordpress.github.io/wp-events-dashboard/). The previous dashboard, including the reactivation reports, is also available as a self-contained file:
 
 ```
 open events-dashboard.html
@@ -93,7 +94,9 @@ The active-funnel **record detail** (which specific ~100 events are in flight) c
 
 ```
 python3 assemble.py            # merges the feeds into dashboard_data.json
-python3 build_dashboard.py     # renders it
+python3 build_dashboard.py     # previous standalone dashboard
+python3 api/pull_gatherpress.py gatherpress_groups.json
+node _dashboard/report.mjs gatherpress_groups.json  # current dashboard data
 ```
 
 `build_dashboard.py` reads `dashboard_data.json` and writes:
@@ -102,7 +105,18 @@ python3 build_dashboard.py     # renders it
 
 ### 7. Publish (GitHub Pages)
 
-The dashboard is served publicly at **https://wordpress.github.io/wp-events-dashboard/**. Pages serves `index.html` from the repo root, which is a copy of the latest `events-dashboard.html`. **The nightly job does this copy and commit for you.** To publish sooner, run the Action by hand from the Actions tab rather than committing a local build, since the bot commits to `main` every night and a hand-built copy can collide with it.
+GitHub Pages serves the committed `index.html` and `dashboard/` assets. The nightly job updates the reports separately. UI changes live in `_dashboard/`. Use Node 22 or newer from the repository root.
+
+```sh
+npm ci --prefix _dashboard
+npm run build --prefix _dashboard
+npm test --prefix _dashboard
+python3 -m unittest discover -s api -p 'test_*.py'
+npm --prefix _dashboard exec -- playwright install chromium
+AXE=1 npm run browser --prefix _dashboard
+```
+
+Commit the rebuilt page and assets with the source changes. For local use, serve the checkout root and open `/`. Opening `index.html` directly uses the published feeds. The build reuses the [Events archive](https://events.wordpress.org/upcoming-events/) and [homepage](https://events.wordpress.org/) block markup, styles, fonts, and navigation. The pinned WordPress.org sources and licenses are in [`_dashboard/src/wporg/`](_dashboard/src/wporg/sources.json). To refresh them, run `WC=/path/to/wordcamp.org/public_html/wp-content node sync-wporg.mjs` from `_dashboard/` with the parent theme and MU plugins installed. Review the changes before rebuilding.
 
 In the repo, **Settings → Pages → Build and deployment → Deploy from a branch → `main` / root** enables hosting.
 

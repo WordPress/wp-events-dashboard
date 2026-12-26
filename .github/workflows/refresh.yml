@@ -65,18 +65,23 @@ jobs:
         continue-on-error: true
         run: python3 api/pull_status_report.py
 
+      - name: Pull public GatherPress groups
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python3 api/pull_gatherpress.py "$RUNNER_TEMP/gatherpress.json"
+
       - name: Assemble data + build dashboard
         run: |
           python3 assemble.py
           python3 build_dashboard.py
-          cp events-dashboard.html index.html
+          node _dashboard/report.mjs "$RUNNER_TEMP/gatherpress.json"
 
       - name: Commit if changed
         run: |
           git config user.name "events-dashboard-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data.js history.json dashboard_data.json \
-                  events-dashboard.html events-dashboard.artifact.html index.html
+                  events-dashboard.html events-dashboard.artifact.html dashboard-report.json
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
