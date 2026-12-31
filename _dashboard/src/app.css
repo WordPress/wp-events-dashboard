@@ -646,7 +646,7 @@ main [hidden],
   #map {
     height: clamp(350px, 55vh, 660px);
     isolation: isolate;
-    background: #f1f6fc;
+    background: #dceaf7;
   }
   #map .cluster,
   #map .marker {

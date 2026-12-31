@@ -118,6 +118,8 @@ AXE=1 npm run browser --prefix _dashboard
 
 Commit the rebuilt page and assets with the source changes. For local use, serve the checkout root and open `/`. Opening `index.html` directly uses the published feeds. The build reuses the [Events archive](https://events.wordpress.org/upcoming-events/) and [homepage](https://events.wordpress.org/) block markup, styles, fonts, and navigation. The pinned WordPress.org sources and licenses are in [`_dashboard/src/wporg/`](_dashboard/src/wporg/sources.json). To refresh them, run `WC=/path/to/wordcamp.org/public_html/wp-content node sync-wporg.mjs` from `_dashboard/` with the parent theme and MU plugins installed. Review the changes before rebuilding.
 
+The Groups map loads its [Natural Earth state and province boundaries](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/) only when opened. Country outlines and internal lines come from the same simplified polygons. To regenerate the checked-in TopoJSON, run `sh _dashboard/update-boundaries.sh` and rebuild. This optional step downloads the pinned source and runs Mapshaper through `npx`. Normal builds use the local data.
+
 In the repo, **Settings → Pages → Build and deployment → Deploy from a branch → `main` / root** enables hosting.
 
 ---

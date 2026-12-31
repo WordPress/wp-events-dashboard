@@ -40,7 +40,13 @@ export function drawMap(body, rows, coords) {
         maxBoundsViscosity: 1,
       })
       L.geoJSON(window.countries, {
-        style: { color: '#fff', weight: 1, fillColor: '#ccd7e4', fillOpacity: 1 },
+        style: {
+          className: 'country',
+          color: '#516580',
+          weight: 1.5,
+          fillColor: '#fafbfc',
+          fillOpacity: 1,
+        },
         onEachFeature: (country, layer) =>
           layer.bindTooltip(esc(country.properties.name), { sticky: true }),
       }).addTo(map)
@@ -85,6 +91,25 @@ export function drawMap(body, rows, coords) {
         placed.map((g) => coords.get(g.id)),
         { padding: [26, 26], maxZoom: 5 },
       )
+      // Major state lines are visible at world scale. Smaller divisions would
+      // obscure countries there, so add them as the map zooms in.
+      for (const lines of window.stateLines ?? []) {
+        const { zoom } = lines.properties
+        let layer
+        const update = () => {
+          if (zoom > 2 && map.getZoom() < zoom) {
+            layer?.remove()
+            return
+          }
+          layer ??= L.geoJSON(lines, {
+            interactive: false,
+            style: { className: 'state-lines', color: '#788ba2', weight: 1, fill: false },
+          })
+          layer.addTo(map)
+        }
+        update()
+        map.on('zoomend', update)
+      }
       cluster.addLayers(markers)
       map.addLayer(cluster)
       for (const [button, control] of [
