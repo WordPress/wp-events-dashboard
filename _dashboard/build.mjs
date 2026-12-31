@@ -25,7 +25,6 @@ await bundle('map.js', [
 ])
 await bundle('map.css', ['leaflet/dist/leaflet.css', 'leaflet.markercluster/dist/MarkerCluster.css'])
 await bundle('licenses.txt', [
-  'world-atlas/LICENSE',
   'topojson-client/LICENSE',
   'leaflet/LICENSE',
   'leaflet.markercluster/MIT-LICENCE.txt',

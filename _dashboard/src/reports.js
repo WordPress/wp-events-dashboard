@@ -172,7 +172,7 @@ export function sources({ dates, meetups: m, gatherpress }, history) {
  }
  <h3>Trends</h3><p>Each point is a daily report. A gap means there was no report. Changes require both dates. The 30 and 90 day controls set the chart range, while each metric keeps its own activity window.</p>
  <h3>Events</h3><p>Counts use event start dates and exclude cancelled and rejected events. Applications are separate from the calendar. The number of open applications can rise when more arrive or when processing slows.</p>
- <h3>Maps</h3><p>Locations are approximate. Country outlines come from <a href="https://www.naturalearthdata.com/">Natural Earth</a>. Select a marker for an area map on OpenStreetMap.</p>
+ <h3>Maps</h3><p>Locations are approximate. Darker lines mark country borders. Lighter lines show states and provinces. Zoom in for smaller regions. Boundaries come from <a href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/">Natural Earth</a>. Select a marker for an area map on OpenStreetMap.</p>
  <a href="events-dashboard.html">Previous dashboard and reactivation reports</a><br>
  <a href="dashboard/licenses.txt">Software and font licenses</a></section></div>`
   return {
