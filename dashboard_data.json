@@ -4638,2741 +4638,1328 @@
    "count": 0
   },
   "reactivation": {
-   "from": "2026-07-20",
+   "method": "consecutive-v1",
+   "from": "2026-10-04",
    "to": "2027-01-01",
    "reactivated": [
     {
+     "url": "https://www.meetup.com/wordpress-new-delhi",
      "group": "WordPress Delhi NCR Meetup Group",
      "country": "India",
      "members": 8996,
-     "gapDays": 198,
      "met": "2026-12-11",
-     "url": "https://www.meetup.com/wordpress-new-delhi"
+     "previous": "2026-05-27",
+     "gapDays": 198
     },
     {
-     "group": "WordPress NYC Meetup Group",
-     "country": "USA",
-     "members": 8826,
-     "gapDays": 138,
-     "met": "2026-10-27",
-     "url": "https://www.meetup.com/WordPressNYC"
-    },
-    {
-     "group": "Ahmedabad WordPress Meetup",
-     "country": "India",
-     "members": 5923,
-     "gapDays": 150,
-     "met": "2026-10-24",
-     "url": "https://www.meetup.com/ahmedabad-wp-meetup"
-    },
-    {
-     "group": "WordPress Mumbai Meetup",
-     "country": "India",
-     "members": 5899,
-     "gapDays": 147,
-     "met": "2026-12-05",
-     "url": "https://www.meetup.com/wpmumbai"
-    },
-    {
-     "group": "WordPress Meetups Lahore",
-     "country": "Pakistan",
-     "members": 5029,
-     "gapDays": 105,
-     "met": "2026-10-17",
-     "url": "https://www.meetup.com/WordPress-Lahore"
-    },
-    {
-     "group": "WordPress Manila Meetup",
-     "country": "Philippines",
-     "members": 4462,
-     "gapDays": 119,
-     "met": "2026-09-19",
-     "url": "https://www.meetup.com/manila-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Orlando",
-     "country": "USA",
-     "members": 4446,
-     "gapDays": 154,
-     "met": "2026-12-09",
-     "url": "https://www.meetup.com/wordpress-orlando"
-    },
-    {
-     "group": "Pune WordPress Meetup",
-     "country": "India",
-     "members": 4305,
-     "gapDays": 175,
-     "met": "2026-12-19",
-     "url": "https://www.meetup.com/pune-wordpress-knowledge-exchange"
-    },
-    {
-     "group": "Atlanta WordPress Users Group",
-     "country": "USA",
-     "members": 3637,
-     "gapDays": 98,
-     "met": "2026-09-24",
-     "url": "https://www.meetup.com/wordpress-atlanta"
-    },
-    {
-     "group": "Hong Kong WordPress Meetup",
-     "country": "Hong Kong",
-     "members": 3390,
-     "gapDays": 168,
-     "met": "2026-12-14",
-     "url": "https://www.meetup.com/hong-kong-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Brisbane",
-     "country": "Australia",
-     "members": 3382,
-     "gapDays": 141,
-     "met": "2026-12-01",
-     "url": "https://www.meetup.com/WordPress-Brisbane"
-    },
-    {
-     "group": "The Vancouver WordPress Meetup Group",
-     "country": "Canada",
-     "members": 3342,
-     "gapDays": 132,
-     "met": "2026-11-23",
-     "url": "https://www.meetup.com/vancouver-wordpress-meetup-group"
-    },
-    {
-     "group": "San José WordPress Meetup",
-     "country": "Costa Rica",
-     "members": 3339,
-     "gapDays": 132,
-     "met": "2026-11-27",
-     "url": "https://www.meetup.com/wpsanjose"
-    },
-    {
-     "group": "WordPress Sydney",
-     "country": "Australia",
-     "members": 3146,
-     "gapDays": 161,
-     "met": "2026-11-18",
-     "url": "https://www.meetup.com/wordpress-sydney"
-    },
-    {
+     "url": "https://www.meetup.com/jakarta-wordpress-meetup",
      "group": "WordPress Jakarta Indonesia",
      "country": "Indonesia",
      "members": 3143,
-     "gapDays": 134,
      "met": "2026-11-13",
-     "url": "https://www.meetup.com/jakarta-wordpress-meetup"
+     "previous": "2026-07-02",
+     "gapDays": 134
     },
     {
+     "url": "https://www.meetup.com/boston-wordpress-meetup",
      "group": "Boston WordPress",
      "country": "USA",
      "members": 3065,
-     "gapDays": 203,
      "met": "2026-11-16",
-     "url": "https://www.meetup.com/boston-wordpress-meetup"
+     "previous": "2026-04-27",
+     "gapDays": 203
     },
     {
-     "group": "Portland WordPress Meetup",
-     "country": "USA",
-     "members": 3020,
-     "gapDays": 167,
-     "met": "2026-12-28",
-     "url": "https://www.meetup.com/pdx-wp"
-    },
-    {
-     "group": "Bengaluru WordPress",
-     "country": "India",
-     "members": 3005,
-     "gapDays": 147,
-     "met": "2026-12-12",
-     "url": "https://www.meetup.com/bengaluruwordpress"
-    },
-    {
-     "group": "Philadelphia WordPress Meetup Group",
-     "country": "USA",
-     "members": 2885,
-     "gapDays": 756,
-     "met": "2026-09-24",
-     "url": "https://www.meetup.com/philadelphia-wordpress-meetup-group"
-    },
-    {
-     "group": "Tokyo WordPress Meetup",
-     "country": "Japan",
-     "members": 2832,
-     "gapDays": 168,
-     "met": "2026-12-26",
-     "url": "https://www.meetup.com/tokyo-wordpress-meetup"
-    },
-    {
+     "url": "https://www.meetup.com/wordpress-valencia-meetup",
      "group": "WordPress Valencia",
      "country": "Spain",
      "members": 2650,
-     "gapDays": 145,
-     "met": "2026-11-26",
-     "url": "https://www.meetup.com/wordpress-valencia-meetup"
+     "met": "2026-10-31",
+     "previous": "2026-07-23",
+     "gapDays": 100
     },
     {
+     "url": "https://www.meetup.com/wpsampa",
      "group": "Comunidade WordPress São Paulo",
      "country": "Brazil",
      "members": 2624,
-     "gapDays": 373,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/wpsampa"
+     "met": "2026-10-06",
+     "previous": "2025-12-09",
+     "gapDays": 301
     },
     {
-     "group": "WordPress Nairobi",
-     "country": "Kenya",
-     "members": 2614,
-     "gapDays": 140,
-     "met": "2026-11-14",
-     "url": "https://www.meetup.com/wordpress-nairobi"
-    },
-    {
-     "group": "WordPress Mexico",
-     "country": "Mexico",
-     "members": 2599,
-     "gapDays": 145,
-     "met": "2026-11-26",
-     "url": "https://www.meetup.com/WordPress-Mexico"
-    },
-    {
-     "group": "Kampala WordPress Meetup",
-     "country": "Uganda",
-     "members": 2593,
-     "gapDays": 125,
-     "met": "2026-11-06",
-     "url": "https://www.meetup.com/Kampala-WordPress-Meetup"
-    },
-    {
-     "group": "WordPress Accessibility Meetup",
-     "country": "USA",
-     "members": 2574,
-     "gapDays": 182,
-     "met": "2026-12-15",
-     "url": "https://www.meetup.com/wordpress-accessibility-meetup-group"
-    },
-    {
-     "group": "Taipei WordPress Meetup",
-     "country": "Taiwan",
-     "members": 2564,
-     "gapDays": 168,
-     "met": "2026-12-30",
-     "url": "https://www.meetup.com/Taipei-WordPress"
-    },
-    {
-     "group": "WordPress Jaipur",
-     "country": "India",
-     "members": 2430,
-     "gapDays": 245,
-     "met": "2026-12-26",
-     "url": "https://www.meetup.com/wordpress-jaipur"
-    },
-    {
-     "group": "Porto WordPress Meetup",
-     "country": "Portugal",
-     "members": 2346,
-     "gapDays": 168,
-     "met": "2026-12-10",
-     "url": "https://www.meetup.com/wp-porto"
-    },
-    {
-     "group": "WordPress Lisboa",
-     "country": "Portugal",
-     "members": 2332,
-     "gapDays": 154,
-     "met": "2026-12-15",
-     "url": "https://www.meetup.com/WordPress-Lisboa"
-    },
-    {
+     "url": "https://www.meetup.com/Accra-WordPress-Meetup",
      "group": "Accra WordPress Meetup",
      "country": "Ghana",
      "members": 2330,
-     "gapDays": 162,
      "met": "2026-12-19",
-     "url": "https://www.meetup.com/Accra-WordPress-Meetup"
+     "previous": "2026-07-10",
+     "gapDays": 162
     },
     {
-     "group": "Greater Milwaukee Area WordPress Meetup",
-     "country": "USA",
-     "members": 2321,
-     "gapDays": 154,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/Milwaukee-WordPress-MeetUp"
-    },
-    {
-     "group": "The Baltimore WordPress Group",
-     "country": "USA",
-     "members": 2279,
-     "gapDays": 201,
-     "met": "2026-12-08",
-     "url": "https://www.meetup.com/the-baltimore-wordpress-group"
-    },
-    {
-     "group": "WordPress Meetup Berlin",
-     "country": "Germany",
-     "members": 2272,
-     "gapDays": 182,
-     "met": "2026-12-16",
-     "url": "https://www.meetup.com/Berlin-WordPress-Meetup"
-    },
-    {
-     "group": "The Houston WordPress Meetup Group",
-     "country": "USA",
-     "members": 2271,
-     "gapDays": 126,
-     "met": "2026-11-19",
-     "url": "https://www.meetup.com/houston-wordpress"
-    },
-    {
+     "url": "https://www.meetup.com/kochi-wordpress-meetup",
      "group": "Kochi WordPress Meetup",
      "country": "India",
      "members": 2210,
-     "gapDays": 217,
      "met": "2026-12-30",
-     "url": "https://www.meetup.com/kochi-wordpress-meetup"
+     "previous": "2026-05-27",
+     "gapDays": 217
     },
     {
-     "group": "WordPress Buenos Aires",
-     "country": "Argentina",
-     "members": 2202,
-     "gapDays": 133,
-     "met": "2026-10-28",
-     "url": "https://www.meetup.com/wordpress-buenosaires"
-    },
-    {
+     "url": "https://www.meetup.com/KolkataWordPressMeetups",
      "group": "Kolkata WordPress Meetup",
      "country": "India",
      "members": 2193,
-     "gapDays": 133,
      "met": "2026-11-28",
-     "url": "https://www.meetup.com/KolkataWordPressMeetups"
+     "previous": "2026-08-29",
+     "gapDays": 91
     },
     {
-     "group": "WordPress Cambridge Meetup",
-     "country": "United Kingdom",
-     "members": 2168,
-     "gapDays": 154,
-     "met": "2026-12-14",
-     "url": "https://www.meetup.com/wordpress-cambridge"
-    },
-    {
+     "url": "https://www.meetup.com/WordPress-Cape-Town",
      "group": "WordPress Cape Town",
      "country": "South Africa",
      "members": 2120,
-     "gapDays": 831,
-     "met": "2026-12-08",
-     "url": "https://www.meetup.com/WordPress-Cape-Town"
+     "met": "2026-11-18",
+     "previous": "2024-08-29",
+     "gapDays": 811
     },
     {
-     "group": "WordPress Sevilla",
-     "country": "Spain",
-     "members": 2117,
-     "gapDays": 168,
-     "met": "2026-12-16",
-     "url": "https://www.meetup.com/wordpress-sevilla"
-    },
-    {
-     "group": "Communauté WordPress Montréal / Montreal WordPress Community",
-     "country": "Canada",
-     "members": 2108,
-     "gapDays": 501,
-     "met": "2026-09-25",
-     "url": "https://www.meetup.com/wp-mtl"
-    },
-    {
+     "url": "https://www.meetup.com/wp-rio",
      "group": "WordPress Meetup Rio de Janeiro",
      "country": "Brazil",
      "members": 2087,
-     "gapDays": 154,
      "met": "2026-10-24",
-     "url": "https://www.meetup.com/wp-rio"
+     "previous": "2026-07-25",
+     "gapDays": 91
     },
     {
-     "group": "Jinja WordPress Meetup",
-     "country": "Uganda",
-     "members": 2076,
-     "gapDays": 156,
-     "met": "2026-10-11",
-     "url": "https://www.meetup.com/Jinja-WordPress-Meetup"
-    },
-    {
-     "group": "Owerri WordPress Meetup",
-     "country": "Nigeria",
-     "members": 2076,
-     "gapDays": 147,
-     "met": "2026-07-31",
-     "url": "https://www.meetup.com/Owerri-WordPress-Meetup"
-    },
-    {
-     "group": "Lagos WordPress Community",
-     "country": "Nigeria",
-     "members": 2075,
-     "gapDays": 104,
-     "met": "2026-07-31",
-     "url": "https://www.meetup.com/lagos-wordpress-meetup-group"
-    },
-    {
-     "group": "Agra WordPress Meetup",
-     "country": "India",
-     "members": 1999,
-     "gapDays": 657,
-     "met": "2026-10-02",
-     "url": "https://www.meetup.com/agra-wordpress-meetup"
-    },
-    {
-     "group": "Bandung WordPress Meetup",
-     "country": "Indonesia",
-     "members": 1977,
-     "gapDays": 161,
-     "met": "2026-12-20",
-     "url": "https://www.meetup.com/bandung-wordpress-meetup"
-    },
-    {
-     "group": "Bhubaneswar WordPress Meetup",
-     "country": "India",
-     "members": 1975,
-     "gapDays": 1203,
-     "met": "2026-09-12",
-     "url": "https://www.meetup.com/Bhubaneswar-WordPress-Meetup"
-    },
-    {
-     "group": "Dhaka WordPress Meetup",
-     "country": "Bangladesh",
-     "members": 1813,
-     "gapDays": 490,
-     "met": "2026-08-29",
-     "url": "https://www.meetup.com/dhaka-wordpress-meetup"
-    },
-    {
+     "url": "https://www.meetup.com/meetup-wordpress-floripa",
      "group": "Meetup WordPress Floripa",
      "country": "Brazil",
      "members": 1810,
-     "gapDays": 125,
      "met": "2026-10-16",
-     "url": "https://www.meetup.com/meetup-wordpress-floripa"
+     "previous": "2026-06-13",
+     "gapDays": 125
     },
     {
-     "group": "Chattogram WordPress Meetup",
-     "country": "Bangladesh",
-     "members": 1803,
-     "gapDays": 279,
-     "met": "2026-09-30",
-     "url": "https://www.meetup.com/Chattogram-WordPress-Meetup"
-    },
-    {
-     "group": "WordPress Málaga",
-     "country": "Spain",
-     "members": 1786,
-     "gapDays": 153,
-     "met": "2026-11-26",
-     "url": "https://www.meetup.com/WordPress-Malaga"
-    },
-    {
-     "group": "WordPress Meetup Milano",
-     "country": "Italy",
-     "members": 1761,
-     "gapDays": 176,
-     "met": "2026-12-09",
-     "url": "https://www.meetup.com/wordpress-meetup-milano"
-    },
-    {
-     "group": "WordPress Meetup Vienna",
-     "country": "Austria",
-     "members": 1736,
-     "gapDays": 154,
-     "met": "2026-12-09",
-     "url": "https://www.meetup.com/vienna-wordpress-meetup"
-    },
-    {
-     "group": "Yogyakarta WordPress Meetup",
-     "country": "Indonesia",
-     "members": 1723,
-     "gapDays": 384,
-     "met": "2026-11-13",
-     "url": "https://www.meetup.com/yogyakarta-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Granada",
-     "country": "Spain",
-     "members": 1713,
-     "gapDays": 166,
-     "met": "2026-12-29",
-     "url": "https://www.meetup.com/granada-wordpress-meetup"
-    },
-    {
-     "group": "Comunidade WordPress Curitiba",
-     "country": "Brazil",
-     "members": 1713,
-     "gapDays": 1561,
-     "met": "2026-12-08",
-     "url": "https://www.meetup.com/wpcuritiba"
-    },
-    {
-     "group": "Thane WordPress Meetup",
-     "country": "India",
-     "members": 1687,
-     "gapDays": 385,
-     "met": "2026-07-25",
-     "url": "https://www.meetup.com/thane-wordpress-meetup"
-    },
-    {
-     "group": "Las Vegas WordPress Meetup Group",
-     "country": "USA",
-     "members": 1669,
-     "gapDays": 154,
-     "met": "2026-11-17",
-     "url": "https://www.meetup.com/the-las-vegas-wordpress-meetup-group"
-    },
-    {
-     "group": "WordPress Serbia",
-     "country": "Serbia",
-     "members": 1663,
-     "gapDays": 115,
-     "met": "2026-10-09",
-     "url": "https://www.meetup.com/WordPress-Serbia"
-    },
-    {
-     "group": "WordPress Naperville",
-     "country": "USA",
-     "members": 1623,
-     "gapDays": 210,
-     "met": "2026-12-15",
-     "url": "https://www.meetup.com/wordpress-naperville"
-    },
-    {
-     "group": "WordPress Paris",
-     "country": "France",
-     "members": 1602,
-     "gapDays": 154,
-     "met": "2026-12-11",
-     "url": "https://www.meetup.com/wordpress-ile-de-france"
-    },
-    {
+     "url": "https://www.meetup.com/wpnashville",
      "group": "WordPress Nashville",
      "country": "USA",
      "members": 1590,
-     "gapDays": 282,
-     "met": "2026-12-10",
-     "url": "https://www.meetup.com/wpnashville"
+     "met": "2026-12-01",
+     "previous": "2026-03-03",
+     "gapDays": 273
     },
     {
-     "group": "Bucharest WordPress Meetup",
-     "country": "Romania",
-     "members": 1579,
-     "gapDays": 168,
-     "met": "2026-12-10",
-     "url": "https://www.meetup.com/bucharest-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Helsinki",
-     "country": "Finland",
-     "members": 1540,
-     "gapDays": 182,
-     "met": "2026-12-02",
-     "url": "https://www.meetup.com/wphelsinki"
-    },
-    {
+     "url": "https://www.meetup.com/wpkathmandu",
      "group": "WordPress Kathmandu",
      "country": "Nepal",
      "members": 1526,
-     "gapDays": 132,
      "met": "2026-11-28",
-     "url": "https://www.meetup.com/wpkathmandu"
+     "previous": "2026-08-06",
+     "gapDays": 114
     },
     {
+     "url": "https://www.meetup.com/bogota-wordpress-meetup",
      "group": "Bogotá WordPress Meetup",
      "country": "Colombia",
      "members": 1522,
-     "gapDays": 462,
      "met": "2026-12-19",
-     "url": "https://www.meetup.com/bogota-wordpress-meetup"
+     "previous": "2025-09-13",
+     "gapDays": 462
     },
     {
+     "url": "https://www.meetup.com/wordpress-las-palmas-de-gran-canaria",
      "group": "WordPress Las Palmas de Gran Canaria",
      "country": "Spain",
      "members": 1520,
-     "gapDays": 182,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/wordpress-las-palmas-de-gran-canaria"
+     "met": "2026-10-15",
+     "previous": "2026-06-18",
+     "gapDays": 119
     },
     {
-     "group": "WordPress Meetup Amsterdam",
-     "country": "Netherlands",
-     "members": 1518,
-     "gapDays": 166,
-     "met": "2026-12-08",
-     "url": "https://www.meetup.com/wordpress-amsterdam"
-    },
-    {
+     "url": "https://www.meetup.com/the-ottawa-wordpress-group",
      "group": "The Ottawa WordPress Group",
      "country": "Canada",
      "members": 1506,
-     "gapDays": 182,
-     "met": "2026-12-02",
-     "url": "https://www.meetup.com/the-ottawa-wordpress-group"
+     "met": "2026-10-07",
+     "previous": "2026-06-03",
+     "gapDays": 126
     },
     {
-     "group": "WordPress North East",
-     "country": "United Kingdom",
-     "members": 1503,
-     "gapDays": 154,
-     "met": "2026-12-10",
-     "url": "https://www.meetup.com/wp-north-east"
-    },
-    {
-     "group": "Düsseldorf WordPress Meetup",
-     "country": "Germany",
-     "members": 1494,
-     "gapDays": 147,
-     "met": "2026-12-08",
-     "url": "https://www.meetup.com/dusseldorf-wordpress-meetup"
-    },
-    {
+     "url": "https://www.meetup.com/wordpress-sofia-meetup",
      "group": "WordPress Sofia Meetup",
      "country": "Bulgaria",
      "members": 1483,
-     "gapDays": 189,
-     "met": "2026-12-02",
-     "url": "https://www.meetup.com/wordpress-sofia-meetup"
+     "met": "2026-10-14",
+     "previous": "2026-05-27",
+     "gapDays": 140
     },
     {
+     "url": "https://www.meetup.com/kozhikode-wordpress-meetup",
      "group": "Kozhikode WordPress Meetup",
      "country": "India",
      "members": 1479,
-     "gapDays": 217,
      "met": "2026-12-30",
-     "url": "https://www.meetup.com/kozhikode-wordpress-meetup"
+     "previous": "2026-05-27",
+     "gapDays": 217
     },
     {
+     "url": "https://www.meetup.com/wordpress-israel",
      "group": "WordPress Tel Aviv",
      "country": "Israel",
      "members": 1476,
-     "gapDays": 315,
      "met": "2026-12-28",
-     "url": "https://www.meetup.com/wordpress-israel"
+     "previous": "2026-09-16",
+     "gapDays": 103
     },
     {
-     "group": "Rajshahi WordPress Meetup",
-     "country": "Bangladesh",
-     "members": 1457,
-     "gapDays": 190,
-     "met": "2026-09-05",
-     "url": "https://www.meetup.com/rajshahi-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Coruña",
-     "country": "Spain",
-     "members": 1456,
-     "gapDays": 154,
-     "met": "2026-11-19",
-     "url": "https://www.meetup.com/wordpresscoruna"
-    },
-    {
+     "url": "https://www.meetup.com/Santiago-WordPress-Meetup",
      "group": "Santiago WordPress Meetup",
      "country": "Chile",
      "members": 1449,
-     "gapDays": 207,
      "met": "2026-10-14",
-     "url": "https://www.meetup.com/Santiago-WordPress-Meetup"
+     "previous": "2026-03-21",
+     "gapDays": 207
     },
     {
+     "url": "https://www.meetup.com/wordpress-meetup-torino",
      "group": "WordPress Meetup Torino",
      "country": "Italy",
      "members": 1416,
-     "gapDays": 154,
-     "met": "2026-12-10",
-     "url": "https://www.meetup.com/wordpress-meetup-torino"
+     "met": "2026-10-14",
+     "previous": "2026-07-09",
+     "gapDays": 97
     },
     {
-     "group": "Buffalo WordPress Users",
-     "country": "USA",
-     "members": 1410,
-     "gapDays": 141,
-     "met": "2026-12-03",
-     "url": "https://www.meetup.com/buffalo-wordpress"
-    },
-    {
-     "group": "WordPress Copenhagen",
-     "country": "Denmark",
-     "members": 1368,
-     "gapDays": 231,
-     "met": "2026-11-24",
-     "url": "https://www.meetup.com/WordPress-Copenhagen"
-    },
-    {
-     "group": "Kuala Lumpur WordPress Meetup",
-     "country": "Malaysia",
-     "members": 1365,
-     "gapDays": 421,
-     "met": "2026-09-19",
-     "url": "https://www.meetup.com/Kuala-Lumpur-WordPress-Meetup"
-    },
-    {
-     "group": "WordPress Meetup Köln",
-     "country": "Germany",
-     "members": 1336,
-     "gapDays": 126,
-     "met": "2026-11-19",
-     "url": "https://www.meetup.com/wordpress-meetup-koln"
-    },
-    {
-     "group": "Surabaya WordPress Meetup",
-     "country": "Indonesia",
-     "members": 1333,
-     "gapDays": 217,
-     "met": "2026-11-13",
-     "url": "https://www.meetup.com/surabaya-wordpress-meetup"
-    },
-    {
+     "url": "https://www.meetup.com/wpzaragoza",
      "group": "WordPress Zaragoza",
      "country": "Spain",
      "members": 1325,
-     "gapDays": 385,
      "met": "2026-12-16",
-     "url": "https://www.meetup.com/wpzaragoza"
+     "previous": "2025-11-26",
+     "gapDays": 385
     },
     {
-     "group": "The San Antonio WordPress Meetup Group",
-     "country": "USA",
-     "members": 1293,
-     "gapDays": 181,
-     "met": "2026-10-28",
-     "url": "https://www.meetup.com/sanantoniowordpress"
-    },
-    {
+     "url": "https://www.meetup.com/wp-poa",
      "group": "Meetup WordPress POA",
      "country": "Brazil",
      "members": 1286,
-     "gapDays": 234,
      "met": "2026-12-12",
-     "url": "https://www.meetup.com/wp-poa"
+     "previous": "2026-04-22",
+     "gapDays": 234
     },
     {
-     "group": "WordPress Vigo",
-     "country": "Spain",
-     "members": 1265,
-     "gapDays": 133,
-     "met": "2026-11-26",
-     "url": "https://www.meetup.com/vigo-wordpress-meetup"
-    },
-    {
+     "url": "https://www.meetup.com/wp-abia",
      "group": "WordPress Aba Community",
      "country": "Nigeria",
      "members": 1236,
-     "gapDays": 217,
      "met": "2026-12-19",
-     "url": "https://www.meetup.com/wp-abia"
+     "previous": "2026-07-25",
+     "gapDays": 147
     },
     {
-     "group": "Bogor WordPress Meetup",
-     "country": "Indonesia",
-     "members": 1227,
-     "gapDays": 138,
-     "met": "2026-11-13",
-     "url": "https://www.meetup.com/bogor-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Meetup Nijmegen",
-     "country": "Netherlands",
-     "members": 1226,
-     "gapDays": 170,
-     "met": "2026-12-30",
-     "url": "https://www.meetup.com/wordpress-meetup-nijmegen"
-    },
-    {
-     "group": "Kansai WordPress Meetup",
-     "country": "Japan",
-     "members": 1225,
-     "gapDays": 154,
-     "met": "2026-12-18",
-     "url": "https://www.meetup.com/Kansai-WordPress-Meetup"
-    },
-    {
+     "url": "https://www.meetup.com/WordPress-Meetup-Utrecht",
      "group": "WordPress Meetup Utrecht",
      "country": "Netherlands",
      "members": 1209,
-     "gapDays": 231,
      "met": "2026-10-20",
-     "url": "https://www.meetup.com/WordPress-Meetup-Utrecht"
+     "previous": "2026-03-03",
+     "gapDays": 231
     },
     {
-     "group": "Hamburg WordPress Meetup",
-     "country": "Germany",
-     "members": 1206,
-     "gapDays": 168,
-     "met": "2026-12-15",
-     "url": "https://www.meetup.com/hamburg-wordpress-meetup"
-    },
-    {
-     "group": "Columbus WordPress Meetup",
-     "country": "USA",
-     "members": 1202,
-     "gapDays": 154,
-     "met": "2026-12-10",
-     "url": "https://www.meetup.com/wp-columbus"
-    },
-    {
-     "group": "Uyo WordPress Meetup",
-     "country": "Nigeria",
-     "members": 1189,
-     "gapDays": 155,
-     "met": "2026-08-01",
-     "url": "https://www.meetup.com/uyo-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Bhopal",
-     "country": "India",
-     "members": 1158,
-     "gapDays": 161,
-     "met": "2026-12-26",
-     "url": "https://www.meetup.com/wordpress-bhopal"
-    },
-    {
-     "group": "OKC WordPress Users Group",
-     "country": "USA",
-     "members": 1157,
-     "gapDays": 182,
-     "met": "2026-11-17",
-     "url": "https://www.meetup.com/okc-wordpress-users-group"
-    },
-    {
-     "group": "West Jordan WordPress Meetup",
-     "country": "USA",
-     "members": 1152,
-     "gapDays": 155,
-     "met": "2026-11-25",
-     "url": "https://www.meetup.com/WordPress-Websites"
-    },
-    {
-     "group": "Central Florida WordPress",
-     "country": "USA",
-     "members": 1145,
-     "gapDays": 145,
-     "met": "2026-12-09",
-     "url": "https://www.meetup.com/central-florida-wordpress"
-    },
-    {
-     "group": "The Albuquerque WordPress User Group",
-     "country": "USA",
-     "members": 1135,
-     "gapDays": 182,
-     "met": "2026-12-15",
-     "url": "https://www.meetup.com/albuquerque-wordpress"
-    },
-    {
-     "group": "WP Meetup Novi Sad",
-     "country": "Serbia",
-     "members": 1129,
-     "gapDays": 216,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/WP-Meetup-NS"
-    },
-    {
-     "group": "München WordPress Meetup",
-     "country": "Germany",
-     "members": 1125,
-     "gapDays": 133,
-     "met": "2026-11-18",
-     "url": "https://www.meetup.com/Munchen-WordPress-Meetup"
-    },
-    {
-     "group": "WordPress Zurich",
-     "country": "Switzerland",
-     "members": 1123,
-     "gapDays": 156,
-     "met": "2026-11-25",
-     "url": "https://www.meetup.com/wordpress-zurich"
-    },
-    {
-     "group": "WordPress Midcities User Group",
-     "country": "USA",
-     "members": 1111,
-     "gapDays": 154,
-     "met": "2026-12-05",
-     "url": "https://www.meetup.com/WordPress-Midcities-User-Group"
-    },
-    {
-     "group": "WordPress Meetup Zwolle",
-     "country": "Netherlands",
-     "members": 1103,
-     "gapDays": 161,
-     "met": "2026-11-19",
-     "url": "https://www.meetup.com/zwolle-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Bilbao",
-     "country": "Spain",
-     "members": 1101,
-     "gapDays": 154,
-     "met": "2026-12-15",
-     "url": "https://www.meetup.com/wordpress-bilbao"
-    },
-    {
-     "group": "Inland Empire WordPress Meetup Group",
-     "country": "USA",
-     "members": 1100,
-     "gapDays": 149,
-     "met": "2026-12-10",
-     "url": "https://www.meetup.com/inlandempirewp"
-    },
-    {
+     "url": "https://www.meetup.com/quedadas-wordpress",
      "group": "Quedadas WordPress Online",
      "country": "Spain",
      "members": 1081,
-     "gapDays": 154,
      "met": "2026-12-07",
-     "url": "https://www.meetup.com/quedadas-wordpress"
+     "previous": "2026-09-07",
+     "gapDays": 91
     },
     {
+     "url": "https://www.meetup.com/hisar-wordpress-meetup-group",
      "group": "Hisar (Haryana) WordPress Meetup Group",
      "country": "India",
      "members": 1060,
-     "gapDays": 373,
      "met": "2026-12-10",
-     "url": "https://www.meetup.com/hisar-wordpress-meetup-group"
+     "previous": "2025-12-02",
+     "gapDays": 373
     },
     {
+     "url": "https://www.meetup.com/Butwal-WordPress-Meetup",
      "group": "Butwal WordPress Meetup",
      "country": "Nepal",
      "members": 1043,
-     "gapDays": 163,
-     "met": "2026-12-19",
-     "url": "https://www.meetup.com/Butwal-WordPress-Meetup"
+     "met": "2026-10-10",
+     "previous": "2026-07-09",
+     "gapDays": 93
     },
     {
+     "url": "https://www.meetup.com/wordpresstarragona",
      "group": "WordPress Tarragona",
      "country": "Spain",
      "members": 1041,
-     "gapDays": 168,
      "met": "2026-12-10",
-     "url": "https://www.meetup.com/wordpresstarragona"
+     "previous": "2026-07-30",
+     "gapDays": 133
     },
     {
+     "url": "https://www.meetup.com/wordpress-in-nice",
      "group": "WordPress In Nice",
      "country": "France",
      "members": 1040,
-     "gapDays": 205,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/wordpress-in-nice"
+     "met": "2026-10-22",
+     "previous": "2026-05-26",
+     "gapDays": 149
     },
     {
-     "group": "WordPress Gwinnett",
-     "country": "USA",
-     "members": 1030,
-     "gapDays": 119,
-     "met": "2026-11-12",
-     "url": "https://www.meetup.com/wordpress-gwinnett"
-    },
-    {
-     "group": "WordPress Meetup 010",
-     "country": "Netherlands",
-     "members": 1029,
-     "gapDays": 182,
-     "met": "2026-11-24",
-     "url": "https://www.meetup.com/Rotterdam-WordPress-Meetup"
-    },
-    {
-     "group": "WordPress Meetup Bonn #wpbn",
-     "country": "Germany",
-     "members": 1025,
-     "gapDays": 161,
-     "met": "2026-12-09",
-     "url": "https://www.meetup.com/wordpress-meetup-bonn-wpbn"
-    },
-    {
-     "group": "WordPress Meetup Stuttgart",
-     "country": "Germany",
-     "members": 1022,
-     "gapDays": 126,
-     "met": "2026-11-04",
-     "url": "https://www.meetup.com/wpmeetup-stuttgart"
-    },
-    {
-     "group": "WordPress Meetup Leipzig",
-     "country": "Germany",
-     "members": 978,
-     "gapDays": 147,
-     "met": "2026-12-01",
-     "url": "https://www.meetup.com/Leipzig-WordPress-Meetup"
-    },
-    {
-     "group": "WordPress Meetup Dortmund",
-     "country": "Germany",
-     "members": 967,
-     "gapDays": 168,
-     "met": "2026-12-01",
-     "url": "https://www.meetup.com/WordPress-Meetup-Dortmund"
-    },
-    {
-     "group": "Chiba WordPress Meetup",
-     "country": "Japan",
-     "members": 960,
-     "gapDays": 163,
-     "met": "2026-12-19",
-     "url": "https://www.meetup.com/chiba-wordpress-meetup"
-    },
-    {
-     "group": "Pontevedra WordPress Meetup",
-     "country": "Spain",
-     "members": 956,
-     "gapDays": 178,
-     "met": "2026-11-21",
-     "url": "https://www.meetup.com/pontevedra-wordpress-meetup"
-    },
-    {
-     "group": "Managua WordPress",
-     "country": "Nicaragua",
-     "members": 956,
-     "gapDays": 182,
-     "met": "2026-11-18",
-     "url": "https://www.meetup.com/managua-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Meetup Mannheim",
-     "country": "Germany",
-     "members": 916,
-     "gapDays": 136,
-     "met": "2026-11-17",
-     "url": "https://www.meetup.com/wordpress-mannheim"
-    },
-    {
+     "url": "https://www.meetup.com/wordpress-meetup-shenzhen",
      "group": "WordPress Meetup Shenzhen",
      "country": "China",
      "members": 907,
-     "gapDays": 147,
-     "met": "2026-12-13",
-     "url": "https://www.meetup.com/wordpress-meetup-shenzhen"
+     "met": "2026-11-15",
+     "previous": "2026-08-08",
+     "gapDays": 99
     },
     {
-     "group": "WordPress Tangsel Indonesia",
-     "country": "Indonesia",
-     "members": 905,
-     "gapDays": 175,
-     "met": "2026-12-19",
-     "url": "https://www.meetup.com/tangsel-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Knoxville",
-     "country": "USA",
-     "members": 883,
-     "gapDays": 182,
-     "met": "2026-12-02",
-     "url": "https://www.meetup.com/wordpressknoxville"
-    },
-    {
-     "group": "Pokhara WordPress Meetup",
-     "country": "Nepal",
-     "members": 881,
-     "gapDays": 188,
-     "met": "2026-11-27",
-     "url": "https://www.meetup.com/pokhara-wordpress-meetup"
-    },
-    {
-     "group": "Santa Cruz WordPress Helpdesk: Fix, Support, Improve",
-     "country": "USA",
-     "members": 862,
-     "gapDays": 154,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/santa-cruz-wordpress"
-    },
-    {
-     "group": "WordPress Toulouse",
-     "country": "France",
-     "members": 860,
-     "gapDays": 148,
-     "met": "2026-12-02",
-     "url": "https://www.meetup.com/wptoulouse"
-    },
-    {
+     "url": "https://www.meetup.com/tucson-wordpress-meetup",
      "group": "Tucson WordPress Meetup",
      "country": "USA",
      "members": 850,
-     "gapDays": 657,
      "met": "2026-10-07",
-     "url": "https://www.meetup.com/tucson-wordpress-meetup"
+     "previous": "2024-12-19",
+     "gapDays": 657
     },
     {
-     "group": "WordPress Winnipeg",
-     "country": "Canada",
-     "members": 848,
-     "gapDays": 126,
-     "met": "2026-11-04",
-     "url": "https://www.meetup.com/wordpresswinnipeg"
-    },
-    {
-     "group": "Johannesburg WordPress Meetup",
-     "country": "South Africa",
-     "members": 836,
-     "gapDays": 133,
-     "met": "2026-11-28",
-     "url": "https://www.meetup.com/johannesburg-wordpress-meetup"
-    },
-    {
-     "group": "Montevideo WordPress Meetup",
-     "country": "Uruguay",
-     "members": 830,
-     "gapDays": 357,
-     "met": "2026-09-05",
-     "url": "https://www.meetup.com/montevideo-wp"
-    },
-    {
-     "group": "Guwahati WordPress Meetup",
-     "country": "India",
-     "members": 825,
-     "gapDays": 441,
-     "met": "2026-09-20",
-     "url": "https://www.meetup.com/guwahati-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Alwar",
-     "country": "India",
-     "members": 824,
-     "gapDays": 293,
-     "met": "2026-10-03",
-     "url": "https://www.meetup.com/wpalwar"
-    },
-    {
-     "group": "South Central Coast WordPress Adventure Group",
-     "country": "USA",
-     "members": 817,
-     "gapDays": 168,
-     "met": "2026-12-23",
-     "url": "https://www.meetup.com/southcentralcoastwordpress"
-    },
-    {
+     "url": "https://www.meetup.com/nagpur-wordpress-meetup",
      "group": "Nagpur WordPress Meetup",
      "country": "India",
      "members": 814,
-     "gapDays": 213,
      "met": "2026-12-26",
-     "url": "https://www.meetup.com/nagpur-wordpress-meetup"
+     "previous": "2026-05-27",
+     "gapDays": 213
     },
     {
-     "group": "Alcalá de Henares WordPress Meetup Group",
-     "country": "Spain",
-     "members": 811,
-     "gapDays": 182,
-     "met": "2026-12-16",
-     "url": "https://www.meetup.com/alcala-de-henares-wordpress-meetup-group"
-    },
-    {
-     "group": "WordPress Meetup Genova",
-     "country": "Italy",
-     "members": 808,
-     "gapDays": 266,
-     "met": "2026-11-25",
-     "url": "https://www.meetup.com/wordpress-meetup-genova"
-    },
-    {
+     "url": "https://www.meetup.com/wordup",
      "group": "WordUp Warszawa",
      "country": "Poland",
      "members": 807,
-     "gapDays": 119,
      "met": "2026-10-27",
-     "url": "https://www.meetup.com/wordup"
+     "previous": "2026-06-30",
+     "gapDays": 119
     },
     {
-     "group": "San Jose WordPress Helpdesk: Fix, Support, Improve.",
-     "country": "USA",
-     "members": 802,
-     "gapDays": 154,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/sanjosewp"
-    },
-    {
-     "group": "Kanagawa WordPress Meetup",
-     "country": "Japan",
-     "members": 793,
-     "gapDays": 153,
-     "met": "2026-12-12",
-     "url": "https://www.meetup.com/kanagawa-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Bern",
-     "country": "Switzerland",
-     "members": 776,
-     "gapDays": 182,
-     "met": "2026-11-26",
-     "url": "https://www.meetup.com/wordpress-bern"
-    },
-    {
+     "url": "https://www.meetup.com/Verona-WordPress-Meetup",
      "group": "Verona WordPress Meetup",
      "country": "Italy",
      "members": 752,
-     "gapDays": 189,
-     "met": "2026-12-22",
-     "url": "https://www.meetup.com/Verona-WordPress-Meetup"
+     "met": "2026-10-20",
+     "previous": "2026-06-16",
+     "gapDays": 126
     },
     {
-     "group": "Il Meetup WordPress di Roma",
-     "country": "Italy",
-     "members": 727,
-     "gapDays": 182,
-     "met": "2026-12-18",
-     "url": "https://www.meetup.com/romawordpress"
-    },
-    {
-     "group": "WordPress Port Harcourt Community",
-     "country": "Nigeria",
-     "members": 723,
-     "gapDays": 153,
-     "met": "2026-11-28",
-     "url": "https://www.meetup.com/wp-portharcourt"
-    },
-    {
-     "group": "South Sound WordPress Meetup",
-     "country": "USA",
-     "members": 723,
-     "gapDays": 126,
-     "met": "2026-11-14",
-     "url": "https://www.meetup.com/South-Sound-WordPress-Meetup"
-    },
-    {
-     "group": "WordPress Niš",
-     "country": "Serbia",
-     "members": 718,
-     "gapDays": 132,
-     "met": "2026-09-18",
-     "url": "https://www.meetup.com/wordpress-nis"
-    },
-    {
-     "group": "WordPress Meetup Koblenz",
-     "country": "Germany",
-     "members": 712,
-     "gapDays": 126,
-     "met": "2026-10-14",
-     "url": "https://www.meetup.com/wordpress-meetup-koblenz"
-    },
-    {
-     "group": "WordPress Lugo",
-     "country": "Spain",
-     "members": 705,
-     "gapDays": 175,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/wordpresslugo"
-    },
-    {
-     "group": "Nantes WordPress Meetup",
-     "country": "France",
-     "members": 698,
-     "gapDays": 113,
-     "met": "2026-09-18",
-     "url": "https://www.meetup.com/nantes-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Iloilo",
-     "country": "Philippines",
-     "members": 697,
-     "gapDays": 280,
-     "met": "2026-12-12",
-     "url": "https://www.meetup.com/WordPress-Iloilo"
-    },
-    {
+     "url": "https://www.meetup.com/wpgrandrapids",
      "group": "WPGR - Grand Rapids WordPress Meetup",
      "country": "USA",
      "members": 690,
-     "gapDays": 245,
      "met": "2026-12-17",
-     "url": "https://www.meetup.com/wpgrandrapids"
+     "previous": "2026-04-16",
+     "gapDays": 245
     },
     {
-     "group": "WordPress Meetup Tegal",
-     "country": "Indonesia",
-     "members": 688,
-     "gapDays": 143,
-     "met": "2026-11-18",
-     "url": "https://www.meetup.com/tegal-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Logroño",
-     "country": "Spain",
-     "members": 685,
-     "gapDays": 182,
-     "met": "2026-12-16",
-     "url": "https://www.meetup.com/wordpress-logrono"
-    },
-    {
-     "group": "San Diego WordPress Meetup",
-     "country": "USA",
-     "members": 684,
-     "gapDays": 119,
-     "met": "2026-10-22",
-     "url": "https://www.meetup.com/sd-wordpress"
-    },
-    {
-     "group": "Gifu WordPress Meetup",
-     "country": "Japan",
-     "members": 680,
-     "gapDays": 167,
-     "met": "2026-12-25",
-     "url": "https://www.meetup.com/Gifu-WordPress-Meetup"
-    },
-    {
+     "url": "https://www.meetup.com/Denton-WordPress-Meetup",
      "group": "Denton WordPress Meetup",
      "country": "USA",
      "members": 674,
-     "gapDays": 297,
      "met": "2026-12-11",
-     "url": "https://www.meetup.com/Denton-WordPress-Meetup"
+     "previous": "2026-02-17",
+     "gapDays": 297
     },
     {
-     "group": "JB WordPress Meetup | Johor Bahru",
-     "country": "Malaysia",
-     "members": 670,
-     "gapDays": 154,
-     "met": "2026-12-12",
-     "url": "https://www.meetup.com/jb-wordpress-meetup"
-    },
-    {
+     "url": "https://www.meetup.com/wordpress-meetup-patna",
      "group": "WordPress Meetup Patna",
      "country": "India",
      "members": 669,
-     "gapDays": 638,
      "met": "2026-11-22",
-     "url": "https://www.meetup.com/wordpress-meetup-patna"
+     "previous": "2025-02-22",
+     "gapDays": 638
     },
     {
+     "url": "https://www.meetup.com/WordPress-Ljubljana",
      "group": "WordPress Ljubljana",
      "country": "Slovenia",
      "members": 669,
-     "gapDays": 193,
      "met": "2026-11-25",
-     "url": "https://www.meetup.com/WordPress-Ljubljana"
+     "previous": "2026-05-16",
+     "gapDays": 193
     },
     {
-     "group": "WordPress Sunshine Coast",
-     "country": "Australia",
-     "members": 666,
-     "gapDays": 175,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/wordpress-sunshine-coast"
-    },
-    {
-     "group": "Tampere WordPress Meetup",
-     "country": "Finland",
-     "members": 664,
-     "gapDays": 182,
-     "met": "2026-12-10",
-     "url": "https://www.meetup.com/tampere-wordpress-meetup"
-    },
-    {
-     "group": "Kaohsiung WordPress Meetup",
-     "country": "Taiwan",
-     "members": 663,
-     "gapDays": 154,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/kaohsiung-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Warwickshire Meetup",
-     "country": "United Kingdom",
-     "members": 660,
-     "gapDays": 154,
-     "met": "2026-12-18",
-     "url": "https://www.meetup.com/WordPress-Warwickshire-Meetup"
-    },
-    {
+     "url": "https://www.meetup.com/wordpressscv",
      "group": "WordPress Santa Clarita Valley",
      "country": "USA",
      "members": 637,
-     "gapDays": 146,
-     "met": "2026-11-03",
-     "url": "https://www.meetup.com/wordpressscv"
+     "met": "2026-10-06",
+     "previous": "2026-06-10",
+     "gapDays": 118
     },
     {
-     "group": "Aichi WordPress Meetup",
-     "country": "Japan",
-     "members": 633,
-     "gapDays": 175,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/Aichi-WordPress-Meetup"
-    },
-    {
+     "url": "https://www.meetup.com/Wordpress-Denia",
      "group": "WordPress Denia",
      "country": "Spain",
      "members": 631,
-     "gapDays": 333,
      "met": "2026-10-31",
-     "url": "https://www.meetup.com/Wordpress-Denia"
+     "previous": "2025-12-02",
+     "gapDays": 333
     },
     {
-     "group": "WordPress Castelló",
-     "country": "Spain",
-     "members": 630,
-     "gapDays": 225,
-     "met": "2026-12-02",
-     "url": "https://www.meetup.com/meetup-wordpress-castello"
-    },
-    {
+     "url": "https://www.meetup.com/WPinLille",
      "group": "WPinLille",
      "country": "France",
      "members": 629,
-     "gapDays": 1113,
      "met": "2026-11-04",
-     "url": "https://www.meetup.com/WPinLille"
+     "previous": "2023-10-18",
+     "gapDays": 1113
     },
     {
-     "group": "Conyers WordPress Meetup",
-     "country": "USA",
-     "members": 626,
-     "gapDays": 182,
-     "met": "2026-12-24",
-     "url": "https://www.meetup.com/Conyers-WordPress-Meetup"
-    },
-    {
+     "url": "https://www.meetup.com/WordPressGranollers",
      "group": "WordPress Granollers",
      "country": "Spain",
      "members": 625,
-     "gapDays": 161,
-     "met": "2026-11-26",
-     "url": "https://www.meetup.com/WordPressGranollers"
+     "met": "2026-10-29",
+     "previous": "2026-06-18",
+     "gapDays": 133
     },
     {
-     "group": "Plovdiv WordPress Meetup",
-     "country": "Bulgaria",
-     "members": 619,
-     "gapDays": 153,
-     "met": "2026-11-17",
-     "url": "https://www.meetup.com/plovdiv-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Frederick",
-     "country": "USA",
-     "members": 606,
-     "gapDays": 154,
-     "met": "2026-12-12",
-     "url": "https://www.meetup.com/wordpress-frederick"
-    },
-    {
-     "group": "Taoyuan WordPress Meetup",
-     "country": "Taiwan",
-     "members": 600,
-     "gapDays": 182,
-     "met": "2026-12-26",
-     "url": "https://www.meetup.com/taoyuan-wordpress-meetup"
-    },
-    {
-     "group": "Duhok WordPress Meetup",
-     "country": "Iraq",
-     "members": 595,
-     "gapDays": 313,
-     "met": "2026-08-27",
-     "url": "https://www.meetup.com/Duhok-WordPress-Meetup"
-    },
-    {
-     "group": "WordPress Enthusiasts in Kolhapur",
-     "country": "India",
-     "members": 590,
-     "gapDays": 181,
-     "met": "2026-12-27",
-     "url": "https://www.meetup.com/wpkolhapur"
-    },
-    {
-     "group": "WordPress Meetup Nürnberg",
-     "country": "Germany",
-     "members": 582,
-     "gapDays": 343,
-     "met": "2026-12-19",
-     "url": "https://www.meetup.com/nurnberg-wordpress-meetup"
-    },
-    {
+     "url": "https://www.meetup.com/San-Salvador-WordPress-Meetup",
      "group": "San Salvador WordPress Meetup",
      "country": "El Salvador",
      "members": 578,
-     "gapDays": 705,
      "met": "2026-10-24",
-     "url": "https://www.meetup.com/San-Salvador-WordPress-Meetup"
+     "previous": "2024-11-18",
+     "gapDays": 705
     },
     {
-     "group": "Padova WordPress Meetup",
-     "country": "Italy",
-     "members": 577,
-     "gapDays": 182,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/Padova-WordPress-Meetup"
-    },
-    {
-     "group": "WordPress Meetup Bali",
-     "country": "Indonesia",
-     "members": 576,
-     "gapDays": 201,
-     "met": "2026-09-04",
-     "url": "https://www.meetup.com/bali-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Griñón",
-     "country": "Spain",
-     "members": 572,
-     "gapDays": 296,
-     "met": "2026-09-24",
-     "url": "https://www.meetup.com/wordpress-grinon"
-    },
-    {
-     "group": "WordPress Cebu",
-     "country": "Philippines",
-     "members": 572,
-     "gapDays": 238,
-     "met": "2026-10-17",
-     "url": "https://www.meetup.com/wordpresscebu"
-    },
-    {
+     "url": "https://www.meetup.com/wordpress-collado-villalba",
      "group": "WordPress Collado Villalba",
      "country": "Spain",
      "members": 565,
-     "gapDays": 189,
-     "met": "2026-12-22",
-     "url": "https://www.meetup.com/wordpress-collado-villalba"
+     "met": "2026-10-06",
+     "previous": "2026-06-16",
+     "gapDays": 112
     },
     {
-     "group": "WordPress Meetup Frankfurt #wpFRA",
-     "country": "Germany",
-     "members": 560,
-     "gapDays": 154,
-     "met": "2026-12-07",
-     "url": "https://www.meetup.com/wpmeetup-frankfurt"
-    },
-    {
+     "url": "https://www.meetup.com/WordPress-Meetup-Fryslan",
      "group": "WordPress Meetup Fryslân",
      "country": "Netherlands",
      "members": 558,
-     "gapDays": 187,
      "met": "2026-12-15",
-     "url": "https://www.meetup.com/WordPress-Meetup-Fryslan"
+     "previous": "2026-06-11",
+     "gapDays": 187
     },
     {
-     "group": "Cochabamba WordPress Meetup",
-     "country": "Bolivia",
-     "members": 556,
-     "gapDays": 168,
-     "met": "2026-11-28",
-     "url": "https://www.meetup.com/Cochabamba-WordPress-Meetup"
-    },
-    {
-     "group": "Pisa WordPress Meetup Group",
-     "country": "Italy",
-     "members": 552,
-     "gapDays": 98,
-     "met": "2026-10-21",
-     "url": "https://www.meetup.com/pisa-wordpress-meetup"
-    },
-    {
-     "group": "WordUp Kraków",
-     "country": "Poland",
-     "members": 548,
-     "gapDays": 220,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/wordup-krakow"
-    },
-    {
+     "url": "https://www.meetup.com/leon-wordpress-meetup",
      "group": "WordPress León meetup",
      "country": "Spain",
      "members": 548,
-     "gapDays": 210,
-     "met": "2026-11-17",
-     "url": "https://www.meetup.com/leon-wordpress-meetup"
+     "met": "2026-10-14",
+     "previous": "2026-04-21",
+     "gapDays": 176
     },
     {
-     "group": "Eket WordPress Community",
-     "country": "Nigeria",
-     "members": 540,
-     "gapDays": 99,
-     "met": "2026-08-15",
-     "url": "https://www.meetup.com/eket-wordpress-meetup"
-    },
-    {
-     "group": "Lausanne WordPress Meetup",
-     "country": "Switzerland",
-     "members": 539,
-     "gapDays": 182,
-     "met": "2026-11-25",
-     "url": "https://www.meetup.com/Lausanne-WordPress-Meetup"
-    },
-    {
-     "group": "WordPress Illinois",
-     "country": "USA",
-     "members": 530,
-     "gapDays": 126,
-     "met": "2026-11-11",
-     "url": "https://www.meetup.com/wpillinois"
-    },
-    {
-     "group": "Olympia WordPress Meetup (OlyWP)",
-     "country": "USA",
-     "members": 524,
-     "gapDays": 154,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/Olympia-WordPress-Meetup-OlyWP"
-    },
-    {
-     "group": "Lehigh Valley WordPress Meetup",
-     "country": "USA",
-     "members": 524,
-     "gapDays": 119,
-     "met": "2026-09-10",
-     "url": "https://www.meetup.com/Lehigh-Valley-WordPress-Meetup"
-    },
-    {
-     "group": "WordPress Downstate",
-     "country": "USA",
-     "members": 523,
-     "gapDays": 154,
-     "met": "2026-12-18",
-     "url": "https://www.meetup.com/wordpressdownstate"
-    },
-    {
-     "group": "WordPress Mallorca",
-     "country": "Spain",
-     "members": 516,
-     "gapDays": 161,
-     "met": "2026-12-11",
-     "url": "https://www.meetup.com/mallorca-wordpress-meetup"
-    },
-    {
-     "group": "Maui WordPress",
-     "country": "USA",
-     "members": 515,
-     "gapDays": 91,
-     "met": "2026-10-15",
-     "url": "https://www.meetup.com/mauiwp"
-    },
-    {
-     "group": "Coeur d'Alene & Spokane WordPress Meetup",
-     "country": "USA",
-     "members": 503,
-     "gapDays": 210,
-     "met": "2026-12-10",
-     "url": "https://www.meetup.com/Coeur-dAlene-WordPress-Meetup"
-    },
-    {
+     "url": "https://www.meetup.com/wphamont",
      "group": "Hamilton Ontario WordPress Meetup",
      "country": "Canada",
      "members": 500,
-     "gapDays": 471,
      "met": "2026-10-07",
-     "url": "https://www.meetup.com/wphamont"
+     "previous": "2025-06-23",
+     "gapDays": 471
     },
     {
-     "group": "WordPress Latinoamérica",
-     "country": "Costa Rica",
-     "members": 483,
-     "gapDays": 98,
-     "met": "2026-10-22",
-     "url": "https://www.meetup.com/wplatam"
-    },
-    {
-     "group": "Benidorm WordPress Meetup",
-     "country": "Spain",
-     "members": 482,
-     "gapDays": 175,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/wordpress-benidorm"
-    },
-    {
-     "group": "WordPress Lancaster",
-     "country": "USA",
-     "members": 478,
-     "gapDays": 126,
-     "met": "2026-11-19",
-     "url": "https://www.meetup.com/WordPress-Lancaster"
-    },
-    {
-     "group": "Sophia Antipolis WordPress Meetup",
-     "country": "France",
-     "members": 452,
-     "gapDays": 147,
-     "met": "2026-11-19",
-     "url": "https://www.meetup.com/Sophia-Antipolis-WordPress-Meetup"
-    },
-    {
+     "url": "https://www.meetup.com/Okayama-WordPress-Meetup",
      "group": "Okayama WordPress Meetup",
      "country": "Japan",
      "members": 445,
-     "gapDays": 223,
      "met": "2026-11-13",
-     "url": "https://www.meetup.com/Okayama-WordPress-Meetup"
+     "previous": "2026-08-08",
+     "gapDays": 97
     },
     {
-     "group": "Bhavnagar WordPress Meetup",
-     "country": "India",
-     "members": 444,
-     "gapDays": 112,
-     "met": "2026-10-17",
-     "url": "https://www.meetup.com/bhavnagar-wordpress-meetup"
-    },
-    {
+     "url": "https://www.meetup.com/iligan-wordpress-meetup",
      "group": "Iligan WordPress Meetup",
      "country": "Philippines",
      "members": 436,
-     "gapDays": 316,
      "met": "2026-10-31",
-     "url": "https://www.meetup.com/iligan-wordpress-meetup"
+     "previous": "2025-12-19",
+     "gapDays": 316
     },
     {
-     "group": "WordPress Meetup Dresden",
-     "country": "Germany",
-     "members": 432,
-     "gapDays": 154,
-     "met": "2026-12-09",
-     "url": "https://www.meetup.com/wp-meetup-dresden"
-    },
-    {
+     "url": "https://www.meetup.com/durham-wordpress-meetup",
      "group": "Durham Region WordPress Meetup - WP Durham",
      "country": "Canada",
      "members": 432,
-     "gapDays": 210,
      "met": "2026-12-10",
-     "url": "https://www.meetup.com/durham-wordpress-meetup"
+     "previous": "2026-05-14",
+     "gapDays": 210
     },
     {
-     "group": "Tegucigalpa WordPress Meetup",
-     "country": "Honduras",
-     "members": 426,
-     "gapDays": 246,
-     "met": "2026-10-01",
-     "url": "https://www.meetup.com/tegucigalpa-wordpress-meetup"
-    },
-    {
-     "group": "Red Wing WordPress Meetup",
-     "country": "USA",
-     "members": 422,
-     "gapDays": 126,
-     "met": "2026-11-21",
-     "url": "https://www.meetup.com/Red-Wing-WordPress-Meetup"
-    },
-    {
-     "group": "Kediri WordPress Meetup",
-     "country": "Indonesia",
-     "members": 420,
-     "gapDays": 251,
-     "met": "2026-08-29",
-     "url": "https://www.meetup.com/wpkediri"
-    },
-    {
-     "group": "Toowoomba WordPress Meetup",
-     "country": "Australia",
-     "members": 417,
-     "gapDays": 154,
-     "met": "2026-12-03",
-     "url": "https://www.meetup.com/Toowoomba-WordPress-Meetup"
-    },
-    {
-     "group": "Toyama WordPress Meetup",
-     "country": "Japan",
-     "members": 416,
-     "gapDays": 160,
-     "met": "2026-12-22",
-     "url": "https://www.meetup.com/Toyama-WordPress-Meetup"
-    },
-    {
-     "group": "Online Business & Marketing vom WordPress Meetup Potsdam",
-     "country": "Germany",
-     "members": 416,
-     "gapDays": 156,
-     "met": "2026-12-16",
-     "url": "https://www.meetup.com/wpmeetup-potsdam"
-    },
-    {
-     "group": "Bekasi WordPress Meetup",
-     "country": "Indonesia",
-     "members": 408,
-     "gapDays": 426,
-     "met": "2026-09-26",
-     "url": "https://www.meetup.com/Bekasi-WordPress-Meetup"
-    },
-    {
-     "group": "Bend WordPress Meetup",
-     "country": "USA",
-     "members": 384,
-     "gapDays": 769,
-     "met": "2026-10-07",
-     "url": "https://www.meetup.com/Bend-WordPress-Meetup"
-    },
-    {
-     "group": "Malang WordPress Meetup",
-     "country": "Indonesia",
-     "members": 379,
-     "gapDays": 173,
-     "met": "2026-11-13",
-     "url": "https://www.meetup.com/malang-wordpress-meetup"
-    },
-    {
+     "url": "https://www.meetup.com/changhua-wordpress-meetup-group",
      "group": "彰化 WordPress Meetup group",
      "country": "Taiwan",
      "members": 379,
-     "gapDays": 155,
      "met": "2026-11-29",
-     "url": "https://www.meetup.com/changhua-wordpress-meetup-group"
+     "previous": "2026-06-27",
+     "gapDays": 155
     },
     {
-     "group": "Niigata WordPress Meetup",
-     "country": "Japan",
-     "members": 378,
-     "gapDays": 395,
-     "met": "2026-09-20",
-     "url": "https://www.meetup.com/Niigata-WordPress-Meetup"
-    },
-    {
-     "group": "WordPress Meetup Ostrava",
-     "country": "Czech Republic",
-     "members": 375,
-     "gapDays": 158,
-     "met": "2026-12-07",
-     "url": "https://www.meetup.com/wordpress-ostrava"
-    },
-    {
+     "url": "https://www.meetup.com/erfurt-wordpress-meetup",
      "group": "WordPress Meetup Erfurt",
      "country": "Germany",
      "members": 354,
-     "gapDays": 182,
      "met": "2026-12-08",
-     "url": "https://www.meetup.com/erfurt-wordpress-meetup"
+     "previous": "2026-09-08",
+     "gapDays": 91
     },
     {
-     "group": "Western Mass WordPress Meetups",
-     "country": "USA",
-     "members": 351,
-     "gapDays": 159,
-     "met": "2026-12-14",
-     "url": "https://www.meetup.com/wma-wordpress-meetup"
-    },
-    {
-     "group": "Valladolid WordPress Meetup",
-     "country": "Spain",
-     "members": 351,
-     "gapDays": 106,
-     "met": "2026-10-08",
-     "url": "https://www.meetup.com/valladolid-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Meetup Linz",
-     "country": "Austria",
-     "members": 350,
-     "gapDays": 154,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/wordpress-meetup-linz"
-    },
-    {
+     "url": "https://www.meetup.com/WordPress-Meetup-Montpellier",
      "group": "WordPress Meetup Montpellier",
      "country": "France",
      "members": 347,
-     "gapDays": 113,
      "met": "2026-10-15",
-     "url": "https://www.meetup.com/WordPress-Meetup-Montpellier"
+     "previous": "2026-06-24",
+     "gapDays": 113
     },
     {
-     "group": "WordPress Meetup Bari",
-     "country": "Italy",
-     "members": 342,
-     "gapDays": 536,
-     "met": "2026-12-15",
-     "url": "https://www.meetup.com/wordpress-bari"
-    },
-    {
+     "url": "https://www.meetup.com/WordPress-Charleston",
      "group": "WordPress Charleston",
      "country": "USA",
      "members": 340,
-     "gapDays": 2163,
      "met": "2026-10-21",
-     "url": "https://www.meetup.com/WordPress-Charleston"
+     "previous": "2020-11-18",
+     "gapDays": 2163
     },
     {
+     "url": "https://www.meetup.com/wpcoventry",
      "group": "WordPress Coventry Meetup",
      "country": "United Kingdom",
      "members": 337,
-     "gapDays": 721,
-     "met": "2026-12-02",
-     "url": "https://www.meetup.com/wpcoventry"
+     "met": "2026-10-07",
+     "previous": "2024-12-11",
+     "gapDays": 665
     },
     {
-     "group": "WordPress Rennes",
-     "country": "France",
-     "members": 333,
-     "gapDays": 721,
-     "met": "2026-09-18",
-     "url": "https://www.meetup.com/wordpress-rennes"
-    },
-    {
-     "group": "WordPress-Meetup Konstanz",
-     "country": "Germany",
-     "members": 322,
-     "gapDays": 126,
-     "met": "2026-11-16",
-     "url": "https://www.meetup.com/konstanz-wordpress"
-    },
-    {
-     "group": "Fukui WordPress Meetup",
-     "country": "Japan",
-     "members": 313,
-     "gapDays": 126,
-     "met": "2026-10-22",
-     "url": "https://www.meetup.com/Fukui-WordPress-Meetup"
-    },
-    {
+     "url": "https://www.meetup.com/vitoria-gasteiz-wordpress-meetup",
      "group": "Vitoria-Gasteiz WordPress Meetup",
      "country": "Spain",
      "members": 311,
-     "gapDays": 784,
      "met": "2026-12-03",
-     "url": "https://www.meetup.com/vitoria-gasteiz-wordpress-meetup"
+     "previous": "2024-10-10",
+     "gapDays": 784
     },
     {
-     "group": "WordPress Nepalgunj Meetup",
-     "country": "Nepal",
-     "members": 307,
-     "gapDays": 188,
-     "met": "2026-12-25",
-     "url": "https://www.meetup.com/nepalgunj-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Online Meetup DACH",
-     "country": "Germany",
-     "members": 307,
-     "gapDays": 126,
-     "met": "2026-11-18",
-     "url": "https://www.meetup.com/wordpress-online-meetup-dach"
-    },
-    {
-     "group": "Shinshu WordPress Meetup",
-     "country": "Japan",
-     "members": 305,
-     "gapDays": 119,
-     "met": "2026-07-25",
-     "url": "https://www.meetup.com/Shinshu-WordPress-Meetup"
-    },
-    {
-     "group": "Bristol WordPress Meetup Group",
-     "country": "United Kingdom",
-     "members": 304,
-     "gapDays": 147,
-     "met": "2026-12-01",
-     "url": "https://www.meetup.com/bristol-wordpress-meetup-group"
-    },
-    {
-     "group": "Ishikawa WordPress Meetup",
-     "country": "Japan",
-     "members": 299,
-     "gapDays": 195,
-     "met": "2026-12-05",
-     "url": "https://www.meetup.com/ishikawa-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Mataró",
-     "country": "Spain",
-     "members": 292,
-     "gapDays": 119,
-     "met": "2026-09-16",
-     "url": "https://www.meetup.com/wordpress-mataro"
-    },
-    {
+     "url": "https://www.meetup.com/bialystok-wordpress-meetup-group",
      "group": "Bialystok WordPress Meetup Group",
      "country": "Poland",
      "members": 290,
-     "gapDays": 182,
-     "met": "2026-12-22",
-     "url": "https://www.meetup.com/bialystok-wordpress-meetup-group"
+     "met": "2026-10-20",
+     "previous": "2026-06-23",
+     "gapDays": 119
     },
     {
+     "url": "https://www.meetup.com/Tulsa-WordPress-Meetup",
      "group": "Tulsa WordPress Meetup",
      "country": "USA",
      "members": 287,
-     "gapDays": 358,
      "met": "2026-10-29",
-     "url": "https://www.meetup.com/Tulsa-WordPress-Meetup"
+     "previous": "2025-11-05",
+     "gapDays": 358
     },
     {
+     "url": "https://www.meetup.com/wpserang",
      "group": "WordPress Meetup Serang",
      "country": "Indonesia",
      "members": 285,
-     "gapDays": 393,
      "met": "2026-11-13",
-     "url": "https://www.meetup.com/wpserang"
+     "previous": "2025-10-16",
+     "gapDays": 393
     },
     {
-     "group": "Christchurch WordPress Meetup",
-     "country": "New Zealand",
-     "members": 279,
-     "gapDays": 183,
-     "met": "2026-09-10",
-     "url": "https://www.meetup.com/Christchurch-WordPress-Meetup"
-    },
-    {
+     "url": "https://www.meetup.com/WordPress-Meetup-Vrsac",
      "group": "WordPress Meetup Vršac #WPVŠ",
      "country": "Serbia",
      "members": 276,
-     "gapDays": 197,
-     "met": "2026-12-12",
-     "url": "https://www.meetup.com/WordPress-Meetup-Vrsac"
+     "met": "2026-10-30",
+     "previous": "2026-05-29",
+     "gapDays": 154
     },
     {
+     "url": "https://www.meetup.com/zamboanga-wordpress-meetup",
      "group": "Zamboanga WordPress Meetup",
      "country": "Philippines",
      "members": 272,
-     "gapDays": 153,
      "met": "2026-11-27",
-     "url": "https://www.meetup.com/zamboanga-wordpress-meetup"
+     "previous": "2026-07-24",
+     "gapDays": 126
     },
     {
+     "url": "https://www.meetup.com/mie-wordpress-meetup",
      "group": "Mie WordPress Meetup",
      "country": "Japan",
      "members": 266,
-     "gapDays": 461,
      "met": "2026-12-19",
-     "url": "https://www.meetup.com/mie-wordpress-meetup"
+     "previous": "2025-09-14",
+     "gapDays": 461
     },
     {
-     "group": "Zamora WordPress Meetup Group",
-     "country": "Spain",
-     "members": 262,
-     "gapDays": 98,
-     "met": "2026-09-23",
-     "url": "https://www.meetup.com/zamora-wordpress-meetup-group"
-    },
-    {
-     "group": "Layyah WordPress Meetup Group",
-     "country": "Pakistan",
-     "members": 255,
-     "gapDays": 100,
-     "met": "2026-09-20",
-     "url": "https://www.meetup.com/layyah-wordpress-meetup-group"
-    },
-    {
+     "url": "https://www.meetup.com/wordpress-wroclaw",
      "group": "Wrocław WordPress Meetup",
      "country": "Poland",
      "members": 254,
-     "gapDays": 182,
      "met": "2026-12-10",
-     "url": "https://www.meetup.com/wordpress-wroclaw"
+     "previous": "2026-06-11",
+     "gapDays": 182
     },
     {
-     "group": "Seoul WordPress Meetup",
-     "country": "South Korea",
-     "members": 253,
-     "gapDays": 183,
-     "met": "2026-11-20",
-     "url": "https://www.meetup.com/wordpress-meetup-seoul"
-    },
-    {
-     "group": "Mukono WordPress Meetup",
-     "country": "Uganda",
-     "members": 253,
-     "gapDays": 144,
-     "met": "2026-10-31",
-     "url": "https://www.meetup.com/mukono-wordpress-meetup"
-    },
-    {
-     "group": "WPMeetup Würzburg",
-     "country": "Germany",
-     "members": 247,
-     "gapDays": 308,
-     "met": "2026-07-21",
-     "url": "https://www.meetup.com/wuerzburg-wordpress-meetup"
-    },
-    {
+     "url": "https://www.meetup.com/nakuru-wordpress-meetup-group",
      "group": "Nakuru WordPress Meetup",
      "country": "Kenya",
      "members": 239,
-     "gapDays": 182,
      "met": "2026-12-12",
-     "url": "https://www.meetup.com/nakuru-wordpress-meetup-group"
+     "previous": "2026-06-13",
+     "gapDays": 182
     },
     {
-     "group": "Luweero WordPress Meetup Group",
-     "country": "Uganda",
-     "members": 222,
-     "gapDays": 120,
-     "met": "2026-10-03",
-     "url": "https://www.meetup.com/luweero-wordpress-meetup-group"
-    },
-    {
-     "group": "Blackburn WordPress Meetup",
-     "country": "United Kingdom",
-     "members": 218,
-     "gapDays": 154,
-     "met": "2026-12-09",
-     "url": "https://www.meetup.com/Blackburn-WordPress-Meetup"
-    },
-    {
+     "url": "https://www.meetup.com/jyvaskyla-wordpress-meetup",
      "group": "Jyväskylä WordPress Meetup",
      "country": "Finland",
      "members": 210,
-     "gapDays": 636,
      "met": "2026-12-02",
-     "url": "https://www.meetup.com/jyvaskyla-wordpress-meetup"
+     "previous": "2025-03-06",
+     "gapDays": 636
     },
     {
-     "group": "WordPress Brasil Meetup Online",
-     "country": "Brazil",
-     "members": 209,
-     "gapDays": 165,
-     "met": "2026-12-09",
-     "url": "https://www.meetup.com/brasil-wordpress-meetup"
-    },
-    {
+     "url": "https://www.meetup.com/Halle-WordPress-Meetup",
      "group": "WordPress Meetup Halle",
      "country": "Germany",
      "members": 204,
-     "gapDays": 552,
      "met": "2026-10-26",
-     "url": "https://www.meetup.com/Halle-WordPress-Meetup"
+     "previous": "2025-04-22",
+     "gapDays": 552
     },
     {
-     "group": "WordPress Baden",
-     "country": "Switzerland",
-     "members": 202,
-     "gapDays": 240,
-     "met": "2026-10-01",
-     "url": "https://www.meetup.com/WordPress-Baden"
-    },
-    {
-     "group": "Spartanburg SC WordPress Meetup",
-     "country": "USA",
-     "members": 196,
-     "gapDays": 136,
-     "met": "2026-11-06",
-     "url": "https://www.meetup.com/spartanburg-wordpress-meetup"
-    },
-    {
+     "url": "https://www.meetup.com/lorient-wordpress-meetup-group",
      "group": "WordPress Lorient - Groupe Meetup",
      "country": "France",
      "members": 193,
-     "gapDays": 217,
-     "met": "2026-12-08",
-     "url": "https://www.meetup.com/lorient-wordpress-meetup-group"
+     "met": "2026-11-24",
+     "previous": "2026-05-05",
+     "gapDays": 203
     },
     {
-     "group": "WordPress Santiago",
-     "country": "Spain",
-     "members": 193,
-     "gapDays": 154,
-     "met": "2026-11-18",
-     "url": "https://www.meetup.com/santiago-de-compostela-wordpress-meetup-group"
-    },
-    {
-     "group": "Lira WordPress Meetup",
-     "country": "Uganda",
-     "members": 191,
-     "gapDays": 259,
-     "met": "2026-11-14",
-     "url": "https://www.meetup.com/lira-wordpress-meetup"
-    },
-    {
+     "url": "https://www.meetup.com/hsinchu-wordpress-meetup",
      "group": "Hsinchu WordPress Meetup",
      "country": "Taiwan",
      "members": 189,
-     "gapDays": 154,
      "met": "2026-12-19",
-     "url": "https://www.meetup.com/hsinchu-wordpress-meetup"
+     "previous": "2026-09-12",
+     "gapDays": 98
     },
     {
-     "group": "Pangandaran WordPress Meetup",
-     "country": "Indonesia",
-     "members": 184,
-     "gapDays": 149,
-     "met": "2026-08-08",
-     "url": "https://www.meetup.com/pangandaran-wordpress-meetup"
-    },
-    {
-     "group": "Durango WordPress Meetup",
-     "country": "USA",
-     "members": 177,
-     "gapDays": 189,
-     "met": "2026-12-16",
-     "url": "https://www.meetup.com/Durango-WordPress-Meetup"
-    },
-    {
-     "group": "Hutchinson WordPress Meetup",
-     "country": "USA",
-     "members": 171,
-     "gapDays": 182,
-     "met": "2026-11-10",
-     "url": "https://www.meetup.com/hutchinson-wordpress-meetup"
-    },
-    {
+     "url": "https://www.meetup.com/banyumas-wordpress-meetup",
      "group": "Banyumas WordPress Meetup",
      "country": "Indonesia",
      "members": 168,
-     "gapDays": 124,
-     "met": "2026-11-19",
-     "url": "https://www.meetup.com/banyumas-wordpress-meetup"
+     "met": "2026-10-29",
+     "previous": "2026-07-18",
+     "gapDays": 103
     },
     {
+     "url": "https://www.meetup.com/miri-wordpress-meetup",
      "group": "Miri WordPress Meetup",
      "country": "Malaysia",
      "members": 168,
-     "gapDays": 183,
      "met": "2026-12-18",
-     "url": "https://www.meetup.com/miri-wordpress-meetup"
+     "previous": "2026-06-18",
+     "gapDays": 183
     },
     {
+     "url": "https://www.meetup.com/wpudupi",
      "group": "Udupi WordPress Meetup Group",
      "country": "India",
      "members": 167,
-     "gapDays": 168,
      "met": "2026-10-17",
-     "url": "https://www.meetup.com/wpudupi"
+     "previous": "2026-05-02",
+     "gapDays": 168
     },
     {
-     "group": "WordPress Meetup Beijing",
-     "country": "China",
-     "members": 164,
-     "gapDays": 132,
-     "met": "2026-08-08",
-     "url": "https://www.meetup.com/wordpress-meetup-beijing"
-    },
-    {
-     "group": "Satkhira WordPress Meetup",
-     "country": "Bangladesh",
-     "members": 158,
-     "gapDays": 393,
-     "met": "2026-12-13",
-     "url": "https://www.meetup.com/Satkhira-WordPress-Meetup"
-    },
-    {
-     "group": "WordPress Meetup Salzburg",
-     "country": "Austria",
-     "members": 157,
-     "gapDays": 126,
-     "met": "2026-10-27",
-     "url": "https://www.meetup.com/wordpress-meetup-salzburg"
-    },
-    {
-     "group": "Kuching WordPress Meetup",
-     "country": "Malaysia",
-     "members": 143,
-     "gapDays": 154,
-     "met": "2026-11-25",
-     "url": "https://www.meetup.com/kuching-wordpress-meetup"
-    },
-    {
+     "url": "https://www.meetup.com/WordPress-Meetup-Terni",
      "group": "WordPress Meetup Terni",
      "country": "Italy",
      "members": 128,
-     "gapDays": 155,
      "met": "2026-12-10",
-     "url": "https://www.meetup.com/WordPress-Meetup-Terni"
+     "previous": "2026-07-08",
+     "gapDays": 155
     },
     {
-     "group": "WordPress Meetup Luzern (Lucerne)",
-     "country": "Switzerland",
-     "members": 127,
-     "gapDays": 182,
-     "met": "2026-11-09",
-     "url": "https://www.meetup.com/luzern-wordpress"
-    },
-    {
+     "url": "https://www.meetup.com/wordpress-tbilisi-meetup",
      "group": "WordPress Tbilisi Meetup",
      "country": "Georgia",
      "members": 102,
-     "gapDays": 119,
      "met": "2026-10-24",
-     "url": "https://www.meetup.com/wordpress-tbilisi-meetup"
+     "previous": "2026-06-27",
+     "gapDays": 119
     },
     {
-     "group": "Keene WordPress Meetup",
-     "country": "USA",
-     "members": 101,
-     "gapDays": 119,
-     "met": "2026-09-16",
-     "url": "https://www.meetup.com/keene-wordpress"
-    },
-    {
+     "url": "https://www.meetup.com/mauritius-wordpress-meetup-group",
      "group": "Mauritius WordPress Meetup Group",
      "country": "Mauritius",
      "members": 99,
-     "gapDays": 119,
      "met": "2026-11-14",
-     "url": "https://www.meetup.com/mauritius-wordpress-meetup-group"
+     "previous": "2026-07-18",
+     "gapDays": 119
     },
     {
+     "url": "https://www.meetup.com/pontianak-wordpress-meetup",
      "group": "Komunitas Literasi Digital Kalimantan",
      "country": "Indonesia",
      "members": 95,
-     "gapDays": 1038,
      "met": "2026-11-28",
-     "url": "https://www.meetup.com/pontianak-wordpress-meetup"
+     "previous": "2024-01-25",
+     "gapDays": 1038
     },
     {
-     "group": "Okinawa WordPress Meetup",
-     "country": "Japan",
-     "members": 91,
-     "gapDays": 210,
-     "met": "2026-12-27",
-     "url": "https://www.meetup.com/okinawa-wordpress-meetup"
-    },
-    {
-     "group": "Halsnæs WordPress Meetup",
-     "country": "Denmark",
-     "members": 90,
-     "gapDays": 189,
-     "met": "2026-11-10",
-     "url": "https://www.meetup.com/halsnaes-wordpress-meetup"
-    },
-    {
-     "group": "WordPress Meetup Saarland",
-     "country": "Germany",
-     "members": 89,
-     "gapDays": 112,
-     "met": "2026-08-13",
-     "url": "https://www.meetup.com/wordpress-meetup-saarland"
-    },
-    {
-     "group": "Kaliro WordPress Meetup",
-     "country": "Uganda",
-     "members": 84,
-     "gapDays": 179,
-     "met": "2026-12-05",
-     "url": "https://www.meetup.com/kaliro-wordpress-meetup"
-    },
-    {
+     "url": "https://www.meetup.com/firenze-meetup-wordpress",
      "group": "Firenze WordPress Meetup",
      "country": "Italy",
      "members": 59,
-     "gapDays": 169,
-     "met": "2026-12-15",
-     "url": "https://www.meetup.com/firenze-meetup-wordpress"
+     "met": "2026-10-06",
+     "previous": "2026-06-29",
+     "gapDays": 99
     },
     {
-     "group": "WordPress Meetup Passau",
-     "country": "Germany",
-     "members": 58,
-     "gapDays": 161,
-     "met": "2026-12-01",
-     "url": "https://www.meetup.com/wordpress-meetup-passau"
-    },
-    {
+     "url": "https://www.meetup.com/burlington-vt-wordpress-meetup",
      "group": "Burlington WordPress Meetup",
      "country": "USA",
      "members": 47,
-     "gapDays": 105,
      "met": "2026-10-28",
-     "url": "https://www.meetup.com/burlington-vt-wordpress-meetup"
+     "previous": "2026-07-15",
+     "gapDays": 105
     },
     {
-     "group": "Glendive WordPress Meetup",
-     "country": "USA",
-     "members": 38,
-     "gapDays": 189,
-     "met": "2026-12-17",
-     "url": "https://www.meetup.com/Glendive-WordPress-Meetup"
-    },
-    {
+     "url": "https://www.meetup.com/wordpress-meetup-msos",
      "group": "WordPress Meetup Münster / Osnabrück",
      "country": "Germany",
      "members": 36,
-     "gapDays": 173,
      "met": "2026-11-17",
-     "url": "https://www.meetup.com/wordpress-meetup-msos"
-    },
-    {
-     "group": "Durrës WordPress Community",
-     "country": "Albania",
-     "members": 21,
-     "gapDays": 164,
-     "met": "2026-11-21",
-     "url": "https://www.meetup.com/durres-wordpress-meetup-group"
+     "previous": "2026-05-28",
+     "gapDays": 173
     }
    ],
    "newlyQuiet": [
     {
-     "group": "WordPress Barcelona",
-     "country": "Spain",
-     "members": 4543,
-     "last": "2026-04-24",
-     "url": "https://www.meetup.com/wordpressbcn",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/learn-wordpress-online-workshops",
+     "group": "Learn WordPress Online Workshops",
+     "country": "USA",
+     "members": 9498,
+     "last": "2026-08-16",
+     "cat": "Fading",
+     "since": "2026-11-15"
     },
     {
-     "group": "Madrid WordPress",
-     "country": "Spain",
-     "members": 3713,
-     "last": "2026-06-24",
-     "url": "https://www.meetup.com/wordpress-madrid",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/manila-wordpress-meetup",
+     "group": "WordPress Manila Meetup",
+     "country": "Philippines",
+     "members": 4462,
+     "last": "2026-09-19",
+     "cat": "Fading",
+     "since": "2026-12-19"
     },
     {
-     "group": "WordPress Meetup Islamabad - Rawalpindi",
-     "country": "Pakistan",
-     "members": 3059,
-     "last": "2026-05-16",
-     "url": "https://www.meetup.com/WordPress-Meetup-Islamabad-Rawalpindi",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/wordpress-atlanta",
+     "group": "Atlanta WordPress Users Group",
+     "country": "USA",
+     "members": 3637,
+     "last": "2026-09-24",
+     "cat": "Fading",
+     "since": "2026-12-24"
     },
     {
+     "url": "https://www.meetup.com/philadelphia-wordpress-meetup-group",
+     "group": "Philadelphia WordPress Meetup Group",
+     "country": "USA",
+     "members": 2885,
+     "last": "2026-09-24",
+     "cat": "Fading",
+     "since": "2026-12-24"
+    },
+    {
+     "url": "https://www.meetup.com/WordPress-Melbourne",
      "group": "WordPress Melbourne User Group",
      "country": "Australia",
      "members": 2574,
      "last": "2026-07-13",
-     "url": "https://www.meetup.com/WordPress-Melbourne",
-     "cat": "Fading"
+     "cat": "Fading",
+     "since": "2026-10-12"
     },
     {
-     "group": "Thessaloníki WordPress Meetup",
-     "country": "Greece",
-     "members": 1635,
-     "last": "2026-05-13",
-     "url": "https://www.meetup.com/wordpress_skg",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/wp-mtl",
+     "group": "Communauté WordPress Montréal / Montreal WordPress Community",
+     "country": "Canada",
+     "members": 2108,
+     "last": "2026-09-25",
+     "cat": "Fading",
+     "since": "2026-12-25"
     },
     {
-     "group": "Faisalabad WordPress Meetup",
-     "country": "Pakistan",
-     "members": 1619,
-     "last": "2026-05-16",
-     "url": "https://www.meetup.com/faisalabad-wordpress-meetup",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/Owerri-WordPress-Meetup",
+     "group": "Owerri WordPress Meetup",
+     "country": "Nigeria",
+     "members": 2076,
+     "last": "2026-07-31",
+     "cat": "Fading",
+     "since": "2026-10-30"
     },
     {
-     "group": "WordPress Perth",
-     "country": "Australia",
-     "members": 1523,
-     "last": "2026-06-17",
-     "url": "https://www.meetup.com/wordpress-perth",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/lagos-wordpress-meetup-group",
+     "group": "Lagos WordPress Community",
+     "country": "Nigeria",
+     "members": 2075,
+     "last": "2026-07-31",
+     "cat": "Fading",
+     "since": "2026-10-30"
     },
     {
-     "group": "Entebbe WordPress Meetup",
-     "country": "Uganda",
-     "members": 1436,
-     "last": "2026-07-04",
-     "url": "https://www.meetup.com/Entebbe-WordPress-Meetup",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/wordpress-montclair-meetup",
+     "group": "WordPress Montclair Meetup",
+     "country": "USA",
+     "members": 2053,
+     "last": "2026-09-15",
+     "cat": "Fading",
+     "since": "2026-12-15"
     },
     {
-     "group": "WordPress Kyiv",
-     "country": "Ukraine",
-     "members": 1394,
-     "last": "2026-07-02",
-     "url": "https://www.meetup.com/wpkyiv",
-     "cat": "Fading"
-    },
-    {
-     "group": "WordPress Meetup Catania",
-     "country": "Italy",
-     "members": 1322,
-     "last": "2026-07-02",
-     "url": "https://www.meetup.com/Meetup-WordPress-Catania",
-     "cat": "Fading"
-    },
-    {
-     "group": "Lucknow WordPress Meetup",
+     "url": "https://www.meetup.com/agra-wordpress-meetup",
+     "group": "Agra WordPress Meetup",
      "country": "India",
-     "members": 1210,
-     "last": "2026-05-23",
-     "url": "https://www.meetup.com/lucknow-wordpress-meetup",
-     "cat": "Fading"
+     "members": 1999,
+     "last": "2026-10-02",
+     "cat": "Fading",
+     "since": "2027-01-01"
     },
     {
+     "url": "https://www.meetup.com/Bhubaneswar-WordPress-Meetup",
+     "group": "Bhubaneswar WordPress Meetup",
+     "country": "India",
+     "members": 1975,
+     "last": "2026-09-12",
+     "cat": "Fading",
+     "since": "2026-12-12"
+    },
+    {
+     "url": "https://www.meetup.com/dhaka-wordpress-meetup",
+     "group": "Dhaka WordPress Meetup",
+     "country": "Bangladesh",
+     "members": 1813,
+     "last": "2026-08-29",
+     "cat": "Fading",
+     "since": "2026-11-28"
+    },
+    {
+     "url": "https://www.meetup.com/Chattogram-WordPress-Meetup",
+     "group": "Chattogram WordPress Meetup",
+     "country": "Bangladesh",
+     "members": 1803,
+     "last": "2026-09-30",
+     "cat": "Fading",
+     "since": "2026-12-30"
+    },
+    {
+     "url": "https://www.meetup.com/thane-wordpress-meetup",
+     "group": "Thane WordPress Meetup",
+     "country": "India",
+     "members": 1687,
+     "last": "2026-07-25",
+     "cat": "Fading",
+     "since": "2026-10-24"
+    },
+    {
+     "url": "https://www.meetup.com/rajshahi-wordpress-meetup",
+     "group": "Rajshahi WordPress Meetup",
+     "country": "Bangladesh",
+     "members": 1457,
+     "last": "2026-09-05",
+     "cat": "Fading",
+     "since": "2026-12-05"
+    },
+    {
+     "url": "https://www.meetup.com/Kuala-Lumpur-WordPress-Meetup",
+     "group": "Kuala Lumpur WordPress Meetup",
+     "country": "Malaysia",
+     "members": 1365,
+     "last": "2026-09-19",
+     "cat": "Fading",
+     "since": "2026-12-19"
+    },
+    {
+     "url": "https://www.meetup.com/uyo-wordpress-meetup",
+     "group": "Uyo WordPress Meetup",
+     "country": "Nigeria",
+     "members": 1189,
+     "last": "2026-08-01",
+     "cat": "Fading",
+     "since": "2026-10-31"
+    },
+    {
+     "url": "https://www.meetup.com/ajmer-wordpress-meetup",
+     "group": "Ajmer WordPress Community",
+     "country": "India",
+     "members": 1180,
+     "last": "2026-07-26",
+     "cat": "Fading",
+     "since": "2026-10-25"
+    },
+    {
+     "url": "https://www.meetup.com/WordPressHartford",
+     "group": "WordPress Hartford, CT",
+     "country": "USA",
+     "members": 1022,
+     "last": "2026-08-25",
+     "cat": "Fading",
+     "since": "2026-11-24"
+    },
+    {
+     "url": "https://www.meetup.com/surat-wordpress-meetup",
      "group": "Surat WordPress Meetup",
      "country": "India",
      "members": 1015,
      "last": "2026-07-18",
-     "url": "https://www.meetup.com/surat-wordpress-meetup",
-     "cat": "Fading"
+     "cat": "Fading",
+     "since": "2026-10-17"
     },
     {
+     "url": "https://www.meetup.com/WordPress-Halifax",
+     "group": "WordPress Halifax",
+     "country": "Canada",
+     "members": 837,
+     "last": "2026-07-30",
+     "cat": "Fading",
+     "since": "2026-10-29"
+    },
+    {
+     "url": "https://www.meetup.com/montevideo-wp",
+     "group": "Montevideo WordPress Meetup",
+     "country": "Uruguay",
+     "members": 830,
+     "last": "2026-09-05",
+     "cat": "Fading",
+     "since": "2026-12-05"
+    },
+    {
+     "url": "https://www.meetup.com/guwahati-wordpress-meetup",
+     "group": "Guwahati WordPress Meetup",
+     "country": "India",
+     "members": 825,
+     "last": "2026-09-20",
+     "cat": "Fading",
+     "since": "2026-12-20"
+    },
+    {
+     "url": "https://www.meetup.com/taichung-wordpress-meetup",
+     "group": "Taichung WordPress Meetup",
+     "country": "Taiwan",
+     "members": 822,
+     "last": "2026-08-14",
+     "cat": "Fading",
+     "since": "2026-11-13"
+    },
+    {
+     "url": "https://www.meetup.com/wordpress-chiang-mai",
      "group": "WordPress Chiang Mai",
      "country": "Thailand",
      "members": 774,
      "last": "2026-07-10",
-     "url": "https://www.meetup.com/wordpress-chiang-mai",
-     "cat": "Fading"
+     "cat": "Fading",
+     "since": "2026-10-09"
     },
     {
-     "group": "WordPress Guadalajara",
-     "country": "Mexico",
-     "members": 764,
-     "last": "2026-05-30",
-     "url": "https://www.meetup.com/WordPress-Guadalajara",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/wordpress-nis",
+     "group": "WordPress Niš",
+     "country": "Serbia",
+     "members": 718,
+     "last": "2026-09-18",
+     "cat": "Fading",
+     "since": "2026-12-18"
     },
     {
-     "group": "Cumilla WordPress Meetup",
-     "country": "Bangladesh",
-     "members": 744,
-     "last": "2026-06-06",
-     "url": "https://www.meetup.com/cumilla-wordpress-meetup",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/nantes-wordpress-meetup",
+     "group": "Nantes WordPress Meetup",
+     "country": "France",
+     "members": 698,
+     "last": "2026-09-18",
+     "cat": "Fading",
+     "since": "2026-12-18"
     },
     {
-     "group": "WordPress Meetup Semarang",
+     "url": "https://www.meetup.com/wpbharatpur",
+     "group": "WordPress Bharatpur Meetup",
+     "country": "Nepal",
+     "members": 620,
+     "last": "2026-07-30",
+     "cat": "Fading",
+     "since": "2026-10-29"
+    },
+    {
+     "url": "https://www.meetup.com/Duhok-WordPress-Meetup",
+     "group": "Duhok WordPress Meetup",
+     "country": "Iraq",
+     "members": 595,
+     "last": "2026-08-27",
+     "cat": "Fading",
+     "since": "2026-11-26"
+    },
+    {
+     "url": "https://www.meetup.com/bali-wordpress-meetup",
+     "group": "WordPress Meetup Bali",
      "country": "Indonesia",
-     "members": 687,
-     "last": "2026-06-26",
-     "url": "https://www.meetup.com/semarang-wordpress-meetup",
-     "cat": "Fading"
-    },
-    {
-     "group": "Terrassa WordPress Meetup",
-     "country": "Spain",
-     "members": 672,
-     "last": "2026-06-30",
-     "url": "https://www.meetup.com/Terrassa-WordPress-Meetup",
-     "cat": "Fading"
-    },
-    {
-     "group": "WordUp Brighton (WordPress Meetup)",
-     "country": "United Kingdom",
-     "members": 650,
-     "last": "2026-06-09",
-     "url": "https://www.meetup.com/wordup-brighton",
-     "cat": "Fading"
-    },
-    {
-     "group": "Cheltenham WordPress Meetup",
-     "country": "United Kingdom",
      "members": 576,
-     "last": "2026-06-17",
-     "url": "https://www.meetup.com/Cheltenham-WordPress-Meetup",
-     "cat": "Fading"
+     "last": "2026-09-04",
+     "cat": "Fading",
+     "since": "2026-12-04"
     },
     {
-     "group": "Bhilwara WordPress Meetup",
-     "country": "India",
-     "members": 529,
-     "last": "2026-05-25",
-     "url": "https://www.meetup.com/Bhilwara-WordPress-Meetup",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/wordpress-grinon",
+     "group": "WordPress Griñón",
+     "country": "Spain",
+     "members": 572,
+     "last": "2026-09-24",
+     "cat": "Fading",
+     "since": "2026-12-24"
     },
     {
-     "group": "WordPress Meetup San Carlos",
+     "url": "https://www.meetup.com/wpcartago",
+     "group": "Cartago WordPress Meetup",
      "country": "Costa Rica",
-     "members": 482,
-     "last": "2026-06-13",
-     "url": "https://www.meetup.com/WordPress-Meetup-de-San-Carlos-Alajuela",
-     "cat": "Fading"
+     "members": 570,
+     "last": "2026-09-18",
+     "cat": "Fading",
+     "since": "2026-12-18"
     },
     {
-     "group": "Columbia WordPress Meetup",
+     "url": "https://www.meetup.com/eket-wordpress-meetup",
+     "group": "Eket WordPress Community",
+     "country": "Nigeria",
+     "members": 540,
+     "last": "2026-08-15",
+     "cat": "Fading",
+     "since": "2026-11-14"
+    },
+    {
+     "url": "https://www.meetup.com/Lehigh-Valley-WordPress-Meetup",
+     "group": "Lehigh Valley WordPress Meetup",
      "country": "USA",
-     "members": 455,
-     "last": "2026-05-14",
-     "url": "https://www.meetup.com/columbia-wordpress-meetup",
-     "cat": "Fading"
+     "members": 524,
+     "last": "2026-09-10",
+     "cat": "Fading",
+     "since": "2026-12-10"
     },
     {
-     "group": "Sylhet WordPress Meetup",
-     "country": "Bangladesh",
-     "members": 449,
-     "last": "2026-05-09",
-     "url": "https://www.meetup.com/sylhet-wordpress-meetup",
-     "cat": "Fading"
-    },
-    {
-     "group": "WordPress Norwich",
-     "country": "United Kingdom",
-     "members": 423,
-     "last": "2026-06-23",
-     "url": "https://www.meetup.com/wordpress-norwich",
-     "cat": "Fading"
-    },
-    {
-     "group": "Trivandrum WordPress Meetup",
+     "url": "https://www.meetup.com/vadodara-wordpress-community",
+     "group": "Vadodara WordPress Community",
      "country": "India",
-     "members": 374,
-     "last": "2026-05-27",
-     "url": "https://www.meetup.com/Trivandrum-WordPress-Meetup",
-     "cat": "Fading"
+     "members": 501,
+     "last": "2026-08-08",
+     "cat": "Fading",
+     "since": "2026-11-07"
     },
     {
-     "group": "Ipoh WordPress Meetup",
-     "country": "Malaysia",
-     "members": 367,
-     "last": "2026-05-01",
-     "url": "https://www.meetup.com/ipoh-wordpress-meetup",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/gdynia-wordpress-meetup",
+     "group": "Gdynia WordPress Meetup",
+     "country": "Poland",
+     "members": 498,
+     "last": "2026-09-19",
+     "cat": "Fading",
+     "since": "2026-12-19"
     },
     {
-     "group": "Antananarivo WordPress Meetup Group",
-     "country": "Madagascar",
-     "members": 346,
-     "last": "2026-06-19",
-     "url": "https://www.meetup.com/wordpressmg",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/tegucigalpa-wordpress-meetup",
+     "group": "Tegucigalpa WordPress Meetup",
+     "country": "Honduras",
+     "members": 426,
+     "last": "2026-10-01",
+     "cat": "Fading",
+     "since": "2026-12-31"
     },
     {
-     "group": "Sapporo WordPress Meetup",
+     "url": "https://www.meetup.com/wpkediri",
+     "group": "Kediri WordPress Meetup",
+     "country": "Indonesia",
+     "members": 420,
+     "last": "2026-08-29",
+     "cat": "Fading",
+     "since": "2026-11-28"
+    },
+    {
+     "url": "https://www.meetup.com/Bekasi-WordPress-Meetup",
+     "group": "Bekasi WordPress Meetup",
+     "country": "Indonesia",
+     "members": 408,
+     "last": "2026-09-26",
+     "cat": "Fading",
+     "since": "2026-12-26"
+    },
+    {
+     "url": "https://www.meetup.com/dar-es-salaam-meetup-wordpress",
+     "group": "Dar es Salaam WordPress Meetup",
+     "country": "Tanzania",
+     "members": 388,
+     "last": "2026-08-22",
+     "cat": "Fading",
+     "since": "2026-11-21"
+    },
+    {
+     "url": "https://www.meetup.com/Niigata-WordPress-Meetup",
+     "group": "Niigata WordPress Meetup",
      "country": "Japan",
-     "members": 336,
-     "last": "2026-05-13",
-     "url": "https://www.meetup.com/Sapporo-WordPress-Meetup",
-     "cat": "Fading"
+     "members": 378,
+     "last": "2026-09-20",
+     "cat": "Fading",
+     "since": "2026-12-20"
     },
     {
-     "group": "WordPress Chh. Sambhajinagar Community",
-     "country": "India",
-     "members": 331,
-     "last": "2026-05-16",
-     "url": "https://www.meetup.com/wpcsnorg",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/wpchattanooga",
+     "group": "Chattanooga / Cleveland Area WordPress Meetup",
+     "country": "USA",
+     "members": 370,
+     "last": "2026-08-18",
+     "cat": "Fading",
+     "since": "2026-11-17"
     },
     {
-     "group": "Davao WordPress Meetup",
-     "country": "Philippines",
-     "members": 328,
-     "last": "2026-07-04",
-     "url": "https://www.meetup.com/WordPress-Davao-PH",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/wordpress-rennes",
+     "group": "WordPress Rennes",
+     "country": "France",
+     "members": 333,
+     "last": "2026-09-18",
+     "cat": "Fading",
+     "since": "2026-12-18"
     },
     {
+     "url": "https://www.meetup.com/wordpresstoledo",
+     "group": "WordPress Toledo",
+     "country": "USA",
+     "members": 329,
+     "last": "2026-07-24",
+     "cat": "Fading",
+     "since": "2026-10-23"
+    },
+    {
+     "url": "https://www.meetup.com/cagayan-de-oro-wordpress-meetup-group",
      "group": "Cagayan de Oro WordPress Meetup",
      "country": "Philippines",
      "members": 325,
      "last": "2026-07-18",
-     "url": "https://www.meetup.com/cagayan-de-oro-wordpress-meetup-group",
-     "cat": "Fading"
+     "cat": "Fading",
+     "since": "2026-10-17"
     },
     {
-     "group": "Edmonton WordPress Meetup Group",
-     "country": "Canada",
-     "members": 294,
-     "last": "2026-06-24",
-     "url": "https://www.meetup.com/edmonton-wordpress-meetup-group",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/wpguate",
+     "group": "WordPress Guatemala",
+     "country": "Guatemala",
+     "members": 317,
+     "last": "2026-07-30",
+     "cat": "Fading",
+     "since": "2026-10-29"
     },
     {
+     "url": "https://www.meetup.com/Shinshu-WordPress-Meetup",
+     "group": "Shinshu WordPress Meetup",
+     "country": "Japan",
+     "members": 305,
+     "last": "2026-07-25",
+     "cat": "Fading",
+     "since": "2026-10-24"
+    },
+    {
+     "url": "https://www.meetup.com/wordpress-mataro",
+     "group": "WordPress Mataró",
+     "country": "Spain",
+     "members": 292,
+     "last": "2026-09-16",
+     "cat": "Fading",
+     "since": "2026-12-16"
+    },
+    {
+     "url": "https://www.meetup.com/wordpress-faro",
+     "group": "WordPress Faro",
+     "country": "Portugal",
+     "members": 291,
+     "last": "2026-09-03",
+     "cat": "Fading",
+     "since": "2026-12-03"
+    },
+    {
+     "url": "https://www.meetup.com/Udaipur-WordPress-Meetup",
      "group": "Udaipur WordPress Meetup",
      "country": "India",
      "members": 283,
      "last": "2026-07-10",
-     "url": "https://www.meetup.com/Udaipur-WordPress-Meetup",
-     "cat": "Fading"
+     "cat": "Fading",
+     "since": "2026-10-09"
     },
     {
+     "url": "https://www.meetup.com/wordpress-meetup-lecce",
      "group": "WordPress Meetup Lecce",
      "country": "Italy",
      "members": 280,
      "last": "2026-07-17",
-     "url": "https://www.meetup.com/wordpress-meetup-lecce",
-     "cat": "Fading"
+     "cat": "Fading",
+     "since": "2026-10-16"
     },
     {
-     "group": "WordPress Meetup Südsauerland",
-     "country": "Germany",
-     "members": 262,
-     "last": "2026-06-15",
-     "url": "https://www.meetup.com/sudsauerland-wordpress-meetup-group",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/Christchurch-WordPress-Meetup",
+     "group": "Christchurch WordPress Meetup",
+     "country": "New Zealand",
+     "members": 279,
+     "last": "2026-09-10",
+     "cat": "Fading",
+     "since": "2026-12-10"
     },
     {
-     "group": "Kortrijk WordPress Meetup",
-     "country": "Belgium",
-     "members": 244,
-     "last": "2026-06-18",
-     "url": "https://www.meetup.com/kortrijk-wordpress-meetup",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/wordpress-meetup-shanghai",
+     "group": "WordPress Meetup Shanghai",
+     "country": "China",
+     "members": 275,
+     "last": "2026-08-08",
+     "cat": "Fading",
+     "since": "2026-11-07"
     },
     {
-     "group": "WordPress San Fernando Valley Meetup",
-     "country": "USA",
-     "members": 241,
-     "last": "2026-06-25",
-     "url": "https://www.meetup.com/wordpress-san-fernando-valley-meetup",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/demak-wordpress-meetup",
+     "group": "Demak WordPress Meetup",
+     "country": "Indonesia",
+     "members": 265,
+     "last": "2026-08-05",
+     "cat": "Fading",
+     "since": "2026-11-04"
     },
     {
-     "group": "Ehime WordPress Meetup",
-     "country": "Japan",
-     "members": 240,
-     "last": "2026-06-27",
-     "url": "https://www.meetup.com/ehime-wordpress-meetup",
-     "cat": "Fading"
-    },
-    {
-     "group": "WordPress Aalborg",
-     "country": "Denmark",
-     "members": 230,
-     "last": "2026-05-26",
-     "url": "https://www.meetup.com/wordpress-aalb",
-     "cat": "Fading"
-    },
-    {
-     "group": "Cholet WordPress Meetup",
-     "country": "France",
-     "members": 214,
-     "last": "2026-05-05",
-     "url": "https://www.meetup.com/cholet-wordpress-meetup",
-     "cat": "Fading"
-    },
-    {
-     "group": "WordPress Algemesí Meetup",
+     "url": "https://www.meetup.com/zamora-wordpress-meetup-group",
+     "group": "Zamora WordPress Meetup Group",
      "country": "Spain",
-     "members": 189,
-     "last": "2026-06-18",
-     "url": "https://www.meetup.com/wordpress-algemesi-meetup",
-     "cat": "Fading"
+     "members": 262,
+     "last": "2026-09-23",
+     "cat": "Fading",
+     "since": "2026-12-23"
     },
     {
-     "group": "Hiroshima WordPress Meetup",
-     "country": "Japan",
-     "members": 183,
-     "last": "2026-05-16",
-     "url": "https://www.meetup.com/hiroshima-wordpress-meetup-group",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/layyah-wordpress-meetup-group",
+     "group": "Layyah WordPress Meetup Group",
+     "country": "Pakistan",
+     "members": 255,
+     "last": "2026-09-20",
+     "cat": "Fading",
+     "since": "2026-12-20"
     },
     {
-     "group": "Oslo WordPress Meetup Group",
-     "country": "Norway",
-     "members": 136,
-     "last": "2026-06-09",
-     "url": "https://www.meetup.com/wordpress-oslo",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/wuerzburg-wordpress-meetup",
+     "group": "WPMeetup Würzburg",
+     "country": "Germany",
+     "members": 247,
+     "last": "2026-07-21",
+     "cat": "Fading",
+     "since": "2026-10-20"
     },
     {
-     "group": "Tokushima WordPress Meetup Group",
-     "country": "Japan",
-     "members": 118,
-     "last": "2026-06-27",
-     "url": "https://www.meetup.com/tokushima-wordpress-meetup-group",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/hyderabad-wordpress",
+     "group": "WordPress Hyderabad Community",
+     "country": "India",
+     "members": 217,
+     "last": "2026-08-29",
+     "cat": "Fading",
+     "since": "2026-11-28"
     },
     {
-     "group": "Guanacaste WordPress Meetup",
-     "country": "Costa Rica",
-     "members": 107,
-     "last": "2026-04-22",
-     "url": "https://www.meetup.com/wpguanacaste",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/WordPress-Baden",
+     "group": "WordPress Baden",
+     "country": "Switzerland",
+     "members": 202,
+     "last": "2026-10-01",
+     "cat": "Fading",
+     "since": "2026-12-31"
     },
     {
-     "group": "Cavite WordPress Meetup Group",
-     "country": "Philippines",
+     "url": "https://www.meetup.com/pangandaran-wordpress-meetup",
+     "group": "Pangandaran WordPress Meetup",
+     "country": "Indonesia",
+     "members": 184,
+     "last": "2026-08-08",
+     "cat": "Fading",
+     "since": "2026-11-07"
+    },
+    {
+     "url": "https://www.meetup.com/panama-city-wordpress-meetup",
+     "group": "Panama City/Panama City Beach WordPress Meetup",
+     "country": "USA",
+     "members": 167,
+     "last": "2026-09-15",
+     "cat": "Fading",
+     "since": "2026-12-15"
+    },
+    {
+     "url": "https://www.meetup.com/wordpress-meetup-beijing",
+     "group": "WordPress Meetup Beijing",
+     "country": "China",
+     "members": 164,
+     "last": "2026-08-08",
+     "cat": "Fading",
+     "since": "2026-11-07"
+    },
+    {
+     "url": "https://www.meetup.com/wordpress-ibarra",
+     "group": "WordPress Ibarra",
+     "country": "Ecuador",
+     "members": 157,
+     "last": "2026-07-31",
+     "cat": "Fading",
+     "since": "2026-10-30"
+    },
+    {
+     "url": "https://www.meetup.com/wordpress-meetup-hangzhou",
+     "group": "WordPress Meetup Hangzhou",
+     "country": "China",
+     "members": 109,
+     "last": "2026-08-08",
+     "cat": "Fading",
+     "since": "2026-11-07"
+    },
+    {
+     "url": "https://www.meetup.com/keene-wordpress",
+     "group": "Keene WordPress Meetup",
+     "country": "USA",
      "members": 101,
-     "last": "2026-06-02",
-     "url": "https://www.meetup.com/cavite-wordpress-meetup-group",
-     "cat": "Fading"
+     "last": "2026-09-16",
+     "cat": "Fading",
+     "since": "2026-12-16"
     },
     {
-     "group": "Kochi WordPress Meetup Group",
-     "country": "Japan",
-     "members": 96,
-     "last": "2026-06-27",
-     "url": "https://www.meetup.com/Kochi-WordPress-Meetup-Group",
-     "cat": "Fading"
+     "url": "https://www.meetup.com/wordpress-meetup-saarland",
+     "group": "WordPress Meetup Saarland",
+     "country": "Germany",
+     "members": 89,
+     "last": "2026-08-13",
+     "cat": "Fading",
+     "since": "2026-11-12"
     },
     {
-     "group": "Lefke WordPress Meetup Group",
-     "country": "Cyprus",
-     "members": 64,
-     "last": "2026-05-15",
-     "url": "https://www.meetup.com/lefke-wordpress-meetup-group",
-     "cat": "Fading"
-    },
-    {
-     "group": "Chilliwack WordPress Meetup Group",
-     "country": "Canada",
-     "members": 63,
-     "last": "2026-05-21",
-     "url": "https://www.meetup.com/chilliwack-wordpress-meetup-group",
-     "cat": "Fading"
-    },
-    {
+     "url": "https://www.meetup.com/badajoz-wordpress-meetup-group",
      "group": "Badajoz WordPress Meetup Group",
      "country": "Spain",
      "members": 50,
      "last": "2026-07-08",
-     "url": "https://www.meetup.com/badajoz-wordpress-meetup-group",
-     "cat": "Fading"
+     "cat": "Fading",
+     "since": "2026-10-07"
     }
    ],
-   "membersBack": 327785
+   "membersBack": 78034
   },
   "allGroups": [
    {

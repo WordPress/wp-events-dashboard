@@ -34,6 +34,7 @@ export const attention = {
   'no-organizer': 'Needs an organizer',
   quiet: 'Quiet 6+ months',
 }
+export const changes = { reactivated: 'Reactivated', newlyQuiet: 'Newly quiet' }
 export const QUIET_DAYS = 183
 // null means the source does not publish organizers, which is not the same as none.
 export const needsOrganizer = (g) => (Array.isArray(g.leaders) ? g.leaders.length === 0 : null)
@@ -84,6 +85,7 @@ export function filterGroups(
       )
     )
       return false
+    if (Object.hasOwn(changes, need) && (sourceOf(g) !== 'meetup' || g.change !== need)) return false
     if (need === 'no-organizer') {
       const missing = needsOrganizer(g)
       if (missing === null) unknownOrganizers++
@@ -162,6 +164,7 @@ export function project(data) {
     dates,
     ...(data.gatherpress && { gatherpress: data.gatherpress }),
     meetups: {
+      ...(validDate(m.changeStart) && { changeStart: m.changeStart }),
       groups: m.groups,
       members: m.members,
       countries: m.countries,

@@ -78,6 +78,7 @@ const columns = stats.querySelector('.wp-block-columns')
 columns.replaceChildren()
 const button = home.createElement('button')
 button.className = column.className + ' ' + group.className
+button.classList.replace('has-eb-garamond-font-family', 'has-inter-font-family')
 button.setAttribute('style', group.getAttribute('style'))
 button.innerHTML = `<span class="${text.className}"></span><b></b>`
 columns.append(button)

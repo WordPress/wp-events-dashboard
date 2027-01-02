@@ -21,7 +21,17 @@ if (!gp?.groups?.length || !validDate(gp.asOf) || gp.errors?.length) {
 if (!validDate(gp.asOf) || !gp.groups.length) throw Error('No usable GatherPress data')
 const data = withGatherPress(report, gp)
 if (data.gatherpress.groups !== gp.groups.length) throw Error('Unexpected GatherPress group IDs')
+// Old baseline reports have the same list names, but cannot prove a break.
+const rx = raw.meetups.reactivation
+const changes = new Map()
+if (rx?.method === 'consecutive-v1' && rx.to === data.dates.meetups && validDate(rx.from)) {
+  data.meetups.changeStart = rx.from
+  for (const { url, met, previous } of rx.reactivated)
+    changes.set(url, { change: 'reactivated', met, previous })
+  for (const { url, since } of rx.newlyQuiet) changes.set(url, { change: 'newlyQuiet', since })
+}
 data.meetups.allGroups = data.meetups.allGroups.map((g) => ({
+  ...(g.source !== 'gatherpress' && changes.get(g.url)),
   id: g.id,
   group: g.group,
   city: g.city,

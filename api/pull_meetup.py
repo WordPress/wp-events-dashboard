@@ -14,6 +14,11 @@ Stdlib only for the access_token path. The JWT path additionally needs PyJWT (pi
 """
 import json, os, sys, datetime, urllib.request, urllib.error, urllib.parse
 
+if __package__:
+    from .reactivation import record_return
+else:
+    from reactivation import record_return
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 SECRETS = os.path.join(HERE, "meetup_secrets.json")
 DATA_JS = os.path.join(HERE, "..", "data.js")
@@ -243,10 +248,13 @@ def fetch_event_formats(token, urlname):
                 g = ((n.get("group") or {}).get("urlname") or "").lower()
                 day = (n.get("dateTime") or "")[:10]
                 kind = (n.get("eventType") or "").upper()
-                if not g or not day or not kind:
+                if not g or not day:
                     continue
                 seen += 1
                 r = out.setdefault(g, {"lastInPerson": "", "lastOnline": "", "inPerson365": 0, "online365": 0})
+                r.setdefault("eventDates", []).append(day)
+                if not kind:
+                    continue
                 if kind == "ONLINE":
                     r["online365"] += 1
                     r["lastOnline"] = max(r["lastOnline"], day)
@@ -283,6 +291,7 @@ def merge_event_formats(rows, formats):
     prev = {urlname_of(g): g for g in existing_groups() if urlname_of(g)}
     for r in rows:
         k = urlname_of(r); p = prev.get(k) or {} if k else {}; f = formats.get(k) or {}
+        record_return(r, p, TODAY, f.get("eventDates", ()))
         r["lastInPerson"] = max(p.get("lastInPerson") or "", f.get("lastInPerson") or "")
         r["lastOnline"] = max(p.get("lastOnline") or "", f.get("lastOnline") or "")
         if formats:
