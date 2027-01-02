@@ -352,8 +352,13 @@ def build_pipeline(existing):
 def main():
     existing = json.load(open(DASH)) if os.path.exists(DASH) else {}
     print("Assembling dashboard_data.json ...")
-    meetups, m_date = build_meetups(existing)
-    print(f"  meetups : {meetups['groups']} groups, {meetups['members']:,} members (as of {m_date})")
+    if os.environ.get("GROUP_SOURCE") == "gatherpress":
+        # Freeze the legacy Meetup snapshot and its date for existing consumers.
+        meetups = existing.get("meetups", {})
+        m_date = existing.get("dates", {}).get("meetups")
+    else:
+        meetups, m_date = build_meetups(existing)
+        print(f"  meetups : {meetups['groups']} groups, {meetups['members']:,} members (as of {m_date})")
     if "--no-events" in sys.argv:   # offline mode: keep existing events section
         events = existing.get("events"); e_date = events.get("asOf") if events else None
         print("  events  : skipped (--no-events), kept existing")

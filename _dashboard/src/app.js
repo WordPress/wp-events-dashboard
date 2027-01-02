@@ -138,9 +138,9 @@ async function refresh() {
       historyRows = null
       route(false)
     }
-    const fresh = await daily
-    const rows = fresh.length ? fresh : historyRows || []
-    const message = fresh.length
+    const fresh = next.meetups.gatherpressOnly ? [] : await daily
+    const rows = next.meetups.gatherpressOnly ? [] : fresh.length ? fresh : historyRows || []
+    const message = next.meetups.gatherpressOnly || fresh.length
       ? ''
       : rows.length
       ? 'Using saved daily history.'

@@ -139,12 +139,12 @@ export function events(data, _history, params) {
 }
 export function sources({ dates, meetups: m, gatherpress }, history) {
   const rows = [
-    ['Meetup groups', dates.meetups],
+    ...(!m.gatherpressOnly ? [['Meetup groups', dates.meetups]] : []),
     ...(gatherpress ? [['GatherPress groups', gatherpress.asOf]] : []),
     ['WordCamps and events', dates.events],
     ['Application counts', dates.pipelineCounts],
     ['Monthly activity', dates.momentum],
-    ['Daily history', history?.at(-1)?.date],
+    ...(!m.gatherpressOnly ? [['Daily history', history?.at(-1)?.date]] : []),
     ['Individual applications (excluded)', dates.pipelineDetail],
   ]
   heading('Data sources')
@@ -158,23 +158,27 @@ export function sources({ dates, meetups: m, gatherpress }, history) {
    )
    .join('')}</dl>
 </section>
- <section class="panel"><h2 class="wp-block-heading">How to read the numbers</h2><h3>Meetups</h3><p>${fmt(
+ <section class="panel"><h2 class="wp-block-heading">How to read the numbers</h2>
+ <h3>Upcoming community events</h3>
+ <p>Event dates use local time. Choose a title to view the event and RSVP. Each scheduled date counts once in its format. A group can have several events. Unavailable or outdated schedules are excluded.</p>
+ <p>Active groups met in the last 90 days. A possible return means a group last met more than 90 days ago and has a new date listed. First meetings and incomplete recurring histories are excluded. A scheduled event does not count as a reactivation.</p>
+ ${m.gatherpressOnly ? '' : `<h3>Meetups</h3><p>${fmt(
    m.members,
  )} members and ${fmt(m.organizers)} organizers across ${fmt(
    m.countries,
  )} countries. Adding group memberships can count the same person twice.</p>
- <p>Group activity uses the last event date. Meetup reports member activity separately. It does not measure attendance.</p>${
+ <p>Group activity uses the last event date. Meetup reports member activity separately. It does not measure attendance.</p>`}${
    gatherpress
      ? `<h3>GatherPress</h3><p>${fmt(
          gatherpress.groups,
-       )} groups from the <a href="https://events.wordpress.org/group/">WordPress Groups directory</a>, read from each group's public event list. Member and organizer counts are unavailable publicly, so the directory shows them as not public and the organizer report skips these groups instead of counting them as empty. A repeating event counts once, because its earlier dates are not public. A group that is moving may appear under both platforms.</p>`
+       )} groups from the <a href="https://events.wordpress.org/group/">WordPress Groups directory</a>, read from each group's public event list. Member and organizer counts and group coordinates are unavailable publicly. Past dates for repeating events may be incomplete. ${m.gatherpressOnly ? 'Meetup history and its scoreboard are archived in the previous dashboard.' : 'A group moving between platforms may appear in both lists.'}</p>`
      : ''
  }
- <h3>Reactivation scoreboard</h3><p>We check the past 90 days for Meetup groups in the current directory. A group is <a href="#/meetups?need=reactivated">reactivated</a> if it met after a gap of more than 90 days between consecutive events. We use changes in the event count and meeting dates to verify the gap. A first meeting or an unverified gap doesn’t count.</p>
+ ${m.gatherpressOnly ? '' : `<h3>Reactivation scoreboard</h3><p>We check the past 90 days for Meetup groups in the current directory. A group is <a href="#/meetups?need=reactivated">reactivated</a> if it met after a gap of more than 90 days between consecutive events. We use changes in the event count and meeting dates to verify the gap. A first meeting or an unverified gap doesn’t count.</p>
  <p>A <a href="#/meetups?need=newlyQuiet">newly quiet</a> group last met 91 to 180 days ago. We count each group once. GatherPress doesn’t provide complete recurring event dates.</p>
- <h3>Trends</h3><p>Each point is a daily report. A gap means there was no report. Changes require both dates. The 30 and 90 day controls set the chart range, while each metric keeps its own activity window.</p>
+ <h3>Trends</h3><p>Each point is a daily report. A gap means there was no report. Changes require both dates. The 30 and 90 day controls set the chart range, while each metric keeps its own activity window.</p>`}
  <h3>Events</h3><p>Counts use event start dates and exclude cancelled and rejected events. Applications are separate from the calendar. The number of open applications can rise when more arrive or when processing slows.</p>
- <h3>Maps</h3><p>Locations are approximate. Darker lines mark country borders. Lighter lines show states and provinces. Zoom in for smaller regions. Boundaries come from <a href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/">Natural Earth</a>. Select a marker for an area map on OpenStreetMap.</p>
+ ${m.gatherpressOnly ? '' : `<h3>Maps</h3><p>Locations are approximate. Darker lines mark country borders. Lighter lines show states and provinces. Zoom in for smaller regions. Boundaries come from <a href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/">Natural Earth</a>. Select a marker for an area map on OpenStreetMap.</p>`}
  <a href="events-dashboard.html">Previous dashboard</a><br>
  <a href="dashboard/licenses.txt">Software and font licenses</a></section></div>`
   return {

@@ -454,6 +454,66 @@ main [hidden],
     margin-top: 15px;
   }
 
+  .schedule {
+    margin-bottom: var(--wp--preset--spacing--30);
+  }
+  .schedule-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+    gap: 10px 24px;
+    margin-block: 14px;
+  }
+  .schedule-links a {
+    padding-block: 6px;
+    font-weight: 550;
+    text-decoration: none;
+  }
+  .schedule-links strong {
+    font-size: 26px;
+    margin-right: 4px;
+  }
+  .event-formats {
+    display: flex;
+    align-items: center;
+    gap: 4px 20px;
+    flex-wrap: wrap;
+    border-block: 1px solid var(--line);
+    font-size: 14px;
+    font-weight: 550;
+    padding-block: 6px;
+  }
+  .event-formats a {
+    padding-block: 7px;
+  }
+  .event {
+    margin-top: 12px;
+    border-left: 2px solid var(--blue);
+    padding-left: 10px;
+    font-weight: 450;
+    font-size: 14px;
+  }
+  .event a {
+    display: block;
+    text-decoration: underline;
+  }
+  summary {
+    color: #2144c9;
+    font-size: 14px;
+    width: fit-content;
+    cursor: pointer;
+    padding-block: 10px;
+  }
+  summary:focus-visible {
+    outline: 2px solid var(--blue);
+  }
+  summary:active {
+    color: var(--ink);
+  }
+  @media (hover: hover) {
+    .schedule-links a:hover, summary:hover {
+      text-decoration: underline;
+    }
+  }
   .scoreboard {
     display: grid;
     grid-template-columns: 1.1fr 1fr 1fr;
@@ -514,7 +574,7 @@ main [hidden],
     font-size: 16px;
   }
   .fields {
-    grid-template-columns: 2fr repeat(3, 1fr);
+    grid-template-columns: 1.6fr repeat(4, minmax(0, 1fr));
     gap: 15px;
   }
   .fields:has(#source) {

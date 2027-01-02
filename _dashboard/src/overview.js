@@ -1,22 +1,55 @@
-import { series, statuses, filterGroups, DAY } from './model.js'
+import { series, statuses, filterGroups, DAY, scheduleFor, inReport, eventFormats } from './model.js'
 import { $, fmt, date, pct, esc, signed, heading, saveState } from './ui.js'
 import { eventSummary, stages } from './reports.js'
 
-function activity(counts) {
+function activity(counts, gpOnly = false) {
+  const source = gpOnly ? 'gatherpress' : 'meetup'
+  const label = gpOnly ? 'GatherPress' : 'Meetup'
   const keys = Object.keys(statuses).filter((k) => k !== 'unknown' || counts[k])
-  return `<section class="panel activity"><div class="row"><h2 class="wp-block-heading">Group activity</h2><a href="#/meetups?source=meetup">Meetups →</a></div>
- <p class="figure">${fmt(counts.all)} <span>Meetup groups</span></p>
+  return `<section class="panel activity"><div class="row"><h2 class="wp-block-heading">Group activity</h2><a href="#/meetups?source=${source}">Groups →</a></div>
+ <p class="figure">${fmt(counts.all)} <span>${label} groups</span></p>
  <div class="stack" aria-hidden="true">${keys
    .map((k) => `<i style="flex:${counts[k] || 0};background:${statuses[k][2]}"></i>`)
    .join('')}</div>
  ${keys
    .map((k) => {
      const [label, when, color] = statuses[k]
-     return `<a class="bucket" href="#/meetups?source=meetup&status=${k}"><i style="background:${color}"></i><span>${label}<small>${when}</small></span><b>${fmt(
+     return `<a class="bucket" href="#/meetups?source=${source}&status=${k}"><i style="background:${color}"></i><span>${label}<small>${when}</small></span><b>${fmt(
        counts[k] || 0,
      )}</b><span>${pct(counts[k] || 0, counts.all)}</span></a>`
    })
    .join('')}</section>`
+}
+
+function upcomingPanel(groups, asOf) {
+  const now = Date.now()
+  const totals = { upcoming: 0, unscheduled: 0, returning: 0 }
+  const counts = { 'in-person': 0, online: 0, hybrid: 0, unknown: 0 }
+  let available = 0
+  const platforms = new Set()
+  for (const g of groups) {
+    const events = scheduleFor(g, asOf, now)
+    if (!events) continue
+    available++
+    platforms.add(g.source === 'gatherpress' ? 'GatherPress' : 'Meetup')
+    for (const key of Object.keys(totals))
+      if (inReport(g, events, key, asOf)) totals[key]++
+    for (const e of events) counts[e.format]++
+  }
+  const report = (need, count, text, note) =>
+    `<a href="#/meetups?need=${need}${need === 'unscheduled' ? '' : '&sort=next'}"><strong>${fmt(count)}</strong> ${text} →<small>${note}</small></a>`
+  return `<section class="panel schedule" aria-labelledby="upcoming-title">
+    <h2 class="wp-block-heading" id="upcoming-title">Upcoming community events</h2>
+    ${available ? `<div class="schedule-links">
+      ${report('upcoming', totals.upcoming, 'Groups with events', 'At least one event listed')}
+      ${report('unscheduled', totals.unscheduled, 'Active, no event listed', 'Met in the past 90 days')}
+      ${report('returning', totals.returning, 'Possible returns', 'Scheduled after more than 90 days away')}
+    </div>
+    <div class="event-formats">Events by format ${Object.entries(counts)
+      .filter(([key, n]) => key !== 'unknown' || n)
+      .map(([key, n]) => `<a href="#/meetups?need=next-${key}&sort=next">${eventFormats[key]} (${fmt(n)})</a>`).join('')}</div>` : ''}
+    <p>${available ? `Schedules available for ${fmt(available)} of ${fmt(groups.length)} groups (${[...platforms].join(' and ')}).` : 'Schedules unavailable.'} ${available < groups.length ? 'Groups without verified schedules are excluded. ' : ''}<a href="#/about">Data sources</a></p>
+  </section>`
 }
 
 function scoreboard(m, end) {
@@ -136,6 +169,13 @@ function explore(points, days, scale) {
 }
 export function overview(data, history, params) {
   const { meetups: m, pipeline: p, dates } = data
+  if (m.gatherpressOnly) {
+    heading('Community overview', dates.gatherpress)
+    const { counts } = filterGroups(m.allGroups, {})
+    $('#main').innerHTML = `<div class="pair">${activity(counts, true)}${upcomingPanel(m.allGroups, dates.gatherpress)}</div>
+      <div class="pair">${eventSummary(data, true)}${stages(data, true)}</div>`
+    return
+  }
   const { counts } = filterGroups(m.allGroups, { source: 'meetup' })
   const metrics = {
     groups: {
@@ -180,6 +220,7 @@ export function overview(data, history, params) {
    .join('')}</div></div>
  <div id="trend"></div></section>${activity(counts)}</div>
  ${scoreboard(m, dates.meetups)}
+ ${upcomingPanel(m.allGroups, dates.meetups)}
  <div class="pair">${eventSummary(data, true)}${stages(data, true)}</div>`
   const template = $('.metrics button')
   template.replaceWith(

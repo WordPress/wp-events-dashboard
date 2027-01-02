@@ -31,6 +31,18 @@ The bench-renewal numbers on the Events & WordCamps tab come from Central's Coun
 
 ---
 
+## Upcoming community events
+
+On Overview, select **Groups with events**, **Active, no event listed**, or **Possible returns** to see matching groups. Select an event title for details and RSVPs. Format totals count dates, including recurring occurrences. The directory lists each group once per platform and expands to show additional dates. Groups in transition may appear on both platforms.
+
+A possible return requires a past meeting more than 90 days ago and an upcoming event. Incomplete recurring histories are excluded. A booking alone never changes the reactivation scoreboard.
+
+The nightly pull writes Meetup schedules to the temporary, ignored `meetup_schedule.json`. GatherPress schedules come from public event and occurrence lists. In `dashboard-report.json`, each group with a verified schedule has `next` (local date or empty string) and `schedule` (dates, Unix start times in seconds, formats, titles, and public event links). An empty array means no events were listed. An absent array means coverage is unknown. Reports ignore starts that have passed and schedules older than the previous UTC day.
+
+### After the Meetup transition
+
+Leave the Actions variable `GROUP_SOURCE` unset while both platforms are in use. Once the directory has migrated, set it to `gatherpress` and run Refresh dashboard. This skips Meetup authentication, freezes the legacy Meetup data and HTML, and switches the current directory and activity counts to GatherPress. The public feed lacks member counts, organizer lists, map coordinates, and complete recurring history, so the dashboard hides reports that require them. Unset the variable to resume both feeds. A failed pull never changes the configured mode.
+
 ## Reactivation scoreboard
 
 Both dashboards use the same rolling 90-day report, ending on the Meetup report date. Select **Reactivated** or **Newly quiet** on Overview to see the groups and dates. The chart’s 30/90-day control only changes the chart.
@@ -161,4 +173,4 @@ For a point-in-time report (like a midpoint post), **freeze a dated snapshot** a
 
 1. Remove the manual browser pull (step 5) so the event-by-event pipeline list refreshes nightly too. The public status report can't carry it: not every status change is logged there, so about a quarter of the list would show the wrong stage.
 2. Read the bench-renewal numbers from a source a script can reach, or label them as a dated snapshot on the page.
-3. Add GatherPress (events.wordpress.org) as a fourth feed when it goes live; the data model is source-agnostic.
+3. Check group coverage on events.wordpress.org before retiring the Meetup feed.

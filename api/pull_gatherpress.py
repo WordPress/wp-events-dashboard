@@ -16,13 +16,14 @@ Not public (HTTP 401 without a login): members, organizer roles, venues, group-i
 export. Those fields are null here, never zero or an empty list, so a report can tell
 "no organizer" apart from "organizers not published".
 """
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import datetime, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "gatherpress_groups.json")
 DIRECTORY = "https://events.wordpress.org/group/"
 UA = "wp-events-dashboard/gatherpress-pull (+https://github.com/WordPress/wp-events-dashboard)"
-EVENT_FIELDS = "id,link,status,gatherpress_status,class_list,meta.gatherpress_datetime_start,meta.gatherpress_timezone,meta.online_event_link,meta.gatherpress_online_event_link,meta.geo_address,meta._gpre_rrule"
+EVENT_FIELDS = "id,title.rendered,link,status,gatherpress_status,class_list,meta.gatherpress_datetime_start,meta.gatherpress_datetime_start_gmt,meta.gatherpress_timezone,meta.online_event_link,meta.gatherpress_online_event_link,meta.geo_address,meta._gpre_rrule"
 # Groups the directory lists that are not community groups.
 SKIP = {"internal-testing-group"}
 COUNTRY_ALIASES = {"United States": "USA", "United States of America": "USA"}
@@ -108,12 +109,14 @@ def occurrences(slug, post_id, get=fetch):
 
 
 def event_format(ev):
-    """'online', 'in-person', or 'unknown'. Never guess: no venue and no address is unknown."""
+    """'online', 'in-person', 'hybrid', or 'unknown'. Never guess: no venue and no address is unknown."""
     meta = ev.get("meta") or {}
     venues = [c for c in ev.get("class_list") or [] if c.startswith("_gatherpress_venue-")]
-    if "_gatherpress_venue-online-event" in venues or meta.get("online_event_link") or meta.get("gatherpress_online_event_link"):
-        return "online"
-    if venues or (meta.get("geo_address") or "").strip():
+    online = "_gatherpress_venue-online-event" in venues or meta.get("online_event_link") or meta.get("gatherpress_online_event_link")
+    physical = any(v != "_gatherpress_venue-online-event" for v in venues) or (meta.get("geo_address") or "").strip()
+    if online:
+        return "hybrid" if physical else "online"
+    if physical:
         return "in-person"
     return "unknown"
 
@@ -139,6 +142,30 @@ def country_of(location):
     return COUNTRY_ALIASES.get(part, part)
 
 
+def scheduled_event(ev, occurrence=None):
+    meta = ev["meta"]
+    local = occurrence["start"] if occurrence else meta["gatherpress_datetime_start"]
+    day = datetime.datetime.fromisoformat(local)
+    utc = None if occurrence else meta.get("gatherpress_datetime_start_gmt")
+    if utc:
+        start = datetime.datetime.fromisoformat(utc).replace(tzinfo=datetime.timezone.utc)
+    else:
+        start = day
+        if not start.tzinfo:
+            zone = (occurrence or {}).get("timezone") or meta.get("gatherpress_timezone") or "UTC"
+            try:
+                if re.fullmatch(r"[+-]\d{2}:\d{2}", zone):
+                    start = datetime.datetime.fromisoformat(local + zone)
+                else:
+                    start = start.replace(tzinfo=ZoneInfo(zone))
+            except ZoneInfoNotFoundError as error:
+                raise ValueError("Unknown event timezone") from error
+    title = (ev.get("title") or {}).get("rendered") or ""
+    return {"date": day.date().isoformat(), "start": int(start.timestamp()),
+            "title": html.unescape(re.sub("<[^>]*>", "", title)), "url": (occurrence or {}).get("url") or ev.get("link"),
+            "format": event_format(ev)}
+
+
 def summarize(group, events, today, series=None):
     """One row in the meetups.allGroups shape, plus source and next-event fields.
 
@@ -148,23 +175,32 @@ def summarize(group, events, today, series=None):
     series = series or {}
     past = {"online": [], "in-person": [], "unknown": []}
     upcoming, recurring = [], 0
+    # The refresh runs just after midnight UTC, while it is still yesterday in the Americas.
+    midnight = datetime.datetime.combine(today, datetime.time.min, datetime.timezone.utc).timestamp()
+    yesterday = (today - datetime.timedelta(days=1)).isoformat()
     year_ago = (today - datetime.timedelta(days=365)).isoformat()
     for ev in events:
         if ev.get("status") != "publish" or ev.get("gatherpress_status") in ("canceled", "cancelled"):
             continue
         day = event_day(ev)
-        if (ev.get("meta") or {}).get("_gpre_rrule"):
-            recurring += 1
-            upcoming += [o["start"][:10] for o in series.get(ev.get("id"), [])
-                         if o.get("status") == "scheduled" and o.get("start", "")[:10] >= today.isoformat()]
-            if day and day >= today.isoformat():
-                continue  # already in the occurrence list
         if not day:
-            continue
-        if day < today.isoformat():
-            past[event_format(ev)].append(day)
-        else:
-            upcoming.append(day)
+            raise ValueError("Missing published event date")
+        repeating = (ev.get("meta") or {}).get("_gpre_rrule")
+        if repeating:
+            recurring += 1
+            for occurrence in series.get(ev["id"], []):
+                if occurrence.get("status") == "scheduled":
+                    item = scheduled_event(ev, occurrence)
+                    if item["start"] >= midnight:
+                        upcoming.append(item)
+        if day >= yesterday:
+            item = scheduled_event(ev)
+            if item["start"] >= midnight:
+                if not repeating:
+                    upcoming.append(item)
+                continue
+        kind = event_format(ev)
+        past["in-person" if kind == "hybrid" else kind].append(day)
     every = past["online"] + past["in-person"] + past["unknown"]
     last = max(every, default="")
     loc = group["location"]
@@ -184,7 +220,8 @@ def summarize(group, events, today, series=None):
         "inPerson365": sum(d >= year_ago for d in past["in-person"]),
         "online365": sum(d >= year_ago for d in past["online"]),
         "unknownFormat365": sum(d >= year_ago for d in past["unknown"]),
-        "next": min(upcoming, default=""),
+        "next": min((e["date"] for e in upcoming), default=""),
+        "schedule": upcoming,
         "upcoming": len(upcoming),
         # Past occurrences of these series are not public; past counts are a floor.
         "recurringSeries": recurring,
