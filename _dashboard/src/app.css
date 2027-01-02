@@ -168,10 +168,8 @@ main [hidden],
 
   h2,
   ui-dialog-title {
-    font-family: var(--wp--preset--font-family--eb-garamond);
-    font-size: var(--wp--preset--font-size--heading-4);
-    line-height: 1.15;
-    font-weight: 400;
+    font: 600 var(--wp--preset--font-size--heading-6) / 1.3 var(--wp--preset--font-family--inter);
+    letter-spacing: -0.02em;
   }
   .panel h3 {
     font: 600 16px/1.5 var(--wp--preset--font-family--inter);
@@ -250,9 +248,9 @@ main [hidden],
     text-align: center;
     border-style: solid;
   }
-  .metrics button span {
+  .metrics button.wp-block-column span {
+    font: 500 17px/1.25 var(--wp--preset--font-family--inter) !important;
     text-wrap: balance;
-    line-height: 1.2;
   }
   .metrics button small {
     font: 400 13px/1.4 var(--wp--preset--font-family--inter);
@@ -264,7 +262,8 @@ main [hidden],
     }
   }
   .metrics button b {
-    font: 400 var(--wp--preset--font-size--heading-2) / 1.1 var(--wp--preset--font-family--eb-garamond);
+    font: 550 var(--wp--preset--font-size--heading-3) / 1.2 var(--wp--preset--font-family--inter);
+    letter-spacing: -0.035em;
     margin: 0;
   }
   .metrics button[aria-pressed='true'] {
@@ -351,9 +350,8 @@ main [hidden],
     outline-offset: 6px;
   }
   .figure {
-    font: 400 var(--wp--preset--font-size--heading-3) / 1.1 var(--wp--preset--font-family--eb-garamond);
-    line-height: 1.2;
-
+    font: 550 32px/1.2 var(--wp--preset--font-family--inter);
+    letter-spacing: -0.03em;
     margin: 22px 0 16px;
   }
   .figure span {
@@ -456,6 +454,47 @@ main [hidden],
     margin-top: 15px;
   }
 
+  .scoreboard {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr 1fr;
+    align-items: center;
+    gap: 12px 24px;
+    margin-bottom: var(--wp--preset--spacing--30);
+  }
+  .scoreboard a {
+    text-decoration: none;
+    font-weight: 550;
+    padding-block: 6px;
+  }
+  .scoreboard a:focus-visible {
+    text-decoration: underline;
+  }
+  .scoreboard a strong {
+    font-size: 26px;
+    margin-right: 5px;
+  }
+  .panel.scoreboard p {
+    grid-column: 1 / -1;
+    margin: 0;
+  }
+  @media (max-width: 980px) {
+    .scoreboard {
+      grid-template-columns: 1fr 1fr;
+    }
+    .scoreboard div {
+      grid-column: 1 / -1;
+    }
+  }
+  @media (max-width: 600px) {
+    .scoreboard {
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .scoreboard a {
+      border-bottom: 1px solid var(--line);
+      padding: 0 0 12px;
+    }
+  }
   .fields {
     align-items: end;
   }
@@ -735,6 +774,9 @@ main [hidden],
       background: #edf1fb;
       color: #1b38b5;
     }
+    .scoreboard a:hover {
+      text-decoration: underline;
+    }
     .bucket:hover {
       color: #2443ca;
       text-decoration: none;
@@ -863,20 +905,20 @@ main [hidden],
       padding: 12px 5px !important;
     }
     .metrics button.wp-block-column span {
-      font-size: clamp(16px, 4.6vw, 19px) !important;
+      font-size: clamp(14px, 4vw, 16px) !important;
     }
     .pair {
       row-gap: 26px;
     }
     .metrics button b {
-      font-size: 30px;
+      font-size: clamp(24px, 7vw, 30px);
     }
     .lead-grid {
       margin-top: 24px;
       gap: 28px;
     }
-    .trends h2 {
-      font-size: clamp(20px, 6vw, 24px);
+    h2 {
+      font-size: 19px;
     }
     .panel .row {
       min-height: 44px;

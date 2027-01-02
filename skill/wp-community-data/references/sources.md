@@ -28,7 +28,7 @@ Top level:
 | `lastOnline` | Date of the most recent online meeting since 2025-11-24 |
 | `inPerson365`, `online365` | Number of in-person and online meetings in the last 365 days. The window rolls forward each night. `null` means not known |
 
-Other useful pieces: `meetups.us` (US group count and how many met in the last 90 days), `meetups.reactivation` (groups that came back since the baseline), `meetups.deadBig` (large groups that went quiet).
+Other useful pieces: `meetups.us` (US group count and how many met in the last 90 days), `meetups.reactivation` (verified Meetup returns after gaps over 90 days and groups newly quiet in the last 90 days. `membersBack` counts memberships, not attendance), `meetups.deadBig` (large groups that went quiet).
 
 ## 2. WordCamp Central REST API (WordCamps and other organized events)
 

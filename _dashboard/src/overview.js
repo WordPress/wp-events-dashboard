@@ -19,6 +19,26 @@ function activity(counts) {
    .join('')}</section>`
 }
 
+function scoreboard(m, end) {
+  if (!m.changeStart) return ''
+  const returned = m.allGroups.filter((g) => g.change === 'reactivated')
+  const quiet = m.allGroups.filter((g) => g.change === 'newlyQuiet')
+  const members = returned.reduce((sum, g) => sum + g.members, 0)
+  const diff = returned.length - quiet.length
+  const summary = diff === 0
+    ? 'As many groups returned as went quiet.'
+    : `${fmt(Math.abs(diff))} more ${Math.abs(diff) === 1 ? 'group' : 'groups'} ${diff > 0 ? 'returned than went quiet' : 'went quiet than returned'}.`
+  return `<section class="panel scoreboard" aria-labelledby="score-title">
+ <div><h2 class="wp-block-heading" id="score-title">Reactivation scoreboard</h2>
+ <small>Meetup · ${date(m.changeStart)} to ${date(end)}</small></div>
+ <a href="#/meetups?need=reactivated"><strong>${fmt(returned.length)}</strong> Reactivated →
+ <small>Met again after more than 90 days</small></a>
+ <a href="#/meetups?need=newlyQuiet"><strong>${fmt(quiet.length)}</strong> Newly quiet →
+ <small>Passed 90 days without meeting again</small></a>
+ <p><b>${summary}</b> Returning groups have ${fmt(members)} memberships. This doesn’t measure attendance.</p>
+ </section>`
+}
+
 function chartScale(points) {
   if (points.length < 2) return null
   const values = points.map((p) => p.value)
@@ -159,6 +179,7 @@ export function overview(data, history, params) {
    .map((n) => `<button data-days="${n}">${n} days</button>`)
    .join('')}</div></div>
  <div id="trend"></div></section>${activity(counts)}</div>
+ ${scoreboard(m, dates.meetups)}
  <div class="pair">${eventSummary(data, true)}${stages(data, true)}</div>`
   const template = $('.metrics button')
   template.replaceWith(

@@ -31,11 +31,21 @@ The bench-renewal numbers on the Events & WordCamps tab come from Central's Coun
 
 ---
 
+## Reactivation scoreboard
+
+Both dashboards use the same rolling 90-day report, ending on the Meetup report date. Select **Reactivated** or **Newly quiet** on Overview to see the groups and dates. The chart’s 30/90-day control only changes the chart.
+
+- **Reactivated** means a Meetup group met during the window after more than 90 days between consecutive events. It only counts once, even if it met again. We compare the last meeting date and total past event count on consecutive pulls. If the count rose by more than one, the past-events feed must account for all intervening dates. Unverified gaps and first events are excluded.
+- **Newly quiet** means the group last met 91 to 180 days ago. It crossed the 90-day threshold during the window and has not met since.
+- Only current Meetup groups are included. Missing history can undercount returns. GatherPress does not expose full recurring histories. The difference between the two counts is not the overall change in active groups. The legacy field `membersBack` adds current group memberships, not people who attended.
+
+The pull saves only the previous and returning meeting dates for each verified return in `data.js`. The nightly job uses that file from the previous run. The initial backfill used `python3 api/backfill_returns.py` in a full checkout to replay dated snapshots with the same rules. The old July baseline is no longer used.
+
 ## Setup
 
 ### 0. Just want to look at it?
 
-Open [the current dashboard](https://wordpress.github.io/wp-events-dashboard/). The previous dashboard, including the reactivation reports, is also available as a self-contained file:
+Open [the current dashboard](https://wordpress.github.io/wp-events-dashboard/). The [reactivation scoreboard](https://wordpress.github.io/wp-events-dashboard/#/pulse) links to the matching groups. The previous dashboard is also available as a self-contained file:
 
 ```
 open events-dashboard.html

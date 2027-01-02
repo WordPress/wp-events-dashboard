@@ -21,7 +21,10 @@ test('daily updates preserve the last complete directory and exclude application
   const source = {
     dates: { meetups: '2026-12-18' },
     events: {},
-    meetups: { allGroups: [{ id: 1, leaders: [{ n: 'Organizer', email: 'omit' }] }] },
+    meetups: {
+      allGroups: [{ id: 1, url: 'test', leaders: [{ n: 'Organizer', email: 'omit' }] }],
+      reactivation: { reactivated: [{ url: 'test', group: 'omit' }] },
+    },
     pipeline: { funnelOrder: [], funnelCounts: {}, records: [{ title: 'omit' }] },
   }
   await save('dashboard_data.json', source)
@@ -29,6 +32,8 @@ test('daily updates preserve the last complete directory and exclude application
   await save('groups.json', { asOf: source.dates.meetups, groups })
   const report = await run()
   assert.equal(report.meetups.allGroups.length, 2)
+  assert.equal(report.meetups.changeStart, undefined)
+  assert.equal(report.meetups.allGroups[0].change, undefined)
   assert.ok(!JSON.stringify(report).includes('omit'))
   source.dates.meetups = '2026-12-19'
   await save('dashboard_data.json', source)
@@ -37,4 +42,16 @@ test('daily updates preserve the last complete directory and exclude application
   assert.equal(fallback.dates.meetups, '2026-12-19')
   assert.equal(fallback.dates.gatherpress, '2026-12-18')
   assert.deepEqual(fallback.meetups.allGroups, report.meetups.allGroups)
+  source.meetups.reactivation = {
+    method: 'consecutive-v1', from: '2026-09-21', to: source.dates.meetups,
+    reactivated: [{ url: 'test', previous: '2026-08-10', met: '2026-12-01', extra: 'omit' }],
+    newlyQuiet: [],
+  }
+  await save('dashboard_data.json', source)
+  const updated = await run()
+  assert.equal(updated.meetups.changeStart, '2026-09-21')
+  assert.equal(updated.meetups.allGroups[0].change, 'reactivated')
+  assert.equal(updated.meetups.allGroups[0].previous, '2026-08-10')
+  assert.equal(updated.meetups.allGroups[1].change, undefined)
+  assert.ok(!JSON.stringify(updated).includes('omit'))
 })

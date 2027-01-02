@@ -226,12 +226,12 @@ function attachBarTip(wrap,tip){if(!wrap||!tip)return;wrap.addEventListener('mou
  if(RX){
    const netN=RX.reactivated.length-RX.newlyQuiet.length;
    reactCard=`<div class="card"><h2>Reactivation scoreboard</h2>
-     <p class="foot" style="margin:-4px 0 14px">Groups that went quiet for 3+ months and are meeting again, versus active groups that just went quiet. Window ${fmtD(RX.from)} &ndash; ${fmtD(RX.to)}, widening as tracking accumulates.</p>
-     ${tiles([['good',RX.reactivated.length,'reactivated'],['us',RX.newlyQuiet.length,'newly quiet'],['hot',(netN>=0?'+':'')+netN,'net revival'],['',RX.membersBack.toLocaleString(),'members brought back']])}
-     <h3 style="font-family:var(--serif);font-size:15px;margin:18px 0 6px">Reactivated <span style="color:var(--muted);font-weight:400;font-size:13px">&mdash; started meeting again after a 3+ month break</span></h3>
+     <p class="foot" style="margin:-4px 0 14px">Meetup groups · ${fmtD(RX.from)} &ndash; ${fmtD(RX.to)}. Only verified gaps between consecutive meetings count. Membership totals are not attendance.</p>
+     ${tiles([['good',RX.reactivated.length,'reactivated'],['us',RX.newlyQuiet.length,'newly quiet'],['hot',(netN>=0?'+':'')+netN,'returns minus newly quiet'],['',RX.membersBack.toLocaleString(),'memberships in returning groups']])}
+     <h3 style="font-family:var(--serif);font-size:15px;margin:18px 0 6px">Reactivated <span style="color:var(--muted);font-weight:400;font-size:13px">&mdash; met after a break of more than 90 days</span></h3>
      <table><thead><tr><th>Group</th><th class="hidem">Country</th><th class="num">Members</th><th>Gap</th><th>Met again</th></tr></thead><tbody id="rxbody"></tbody></table>
      <div class="mgpager" id="rxpager"></div>
-     <h3 style="font-family:var(--serif);font-size:15px;margin:22px 0 6px">Newly gone quiet <span style="color:var(--muted);font-weight:400;font-size:13px">&mdash; active &rarr; fading, catch them early</span></h3>
+     <h3 style="font-family:var(--serif);font-size:15px;margin:22px 0 6px">Newly gone quiet <span style="color:var(--muted);font-weight:400;font-size:13px">&mdash; last met 91 to 180 days ago</span></h3>
      <table><thead><tr><th>Group</th><th class="hidem">Country</th><th class="num">Members</th><th>Last met</th><th>Quiet for</th><th>Status</th></tr></thead><tbody id="rqbody"></tbody></table>
      <div class="mgpager" id="rqpager"></div>
      <div class="legend"><span><i class="dot b-green"></i>reactivated</span><span><i class="dot b-amber"></i>fading</span><span><i class="dot b-red"></i>inactive</span></div>
@@ -289,7 +289,7 @@ function attachBarTip(wrap,tip){if(!wrap||!tip)return;wrap.addEventListener('mou
  if(RX){
    const RP=10;
    const mo=(a,b)=>Math.max(0,Math.round((new Date(b)-new Date(a))/2592e6));
-   const rxRow=g=>`<tr><td><span class="dot b-green"></span><a href="${esc(g.url)}" class="gname" data-gurl="${esc(g.url)}" rel="noopener noreferrer">${esc(g.group)}</a></td><td class="hidem">${esc(g.country)}</td><td class="num">${(g.members||0).toLocaleString()}</td><td>${Math.round(g.gapDays/30)} mo</td><td>${fmtD(g.met)}</td></tr>`;
+   const rxRow=g=>`<tr><td><span class="dot b-green"></span><a href="${esc(g.url)}" class="gname" data-gurl="${esc(g.url)}" rel="noopener noreferrer">${esc(g.group)}</a></td><td class="hidem">${esc(g.country)}</td><td class="num">${(g.members||0).toLocaleString()}</td><td>${g.gapDays} days</td><td>${fmtD(g.met)}</td></tr>`;
    const rqRow=g=>`<tr><td><span class="dot ${g.cat==='Inactive'?'b-red':'b-amber'}"></span><a href="${esc(g.url)}" class="gname" data-gurl="${esc(g.url)}" rel="noopener noreferrer">${esc(g.group)}</a></td><td class="hidem">${esc(g.country)}</td><td class="num">${(g.members||0).toLocaleString()}</td><td>${fmtD(g.last)}</td><td>${mo(g.last,RX.to)} mo</td><td>${g.cat}</td></tr>`;
    const drawSec=(list,rowFn,bodyId,pagerId,page,onp)=>{
      const pages=Math.max(1,Math.ceil(list.length/RP)); if(page>pages)page=pages;

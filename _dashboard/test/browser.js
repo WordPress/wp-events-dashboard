@@ -69,6 +69,36 @@ try {
   const localNav = '.wp-block-wporg-local-navigation-bar'
   const current = localNav + ' a[aria-current=page]:visible'
   assert.equal(await p.innerText(current), 'Dashboard')
+  for (const selector of ['.metrics b', '.metrics span', '#main h2', '.figure']) {
+    assert.match(await p.locator(selector).first().evaluate((el) => getComputedStyle(el).fontFamily), /Inter/)
+  }
+  if (source.meetups.changeStart) {
+    for (const need of ['reactivated', 'newlyQuiet']) {
+      const rows = source.meetups.allGroups.filter((g) => g.change === need)
+      const link = p.locator(`.scoreboard a[href*="${need}"]`)
+      assert.equal(await link.locator('strong').innerText(), String(rows.length))
+      await link.press('Enter')
+      await p.waitForSelector('#need')
+      assert.equal(await p.inputValue('#need'), need)
+      assert.equal(await p.inputValue('#source'), 'meetup')
+      assert.equal(parseInt(await p.innerText('#resultsMeta')), rows.length)
+      if (rows.length) {
+        assert.match(
+          await p.locator('tbody th').first().innerText(),
+          need === 'reactivated' ? /Previous meeting/ : /Quiet since/,
+        )
+        await p.reload()
+        await p.waitForSelector('tbody')
+        assert.equal(await p.inputValue('#need'), need)
+      }
+      await p.selectOption('#source', 'gatherpress')
+      assert.equal(await p.inputValue('#need'), 'all')
+      await p.click('#clearFilters')
+      assert.equal(await p.inputValue('#need'), 'all')
+      await p.click(tab('pulse'))
+      await p.waitForSelector('#chart')
+    }
+  }
   const metricRow = await p.locator('.metrics').boundingBox()
   await audit(p, 'Overview')
   await p.click('[data-days="90"]')
@@ -301,6 +331,12 @@ try {
   await touch.waitForSelector('.is-menu-open', { state: 'hidden' })
   assert.equal(await touch.locator('html.has-modal-open').count(), 0)
   assert.equal(await touch.locator('.activity').count(), 1)
+  if (source.meetups.changeStart) {
+    await touch.tap('.scoreboard a[href*="newlyQuiet"]')
+    assert.equal(await touch.inputValue('#need'), 'newlyQuiet')
+    assert.match(await touch.innerText('#needNote'), /91 to 180 days/)
+    await touch.tap('#clearFilters')
+  }
   await touch.tap(tab('meetups'))
   await touch.locator('[data-org]').first().tap()
   await touch.waitForSelector('[role=dialog]')
