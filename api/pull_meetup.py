@@ -175,13 +175,61 @@ query ($urlname: ID!, $since: DateTime!, $cursor: String) {
 }
 """
 
+# Keep the public schedule separate from past activity and the legacy exports.
+UPCOMING_QUERY = """
+query ($urlname: ID!, $cursor: String) {
+  proNetwork(urlname: $urlname) {
+    eventsSearch(input: { first: 200, after: $cursor, filter: { status: "UPCOMING" } }) {
+      totalCount
+      pageInfo { hasNextPage endCursor }
+      edges { node { id title eventUrl dateTime eventType group { urlname } } }
+    }
+  }
+}
+"""
+
+def fetch_schedule(token, urlname, rows):
+    """A missing page must never turn into hundreds of groups with no plans."""
+    groups = {urlname_of(row): [] for row in rows if urlname_of(row)}
+    cursor, seen, cursors = None, set(), set()
+    while True:
+        data = gql(token, {"urlname": urlname, "cursor": cursor}, UPCOMING_QUERY)
+        page = data["proNetwork"]["eventsSearch"]
+        for edge in page["edges"]:
+            event = edge["node"]
+            slug = event["group"]["urlname"].lower()
+            if not event["id"] or slug not in groups:
+                raise ValueError("Unmatched upcoming event")
+            seen.add(event["id"])
+            start = datetime.datetime.fromisoformat(event["dateTime"])
+            if start.tzinfo is None:
+                raise ValueError("Missing event timezone")
+            groups[slug].append({
+                "date": start.date().isoformat(),
+                "start": int(start.timestamp()),
+                "title": event["title"],
+                "url": event["eventUrl"],
+                "format": {"ONLINE": "online", "PHYSICAL": "in-person", "HYBRID": "hybrid"}.get(
+                    event.get("eventType"), "unknown"),
+            })
+        info = page["pageInfo"]
+        if info["hasNextPage"] is False:
+            break
+        cursor = info["endCursor"]
+        if not cursor or cursor in cursors:
+            raise ValueError("Incomplete schedule")
+        cursors.add(cursor)
+    if len(seen) != page["totalCount"] or sum(map(len, groups.values())) != len(seen):
+        raise ValueError("Upcoming event count changed during the pull")
+    return {"asOf": TODAY.isoformat(), "groups": groups}
+
 def gql(token, variables, query=None):
     body = json.dumps({"query": query or QUERY, "variables": variables}).encode()
     req = urllib.request.Request(GQL_URL, data=body, headers={
         "Authorization": "Bearer " + token, "Content-Type": "application/json"
     })
     try:
-        resp = json.loads(urllib.request.urlopen(req).read())
+        resp = json.loads(urllib.request.urlopen(req, timeout=45).read())
     except urllib.error.HTTPError as e:
         die("HTTP %s from %s\n%s" % (e.code, GQL_URL, e.read().decode()[:1000]))
     if resp.get("errors"):
@@ -454,6 +502,14 @@ def main():
     if UNKNOWN_CODES:
         print("NOTE: unmapped country codes (shown as-is, region=Other):", sorted(UNKNOWN_CODES))
     merge_event_formats(rows, fetch_event_formats(token, urlname))
+    schedule_path = os.path.join(HERE, "..", "meetup_schedule.json")
+    try:
+        schedule = fetch_schedule(token, urlname, rows)
+    except (SystemExit, OSError, ValueError, KeyError, AttributeError, TypeError) as error:
+        schedule = None
+        print("::warning::Upcoming Meetup events unavailable (%s). Continuing with past events." % type(error).__name__)
+    with open(schedule_path, "w") as f:
+        json.dump(schedule, f)
     official = fetch_network_analytics(token, urlname)
     if official:
         print("Meetup networkAnalytics (authoritative):", official)

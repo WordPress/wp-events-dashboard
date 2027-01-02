@@ -171,3 +171,24 @@ test('format filters do not infer online-only activity from unknown venues', () 
     assert.equal(filterGroups(groups, { format }).rows.length, 0)
   }
 })
+
+test('future events and outreach lists respect coverage, format and the 90-day boundary', () => {
+  const now = Date.parse('2027-01-01T12:00:00Z')
+  const soon = { start: now / 1000 + 600, format: 'hybrid' }
+  const later = { start: now / 1000 + 3600, format: 'online' }
+  const active = { cat: 'Active', last: '2026-10-03', schedule: [] }
+  const quiet = { cat: 'Fading', last: '2026-10-02', schedule: [later] }
+  const groups = [
+    active, { ...active, schedule: undefined }, { ...active, reportDate: '2026-12-30' },
+    quiet, { ...quiet, schedule: [soon, later], recurringSeries: 1 },
+    { cat: 'Never', schedule: [soon] }, { ...quiet, schedule: [{ ...soon, start: 1 }] },
+  ].map((g, id) => ({ ...g, group: String(id), id }))
+  const find = (need) => filterGroups(groups, { need, sort: 'next' }, '2027-01-01', now)
+  const ids = (need) => find(need).rows.map((g) => g.id)
+  assert.deepEqual(ids('unscheduled'), [0])
+  assert.equal(find('unscheduled').unknownSchedules, 2)
+  assert.deepEqual(ids('returning'), [3])
+  assert.deepEqual(ids('upcoming'), [4, 5, 3])
+  assert.deepEqual(ids('next-hybrid'), [4, 5])
+  assert.deepEqual(ids('next-online'), [3, 4])
+})

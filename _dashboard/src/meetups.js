@@ -10,10 +10,15 @@ import {
   attention,
   changes,
   sourceOf,
+  scheduleFor,
+  upcoming,
+  upcomingFormats,
+  eventFormats,
+  isSchedule,
 } from './model.js'
 import { $, esc, fmt, date, link, options, heading, saveState, load } from './ui.js'
 import { drawMap } from './map.js'
-const defaults = {
+const initial = {
   q: '',
   country: '',
   format: 'all',
@@ -27,7 +32,21 @@ const defaults = {
 const limit = 25
 
 const PRIVATE = 'Not public'
-function row(g, index, report) {
+function eventList(g, report, asOf, now) {
+  const events = scheduleFor(g, asOf, now)
+  if (!events) return '<small>Schedule unavailable</small>'
+  if (!events.length) return '<small>No upcoming event listed</small>'
+  const matching = Object.hasOwn(upcomingFormats, report)
+    ? events.filter((e) => 'next-' + e.format === report)
+    : events
+  const item = (e) => `<div class="event"><small>${date(e.date)} · ${eventFormats[e.format] || 'Unspecified'}</small>${link(e.url, e.title + ' ↗')}</div>`
+  const more = matching.length - 1
+  return item(matching[0]) + (more
+    ? `<details><summary>${more} more ${more === 1 ? 'event' : 'events'}</summary>${matching.slice(1).map(item).join('')}</details>`
+    : '')
+}
+
+function row(g, index, report, asOf, now, gpOnly) {
   let detail = ''
   if (report === 'reactivated')
     detail = `<small>Returned ${date(g.met)} after ${age(g.previous, g.met)} days. Previous meeting: ${date(g.previous)}.</small>`
@@ -35,23 +54,19 @@ function row(g, index, report) {
   const [label, when, color] = statuses[status(g)]
   const n = g.leaders?.length || 0
   const gp = sourceOf(g) === 'gatherpress'
-  const next =
-    g.next && g.next >= new Date().toISOString().slice(0, 10)
-      ? `<small>Next ${date(g.next)}</small>`
-      : ''
   return `<tr>
  <th scope="row">${link(g.url, g.group)}<small>${esc(
-   [g.city, g.country, gp ? 'GatherPress' : ''].filter(Boolean).join(', '),
- )}</small>${detail}</th>
+   [g.city, g.country, gp && !gpOnly ? 'GatherPress' : ''].filter(Boolean).join(', '),
+ )}</small>${detail}${eventList(g, report, asOf, now)}</th>
  <td class="status" title="${when}"><i style="background:${color}"></i>${label}</td>
- <td data-title="Members">${g.members === null && gp ? PRIVATE : fmt(g.members)}</td>
+ ${gpOnly ? '' : `<td data-title="Members">${g.members === null && gp ? PRIVATE : fmt(g.members)}</td>`}
  <td data-title="Last met">${
    g.last ? date(g.last) : g.cat === 'Never' ? 'No event recorded' : 'Unknown'
- }${g.recurringSeries ? '<small>Repeats. Past dates incomplete.</small>' + next : next}</td>
+ }${g.recurringSeries ? '<small>Repeats. Past dates incomplete.</small>' : ''}</td>
  <td data-title="Last in person">${g.lastInPerson ? date(g.lastInPerson) : 'No record'}<small>${
    Number.isInteger(g.inPerson365) ? fmt(g.inPerson365) + ' in past year' : ''
  }</small></td>
- <td class="people">${
+ ${gpOnly ? '' : `<td class="people">${
    n
      ? `<button data-org="${index}" aria-haspopup="dialog" aria-label="${n} ${
          n === 1 ? 'organizer' : 'organizers'
@@ -61,7 +76,7 @@ function row(g, index, report) {
          gp ? 'GatherPress organizer counts are not public' : 'Not in this report',
        )}">${PRIVATE}</span>`
      : 'None listed'
- }</td></tr>`
+ }</td>`}</tr>`
 }
 
 async function organizers(g, trigger) {
@@ -85,8 +100,15 @@ async function organizers(g, trigger) {
 
 export function meetups({ meetups: m, dates, gatherpress }, _history, params) {
   const groups = m.allGroups
-  const asOf = dates.meetups
-  const reports = m.changeStart ? { ...attention, ...changes } : attention
+  const gpOnly = m.gatherpressOnly
+  const defaults = gpOnly ? { ...initial, sort: 'name' } : initial
+  const sortOptions = { ...sorts }
+  if (gpOnly) delete sortOptions.members
+  const both = gatherpress && !gpOnly
+  const asOf = gpOnly ? dates.gatherpress : dates.meetups
+  const { all, ...needs } = attention
+  if (gpOnly) delete needs['no-organizer']
+  const reports = { all, ...needs, ...upcoming, ...upcomingFormats, ...(m.changeStart ? changes : {}) }
   const countries = Object.fromEntries(
     [...new Set(groups.map((g) => g.country).filter(Boolean))].sort().map((c) => [c, c]),
   )
@@ -106,38 +128,40 @@ export function meetups({ meetups: m, dates, gatherpress }, _history, params) {
   for (const [k, choices] of Object.entries({
     country: countries,
     format: formats,
-    source: gatherpress ? sources : { all: 1 },
+    source: both ? sources : { all: 1 },
     need: reports,
     status: categories,
-    sort: sorts,
-    view: { list: 1, map: 1 },
+    sort: sortOptions,
+    view: gpOnly ? { list: 1 } : { list: 1, map: 1 },
   })) {
     if (Object.hasOwn(choices, params.get(k))) state[k] = params.get(k)
   }
-  if (gatherpress && Object.hasOwn(changes, state.need)) state.source = 'meetup'
+  if (both && Object.hasOwn(changes, state.need)) state.source = 'meetup'
   const select = (id, label, items) =>
     `<label>${label}<select id="${id}">${options(items, state[id])}</select></label>`
-  heading(gatherpress ? 'Community groups' : 'Meetup groups', dates.meetups)
+  heading(gatherpress ? 'Community groups' : 'Meetup groups', asOf)
   $('#main').innerHTML = `
  <section class="filters" aria-label="Find groups"><div id="mobileContext"></div>
  <div class="fields"><div class="search wp-block-group wporg-events__filters__search">${
    $('#group-search').innerHTML
  }</div>
  <button id="moreFilters" aria-controls="country need${
-   gatherpress ? ' source' : ''
+   both ? ' source' : ''
  } format sort statusPills" aria-expanded="false">Filters</button>
  ${select('country', 'Country', { '': 'All countries', ...countries })}
- <label>Group report<select id="need">${options({ all: attention.all }, state.need)}
- <optgroup label="Needs attention">${options({ 'no-organizer': attention['no-organizer'], quiet: attention.quiet }, state.need)}</optgroup>
+ <label>Group report<select id="need">${options({ all }, state.need)}
+ <optgroup label="Upcoming events">${options(upcoming, state.need)}</optgroup>
+ <optgroup label="Upcoming by format">${options(upcomingFormats, state.need)}</optgroup>
+ <optgroup label="Needs attention">${options(needs, state.need)}</optgroup>
  ${m.changeStart ? `<optgroup label="Reactivation scoreboard · Meetup">${options(changes, state.need)}</optgroup>` : ''}</select></label>${
-   gatherpress ? select('source', 'Platform', sources) : ''
+   both ? select('source', 'Platform', sources) : ''
  }
- ${select('format', 'Format (past year)', formats)}${select('sort', 'Sort by', sorts)}</div>
+ ${select('format', 'Format (past year)', formats)}${select('sort', 'Sort by', sortOptions)}</div>
  <div id="statusPills" role="group" aria-label="Group activity">${Object.entries(categories)
    .map(([k, label]) => `<button data-status="${k}">${label} <span></span></button>`)
    .join('')}</div>
  <div class="tools"><strong id="resultsMeta" role="status"></strong><button id="clearFilters">Reset</button>
- <div class="segment" role="group" aria-label="View"><button data-view="list">List</button><button data-view="map">Map</button></div></div>
+ ${gpOnly ? '' : '<div class="segment" role="group" aria-label="View"><button data-view="list">List</button><button data-view="map">Map</button></div>'}</div>
  <p id="needNote" class="need-note" hidden></p>
  </section><div id="results"></div><ui-dialog></ui-dialog>`
   let destroy = () => {},
@@ -146,7 +170,8 @@ export function meetups({ meetups: m, dates, gatherpress }, _history, params) {
   const body = $('#results')
   function render() {
     destroy()
-    const result = filterGroups(groups, state, asOf)
+    const now = Date.now()
+    const result = filterGroups(groups, state, asOf, now)
     rows = result.rows
     const pages = Math.max(1, Math.ceil(rows.length / limit))
     state.page = Math.min(state.page, pages)
@@ -187,9 +212,9 @@ export function meetups({ meetups: m, dates, gatherpress }, _history, params) {
       : 'Reset search, filters and sort'
     $('#resultsMeta').textContent = `${fmt(rows.length)} ${rows.length === 1 ? 'group' : 'groups'}`
     const note = $('#needNote')
-    const stale = gatherpress && gatherpress.asOf !== asOf && state.source !== 'meetup'
+    const stale = both && gatherpress.asOf !== asOf && state.source !== 'meetup'
     const movement = Object.hasOwn(changes, state.need)
-    note.hidden = !movement && !result.unknownOrganizers && state.need !== 'quiet' && !stale
+    note.hidden = !isSchedule(state.need) && !movement && !result.unknownOrganizers && state.need !== 'quiet' && !stale
     note.textContent = result.unknownOrganizers
       ? `${fmt(result.unknownOrganizers)} GatherPress ${
           result.unknownOrganizers === 1 ? 'group is' : 'groups are'
@@ -197,6 +222,16 @@ export function meetups({ meetups: m, dates, gatherpress }, _history, params) {
       : state.need === 'quiet'
       ? 'Requires a recorded event more than 183 days ago. Groups with missing history or incomplete recurring dates are excluded.'
       : ''
+    if (isSchedule(state.need)) {
+      note.textContent = state.need === 'unscheduled'
+        ? 'Met in the past 90 days and has no upcoming event listed.'
+        : state.need === 'returning'
+        ? 'Last met more than 90 days ago and has an event scheduled. Incomplete recurring histories are excluded.'
+        : (Object.hasOwn(upcomingFormats, state.need) ? upcomingFormats[state.need] + ' events only. ' : '') +
+          'Dates are local to each event. Select an event to view details and RSVP.'
+      if (result.unknownSchedules)
+        note.textContent += ` Schedule unavailable for ${fmt(result.unknownSchedules)} ${result.unknownSchedules === 1 ? 'group' : 'groups'}. These groups are excluded.`
+    }
     if (movement) {
       const description = state.need === 'reactivated'
         ? 'Met again after a verified gap of more than 90 days.'
@@ -204,7 +239,9 @@ export function meetups({ meetups: m, dates, gatherpress }, _history, params) {
       note.textContent = `${reports[state.need]} · Meetup only · ${date(m.changeStart)} to ${date(asOf)}. ${description}`
     }
     if (!movement && stale) note.textContent += ` GatherPress data is from ${date(gatherpress.asOf)}.`
-    if (!rows.length) {
+    if (!rows.length && isSchedule(state.need) && result.unknownSchedules) {
+      body.innerHTML = '<div class="empty">No verified matches. Some schedules are unavailable.</div>'
+    } else if (!rows.length) {
       body.innerHTML =
         '<div class="empty"><h2 class="wp-block-heading">No groups match</h2><button id="emptyClear">Clear filters</button></div>'
       $('#emptyClear').onclick = reset.onclick
@@ -213,12 +250,13 @@ export function meetups({ meetups: m, dates, gatherpress }, _history, params) {
       destroy = drawMap(body, rows, coords)
     } else {
       body.innerHTML = `<table aria-label="${gatherpress ? 'Community groups' : 'Meetup groups'}">
- <thead><tr>${['Group and location', 'Activity', 'Members', 'Last met', 'Last in person', 'Organizers']
+ <thead><tr>${['Group and events', 'Activity', 'Members', 'Last met', 'Last in person', 'Organizers']
+   .filter((h) => !gpOnly || !['Members', 'Organizers'].includes(h))
    .map((h) => `<th scope="col">${h}</th>`)
    .join('')}</tr></thead>
  <tbody>${rows
    .slice(start, start + limit)
-   .map((g, i) => row(g, i + start, state.need))
+   .map((g, i) => row(g, i + start, state.need, asOf, now, gpOnly))
    .join('')}</tbody></table>
  ${
    pages > 1
@@ -257,7 +295,9 @@ export function meetups({ meetups: m, dates, gatherpress }, _history, params) {
     }
   }
   $('#q').value = state.q
-  $('#q').title = 'Search groups, places, or organizers'
+  $('#q').title = gpOnly ? 'Search groups or places' : 'Search groups, places, or organizers'
+  if (matchMedia('(max-width: 360px)').matches) $('#q').placeholder = 'Search'
+  if (gpOnly) $('.search label').textContent = $('#q').title
   $('#q').form.onsubmit = (event) => {
     event.preventDefault()
     $('#q').focus()
@@ -267,6 +307,10 @@ export function meetups({ meetups: m, dates, gatherpress }, _history, params) {
     if ($('#' + k)) $('#' + k).onchange = (e) => {
       const value = e.target.value
       const next = { [k]: value }
+      if (k === 'need' && isSchedule(value)) {
+        next.status = 'all'
+        if (value !== 'unscheduled') next.sort = $('#sort').value = 'next'
+      }
       if (k === 'need' && Object.hasOwn(changes, value)) {
         if ($('#source')) next.source = $('#source').value = 'meetup'
         next.status = 'all'

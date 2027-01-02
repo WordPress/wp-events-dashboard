@@ -26,7 +26,7 @@ async function page(mode = {}, options = {}) {
     const failed = daily ? mode.history : mode.main
     await r.fulfill({
       status: failed ? 503 : 200,
-      json: failed ? null : daily ? hist : source,
+      json: failed ? null : daily ? hist : mode.data || source,
       headers: { 'access-control-allow-origin': '*' },
     })
   })
@@ -49,7 +49,44 @@ async function audit(p, name) {
   console.log(name, JSON.stringify(violations))
   if (violations.length) errors.push(violations)
 }
+async function checkSchedules() {
+  const stamp = new Date().toISOString().slice(0, 10)
+  const sample = { id: 'gp:test', group: 'Example group', source: 'gatherpress', country: 'Spain',
+    reportDate: stamp, last: '2020-01-01', cat: 'Inactive', url: 'https://events.wordpress.org/group/test/' }
+  const first = { date: '2100-01-01', format: 'online', start: 4102444800, title: 'Workshop', url: sample.url + 'event/workshop/' }
+  const second = { ...first, format: 'hybrid', title: 'Open discussion', start: first.start + 3600 }
+  const data = { ...source, dates: { ...source.dates, gatherpress: stamp }, gatherpress: { groups: 3, asOf: stamp },
+    meetups: { gatherpressOnly: true, groups: 3, allGroups: [
+      { ...sample, schedule: [first, second] },
+      { ...sample, id: 'gp:empty', cat: 'Active', last: stamp, schedule: [] },
+      { ...sample, id: 'gp:missing', cat: 'Active', last: stamp },
+    ] } }
+  delete data.dates.meetups
+  const only = await page({ data, history: true }, { viewport: { width: 375, height: 812 } })
+  await only.waitForSelector('.schedule')
+  assert.equal(await only.locator('.scoreboard, .metrics').count(), 0)
+  assert.equal(await only.innerText('.schedule-links a[href*="unscheduled"] strong'), '1')
+  await only.locator('.schedule-links a[href*="returning"]').press('Enter')
+  await only.waitForSelector('tbody')
+  assert.equal(await only.locator('#source, [data-view=map], #sort option[value=members]').count(), 0)
+  assert.equal(await only.locator('.event a').first().getAttribute('href'), first.url)
+  await only.locator('summary').press('Enter')
+  assert.equal(await only.locator('.event:visible').count(), 2)
+  assert.ok(await only.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
+  await audit(only, 'Upcoming events')
+  await only.click('#moreFilters')
+  await only.selectOption('#need', 'next-hybrid')
+  assert.match(await only.innerText('tbody'), /Open discussion/)
+  assert.doesNotMatch(await only.innerText('tbody'), /Workshop/)
+  await only.reload()
+  await only.waitForSelector('tbody')
+  assert.equal(await only.inputValue('#need'), 'next-hybrid')
+  await only.click('#clearFilters')
+  assert.equal(await only.inputValue('#sort'), 'name')
+  await only.close()
+}
 try {
+  await checkSchedules()
   const p = await page()
   await p.waitForSelector('#chart')
   assert.equal(await p.locator('.bucket').count(), 4)

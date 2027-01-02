@@ -43,11 +43,47 @@ export const quiet = (g, asOf = today()) => {
   return !g.recurringSeries && days !== null && days > QUIET_DAYS
 }
 export const sourceOf = (g) => g.source || 'meetup'
+export const upcoming = {
+  upcoming: 'All upcoming',
+  unscheduled: 'Active, no event',
+  returning: 'Possible returns',
+}
+export const eventFormats = {
+  'in-person': 'In person',
+  online: 'Online',
+  hybrid: 'Hybrid',
+  unknown: 'Unspecified',
+}
+export const upcomingFormats = Object.fromEntries(
+  Object.entries(eventFormats).map(([key, label]) => ['next-' + key, label]),
+)
+export const isSchedule = (need) => Object.hasOwn(upcoming, need) || Object.hasOwn(upcomingFormats, need)
+
+// Both the overview and directory use the same snapshot and eligibility rules.
+// A missing, stale or partial feed cannot establish that a group has no plans.
+export function scheduleFor(g, asOf, now = Date.now()) {
+  if (!Array.isArray(g.schedule)) return null
+  const stamp = g.reportDate || asOf
+  const days = age(stamp, new Date(now).toISOString().slice(0, 10))
+  if (days === null || days < 0 || days > 1) return null
+  return g.schedule.filter((e) => e.start * 1000 > now)
+}
+
+export function inReport(g, events, need, asOf) {
+  if (!events) return false
+  if (need === 'unscheduled') return status(g) === 'active' && !events.length
+  if (need === 'returning')
+    return events.length > 0 && !g.recurringSeries && age(g.last, g.reportDate || asOf) > 90
+  if (need === 'upcoming') return events.length > 0
+  return events.some((e) => 'next-' + e.format === need)
+}
+
 export const sorts = {
   members: 'Most members',
   lastmet: 'Last met',
   lastinperson: 'Last in person',
   name: 'Group name',
+  next: 'Next event',
 }
 export const fold = (s) => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().trim()
 export function filterGroups(
@@ -62,11 +98,15 @@ export function filterGroups(
     need = 'all',
   },
   asOf = today(),
+  now = Date.now(),
 ) {
   const needle = fold(q)
   const counts = { all: 0 }
   // Groups the organizer report cannot judge, because their platform keeps organizers private.
   let unknownOrganizers = 0
+  let unknownSchedules = 0
+  const schedule = isSchedule(need)
+  const nextStarts = new Map()
   const rows = groups.filter((g) => {
     if (source !== 'all' && sourceOf(g) !== source) return false
     if (country && g.country !== country) return false
@@ -85,6 +125,13 @@ export function filterGroups(
       )
     )
       return false
+    if (schedule || sort === 'next') {
+      const events = scheduleFor(g, asOf, now)
+      if (schedule && events === null) unknownSchedules++
+      if (schedule && !inReport(g, events, need, asOf)) return false
+      const first = events?.find((e) => !Object.hasOwn(upcomingFormats, need) || 'next-' + e.format === need)
+      nextStarts.set(g, first?.start ?? Infinity)
+    }
     if (Object.hasOwn(changes, need) && (sourceOf(g) !== 'meetup' || g.change !== need)) return false
     if (need === 'no-organizer') {
       const missing = needsOrganizer(g)
@@ -99,13 +146,15 @@ export function filterGroups(
   })
   const day = sort === 'lastinperson' ? 'lastInPerson' : 'last'
   rows.sort((a, b) =>
-    sort === 'name'
+    sort === 'next'
+      ? nextStarts.get(a) - nextStarts.get(b) || a.group.localeCompare(b.group)
+      : sort === 'name'
       ? a.group.localeCompare(b.group)
       : sort === 'members'
       ? (b.members ?? -1) - (a.members ?? -1)
       : String(b[day] || '').localeCompare(a[day] || ''),
   )
-  return { counts, rows, unknownOrganizers }
+  return { counts, rows, unknownOrganizers, unknownSchedules }
 }
 // Adds the GatherPress pull (api/pull_gatherpress.py) beside the Meetup rows.
 export function withGatherPress(data, gp) {
@@ -154,7 +203,7 @@ export function project(data) {
     !Array.isArray(m?.allGroups) ||
     !e ||
     !p ||
-    !validDate(dates.meetups) ||
+    !validDate(m.gatherpressOnly ? dates.gatherpress : dates.meetups) ||
     !Array.isArray(p.funnelOrder) ||
     !p.funnelCounts
   )
@@ -164,6 +213,7 @@ export function project(data) {
     dates,
     ...(data.gatherpress && { gatherpress: data.gatherpress }),
     meetups: {
+      ...(m.gatherpressOnly && { gatherpressOnly: true }),
       ...(validDate(m.changeStart) && { changeStart: m.changeStart }),
       groups: m.groups,
       members: m.members,
