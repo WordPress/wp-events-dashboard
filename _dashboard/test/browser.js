@@ -31,7 +31,13 @@ async function page(mode = {}, options = {}) {
     })
   })
 
-  await p.goto(url)
+  if (mode.fonts) {
+    await p.route('**/*.woff*', async (route) => {
+      await mode.fonts
+      await route.continue()
+    })
+  }
+  await p.goto(url, { waitUntil: mode.fonts ? 'domcontentloaded' : 'load' })
   return p
 }
 const tab = (k) => '#tab-' + k
@@ -85,7 +91,45 @@ async function checkSchedules() {
   assert.equal(await only.inputValue('#sort'), 'name')
   await only.close()
 }
+async function checkSectionMenu() {
+  // On a cold load the section menu caches the measured title width until reload.
+  let release
+  const fonts = new Promise((resolve) => { release = resolve })
+  const p = await page({ fonts }, { viewport: { width: 667, height: 620 }, reducedMotion: 'reduce' })
+  const bar = p.locator('.wp-block-wporg-local-navigation-bar')
+  const trigger = bar.locator('.wp-block-navigation__responsive-container-open:visible')
+  const current = bar.locator('a[aria-current=page]:visible')
+  try {
+    assert.equal(await trigger.count(), 1, 'Use the compact menu before fonts load')
+    assert.equal(await current.count(), 0)
+  } finally {
+    release()
+  }
+  await p.waitForLoadState('load')
+  await p.evaluate(() => document.fonts.ready)
+  await trigger.press('Enter')
+  await current.waitFor()
+  await p.keyboard.press('Escape')
+  await current.waitFor({ state: 'hidden' })
+  assert.ok(await trigger.evaluate((button) => document.activeElement === button))
+  for (const width of [667, 768, 710, 704, 690, 600, 599, 375, 900, 667]) {
+    await p.setViewportSize({ width, height: 620 })
+    await p.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))))
+    const fits = await bar.evaluate((el) => {
+      const { top, bottom } = el.getBoundingClientRect()
+      const items = [...el.querySelectorAll('a,button')].filter((item) => item.offsetWidth)
+      return items.every((item) => {
+        const box = item.getBoundingClientRect()
+        return box.top >= top - 1 && box.bottom <= bottom + 1 && box.right <= innerWidth + 1
+      })
+    })
+    assert.ok(fits, 'Section menu should fit on one line at ' + width + 'px')
+    assert.equal((await trigger.count()) + (await current.count()), 1)
+  }
+  await p.close()
+}
 try {
+  await checkSectionMenu()
   await checkSchedules()
   const p = await page()
   await p.waitForSelector('#chart')
