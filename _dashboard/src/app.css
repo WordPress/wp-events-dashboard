@@ -2,6 +2,21 @@
 html {
   scrollbar-gutter: stable;
 }
+/* WordPress measures the title on load to decide when to collapse the section menu. */
+.wp-block-wporg-local-navigation-bar .wp-block-site-title {
+  white-space: nowrap;
+}
+/* Use the WordPress compact menu while fonts load. Keep the full menu measurable
+   for the theme's first width check, including when the device rotates. */
+@media (600px <= width < 45em) {
+  .wp-block-wporg-local-navigation-bar:not([data-nav-width]) nav:not(.wporg-is-collapsed-nav) {
+    position: absolute;
+    visibility: hidden;
+  }
+  .wp-block-wporg-local-navigation-bar:not([data-nav-width]) nav.wporg-is-collapsed-nav {
+    display: block;
+  }
+}
 main.entry-content {
   --blue: var(--wp--preset--color--blueberry-1);
   --ink: var(--wp--preset--color--charcoal-1);
